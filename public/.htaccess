@@ -19,6 +19,13 @@ ErrorDocument 404 /404.html
   ExpiresByType text/html "access plus 0 seconds"
 </IfModule>
 <IfModule mod_headers.c>
+  # Basic security headers (no CSP on purpose: CookieYes, Google Analytics and Calendly would need a careful allowlist).
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # HTTPS is already forced above; tell browsers to remember it for a year (no includeSubDomains/preload on purpose).
+  Header always set Strict-Transport-Security "max-age=31536000"
   # Files that keep their name (logos, favicons, ...): let browsers revalidate daily.
   # Hashed build output in /assets/ gets a one-year cache from /assets/.htaccess.
   <FilesMatch "\.(png|jpe?g|webp|avif|svg|ico|woff2?)$">
