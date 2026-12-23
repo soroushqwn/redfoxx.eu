@@ -30,7 +30,7 @@ const LangToggle = ({
           key={l}
           href={pagePath(target, l)}
           hrefLang={HTML_LANG[l]}
-          className={`px-2.5 py-1 text-xs font-mono uppercase tracking-wider rounded-full transition-colors ${
+          className={`inline-flex min-h-9 min-w-11 items-center justify-center px-2.5 py-1 text-xs font-mono uppercase tracking-wider rounded-full transition-colors ${
             lang === l
               ? "bg-gradient-primary text-primary-foreground shadow-ember"
               : "text-muted-foreground hover:text-foreground"
@@ -125,10 +125,11 @@ export const Navbar = () => {
           </a>
           <button
             aria-label={t.nav.menuLabel}
-            className="lg:hidden rounded-lg border border-border p-2"
+            aria-expanded={open}
+            className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-lg border border-border"
             onClick={() => setOpen(!open)}
           >
-            {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </div>
@@ -166,6 +167,13 @@ export const Navbar = () => {
             <span className="text-xs text-muted-foreground font-mono uppercase tracking-wider">{t.nav.language}</span>
             <LangToggle lang={lang} pathname={pathname} label={t.nav.language} />
           </div>
+          <a
+            href={homeHref("#contact")}
+            onClick={() => setOpen(false)}
+            className="mt-2 inline-flex min-h-11 items-center justify-center rounded-full bg-gradient-primary px-5 py-3 text-sm font-medium text-primary-foreground shadow-ember"
+          >
+            {t.nav.bookCall}
+          </a>
         </div>
       )}
     </header>

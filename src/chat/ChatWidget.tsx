@@ -45,10 +45,10 @@ export const ChatWidget = () => {
           type="button"
           onClick={() => setOpen(true)}
           aria-label={t.chat.open}
-          className="fixed bottom-4 right-4 z-50 flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground shadow-lg transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="fixed bottom-4 right-4 z-50 flex h-12 min-w-12 items-center justify-center gap-2 rounded-full bg-primary px-3.5 sm:px-5 text-sm font-medium text-primary-foreground shadow-lg transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <MessageCircle className="h-5 w-5" aria-hidden="true" />
-          {t.chat.open}
+          <span className="hidden sm:inline">{t.chat.open}</span>
         </button>
       )}
     </>

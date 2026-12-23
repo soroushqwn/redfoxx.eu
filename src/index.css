@@ -141,7 +141,7 @@
 
   /* Client logo marquee — own timing so tool marquee is untouched */
   .marquee-clients {
-    animation: marquee 6s linear infinite;
+    animation: marquee 22s linear infinite;
     animation-timing-function: linear;
     will-change: transform;
     backface-visibility: hidden;
@@ -186,6 +186,13 @@
   @media (prefers-reduced-motion: reduce) {
     .logo-cloud-x { animation: none; }
     .logo-cloud-y { animation: none; transform: scale(var(--scale)); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee,
+    .marquee-clients {
+      animation-play-state: paused;
+    }
   }
 
   @keyframes marquee {
