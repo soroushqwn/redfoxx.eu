@@ -394,7 +394,7 @@ const en = {
   footer: {
     rights: "REDFOXX · Outbound sales for technical B2B.",
     privacy: "Privacy statement",
-    legal: "REDFOXX BV · Liersesteenweg 97, 3200 Aarschot, Belgium · VAT BE 1043.940.130 · RLE Leuven",
+    legal: "REDFOXX BV · VAT BE 1043.940.130 · RLE Leuven",
   },
   chat: {
     open: "Chat with us",
@@ -810,7 +810,7 @@ const nl: Translations = {
   footer: {
     rights: "REDFOXX · Outbound sales voor technische B2B.",
     privacy: "Privacyverklaring",
-    legal: "REDFOXX BV · Liersesteenweg 97, 3200 Aarschot, België · BTW BE 1043.940.130 · RPR Leuven",
+    legal: "REDFOXX BV · BTW BE 1043.940.130 · RPR Leuven",
   },
   chat: {
     open: "Chat met ons",
@@ -1225,7 +1225,7 @@ const fr: Translations = {
   footer: {
     rights: "REDFOXX · Ventes outbound pour le B2B technique.",
     privacy: "Déclaration de confidentialité",
-    legal: "REDFOXX BV · Liersesteenweg 97, 3200 Aarschot, Belgique · TVA BE 1043.940.130 · RPM Leuven",
+    legal: "REDFOXX BV · TVA BE 1043.940.130 · RPM Leuven",
   },
   chat: {
     open: "Discuter avec nous",
