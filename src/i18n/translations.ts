@@ -3,7 +3,7 @@ export type { Lang };
 
 const en = {
   home: {
-    "badge": "Outbound sales · Technical B2B",
+    "badge": "Outbound GTM · Technical B2B",
     "title": "More qualified meetings for technical B2B companies.",
     "sub": "We take over your outbound from A to Z, from the company list to the meeting in your calendar. All you do is have the conversations.",
     "ctaPrimary": "Book an intro call",
@@ -21,7 +21,7 @@ const en = {
     "servicesTitle": "Two services, one sales partner.",
     "servicesDesc": "Outbound, inbound or both. Every engagement is custom: no fixed packages.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Outbound sales management",
+    "outboundTitle": "Outbound GTM & sales management",
     "outboundDesc": "ICP research, list building and multichannel outreach by phone, email and LinkedIn. Qualified meetings, straight into your calendar.",
     "inboundTag": "Inbound",
     "inboundTitle": "Inbound lead management",
@@ -204,7 +204,7 @@ const en = {
     language: "Language",
   },
   hero: {
-    badge: "Outbound Sales · Technical B2B",
+    badge: "Outbound GTM · Technical B2B",
     title1: "We book qualified",
     title2: "meetings for",
     titleAccent: "technical B2B",
@@ -418,7 +418,7 @@ export type Translations = typeof en;
 
 const nl: Translations = {
   home: {
-    "badge": "Outbound sales · Technische B2B",
+    "badge": "Outbound GTM · Technische B2B",
     "title": "Meer gekwalificeerde afspraken voor technische B2B-bedrijven.",
     "sub": "Wij nemen jullie outbound van A tot Z over, van de lijst met bedrijven tot de afspraak in jullie agenda. Jullie doen enkel nog de gesprekken.",
     "ctaPrimary": "Plan een kennismakingsgesprek",
@@ -436,7 +436,7 @@ const nl: Translations = {
     "servicesTitle": "Twee diensten, één salespartner.",
     "servicesDesc": "Outbound, inbound of allebei. Elk traject is op maat: geen vaste pakketten.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Outbound sales management",
+    "outboundTitle": "Outbound GTM & sales management",
     "outboundDesc": "ICP-onderzoek, lijsten opbouwen en multichannel outreach via telefoon, e-mail en LinkedIn. Gekwalificeerde afspraken, rechtstreeks in jullie agenda.",
     "inboundTag": "Inbound",
     "inboundTitle": "Inbound lead management",
@@ -619,7 +619,7 @@ const nl: Translations = {
     language: "Taal",
   },
   hero: {
-    badge: "Outbound Sales · Technische B2B",
+    badge: "Outbound GTM · Technische B2B",
     title1: "We boeken gekwalificeerde",
     title2: "meetings voor",
     titleAccent: "technische B2B",
@@ -832,7 +832,7 @@ const nl: Translations = {
 
 const fr: Translations = {
   home: {
-    "badge": "Ventes outbound · B2B technique",
+    "badge": "GTM outbound · B2B technique",
     "title": "Plus de rendez-vous qualifiés pour les entreprises B2B techniques.",
     "sub": "Nous prenons en charge votre outbound de A à Z, de la liste d'entreprises au rendez-vous dans votre agenda. Il ne vous reste qu'à mener les entretiens.",
     "ctaPrimary": "Planifier un appel de découverte",
@@ -850,7 +850,7 @@ const fr: Translations = {
     "servicesTitle": "Deux services, un seul partenaire commercial.",
     "servicesDesc": "Outbound, inbound ou les deux. Chaque collaboration est sur mesure : pas de forfaits fixes.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Gestion des ventes outbound",
+    "outboundTitle": "GTM outbound et gestion des ventes",
     "outboundDesc": "Recherche ICP, constitution de listes et prospection multicanale par téléphone, e-mail et LinkedIn. Des rendez-vous qualifiés, directement dans votre agenda.",
     "inboundTag": "Inbound",
     "inboundTitle": "Gestion des leads inbound",
@@ -1033,7 +1033,7 @@ const fr: Translations = {
     language: "Langue",
   },
   hero: {
-    badge: "Ventes outbound · B2B technique",
+    badge: "GTM outbound · B2B technique",
     title1: "Nous décrochons des",
     title2: "rendez-vous qualifiés pour",
     titleAccent: "les entreprises B2B",
