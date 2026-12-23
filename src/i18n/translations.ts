@@ -234,7 +234,7 @@ const en = {
     },
   },
   marquee: {
-    label: "The data sources and tools behind our list building",
+    label: "We combine dozens of data sources, so your list is right before we call.",
   },
   clients: {
     label: "Trusted by ambitious B2B teams",
@@ -646,7 +646,7 @@ const nl: Translations = {
     },
   },
   marquee: {
-    label: "De databronnen en tools achter onze listbuilding",
+    label: "Wij combineren tientallen databronnen, zodat jullie lijst klopt voor we bellen.",
   },
   clients: {
     label: "Vertrouwd door ambitieuze B2B-teams",
@@ -1057,7 +1057,7 @@ const fr: Translations = {
     },
   },
   marquee: {
-    label: "Les sources de données et outils derrière nos listes",
+    label: "Nous combinons des dizaines de sources de données, pour que votre liste soit juste avant le premier appel.",
   },
   clients: {
     label: "Ils nous font confiance",

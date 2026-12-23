@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import aircall from "@/assets/logos/aircall.png";
+import apify from "@/assets/logos/apify.png";
 import apollo from "@/assets/logos/apollo.png";
 import calendly from "@/assets/logos/calendly.png";
 import claude from "@/assets/logos/claude.png";
@@ -19,7 +20,7 @@ import { useLang } from "@/i18n/LanguageContext";
 // waterfall). Add a logo here only after the owner confirmed it. No names are shown.
 const logos = [
   apollo, clay, lemlist, prospeo, findymail, salesNav, hubspot,
-  notion, fathom, calendly, googleMeet, teams, aircall, claude,
+  notion, fathom, calendly, googleMeet, teams, aircall, claude, apify,
 ];
 
 // Small seeded generator: the same layout on the server and in the browser.
@@ -55,11 +56,11 @@ const items = logos.map((src, i) => {
 export const LogoMarquee = () => {
   const { t } = useLang();
   return (
-    <section className="relative py-14 border-y border-border bg-card/30 overflow-hidden">
+    <section className="relative py-20 border-y border-border bg-card/30 overflow-hidden">
       <div className="container mb-6">
-        <p className="text-center text-xs font-mono uppercase tracking-[0.25em] text-muted-foreground">
+        <h2 className="mx-auto max-w-3xl text-center text-2xl md:text-4xl font-display font-semibold text-balance">
           {t.marquee.label}
-        </p>
+        </h2>
       </div>
       <div className="container">
         <div className="relative mx-auto max-w-5xl h-[300px] md:h-[360px]" aria-hidden="true">
