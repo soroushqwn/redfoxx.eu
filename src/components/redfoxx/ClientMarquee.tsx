@@ -1,6 +1,7 @@
 import { useLang } from "@/i18n/LanguageContext";
 
 const clients = [
+  { name: "Involv", src: "/clients/involv.png", scale: 1 },
   { name: "Dscribe", src: "/clients/compass-large.svg", scale: 1 },
   { name: "Digimedio", src: "/clients/digimedio.webp", scale: 1 },
   { name: "Inku", src: "/clients/inku_tech_cover.jpg", scale: 1 },
