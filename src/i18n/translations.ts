@@ -35,8 +35,8 @@ const en = {
         "desc": "REDFOXX is the extension of your sales team, working in your name and towards your goals."
       },
       {
-        "title": "Context with every meeting",
-        "desc": "Every meeting comes with context and notes, so you go into the conversation well prepared."
+        "title": "A summary of every call",
+        "desc": "You get a short summary of every conversation, so nothing gets lost."
       },
       {
         "title": "Open reporting",
@@ -317,7 +317,7 @@ const en = {
         highlight: true,
         tag: "Done For You",
         title: "Full Outbound Execution",
-        desc: "We run the entire outbound motion. Cold calling as primary, email follow-up, LinkedIn. Weekly Notion reports.",
+        desc: "We run the entire outbound motion. Cold calling as primary, email follow-up, LinkedIn. Weekly reports + a summary of every call.",
         items: ["Cold calling campaigns", "Personalized email follow-up", "LinkedIn outreach", "Weekly KPI dashboard"],
       },
       {
@@ -342,7 +342,7 @@ const en = {
       { step: "STEP 03", title: "Signals & Personalization", desc: "Detect buying signals: hiring, news, funding, tech-stack changes. Generate personalized openers per contact." },
       { step: "STEP 04", title: "CRM & Data Management", desc: "Pipeline organized, activity tracked, integrated with your stack. Start simple, scale later." },
       { step: "STEP 05", title: "Multichannel Outreach", desc: "Cold emails, LinkedIn messages, and calls from one platform. Email + LinkedIn + phone = higher response." },
-      { step: "STEP 06", title: "Scheduling & Notes", desc: "Meetings planned in your calendar, with context and notes for each one. That info flows back to your CRM." },
+      { step: "STEP 06", title: "Scheduling & Summaries", desc: "Meetings planned in your calendar. You get a summary of every call, and that info flows back to your CRM." },
       { step: "STEP 07", title: "Automation", desc: "Data sync, automatic follow-ups, repetitive tasks eliminated. Layered on once the core stack runs." },
     ],
   },
@@ -367,7 +367,7 @@ const en = {
       { criterion: "List building from scratch (ICP + verified data)", cells: ["check", "cross", "Generic lists", "Depends"] },
       { criterion: "Integrated multichannel (call + email + LinkedIn)", cells: ["check", "Call only", "Email only", "Depends"] },
       { criterion: "Founder-led prospecting", cells: ["check", "cross", "cross", "Depends"] },
-      { criterion: "Open reporting", cells: ["check", "Depends", "Depends", "Depends"] },
+      { criterion: "Summary of every call, open reporting", cells: ["check", "Depends", "Depends", "Depends"] },
       { criterion: "Operational within 1 to 2 weeks", cells: ["check", "check", "Variable", "3 to 6 month ramp-up"] },
     ],
     scrollHint: "Scroll",
@@ -447,8 +447,8 @@ const nl: Translations = {
         "desc": "REDFOXX is onderdeel van jullie salesteam en werkt in jullie naam, naar jullie doelen."
       },
       {
-        "title": "Context bij elke afspraak",
-        "desc": "Bij elke afspraak krijgen jullie context en notities mee, zodat jullie goed voorbereid het gesprek ingaan."
+        "title": "Samenvatting van elk gesprek",
+        "desc": "Van elk gesprek krijgen jullie een korte samenvatting, zodat er niets verloren gaat."
       },
       {
         "title": "Open rapportage",
@@ -729,7 +729,7 @@ const nl: Translations = {
         highlight: true,
         tag: "Done For You",
         title: "Volledige outbound-uitvoering",
-        desc: "Wij draaien de hele outbound. Bellen als hoofdkanaal, mail-opvolging en LinkedIn ernaast. Wekelijks rapport in Notion.",
+        desc: "Wij draaien de hele outbound. Bellen als hoofdkanaal, mail-opvolging en LinkedIn ernaast. Wekelijks rapport + een samenvatting van elk gesprek.",
         items: ["Cold calling-campagnes", "Persoonlijke mailopvolging", "LinkedIn-outreach", "Wekelijks KPI-dashboard"],
       },
       {
@@ -754,7 +754,7 @@ const nl: Translations = {
       { step: "STAP 03", title: "Signalen & personalisatie", desc: "Detecteer buying signals: hiring, nieuws, funding, tech-stack veranderingen. Genereer per contact gepersonaliseerde openers." },
       { step: "STAP 04", title: "CRM & databeheer", desc: "Pipeline georganiseerd, activiteit getrackt, geïntegreerd met jullie stack. Start simpel, schaal later." },
       { step: "STAP 05", title: "Multichannel outreach", desc: "Cold mails, LinkedIn-berichten en calls vanuit één platform. E-mail + LinkedIn + telefoon = hogere respons." },
-      { step: "STAP 06", title: "Planning & notities", desc: "Meetings gepland in jullie agenda, met context en notities bij elke afspraak. Die info vloeit terug naar jullie CRM." },
+      { step: "STAP 06", title: "Planning & samenvatting", desc: "Meetings gepland in jullie agenda. Van elk gesprek krijgen jullie een samenvatting, en die info vloeit terug naar jullie CRM." },
       { step: "STAP 07", title: "Automatisatie", desc: "Datasync, automatische follow-ups, repetitieve taken weg. Bovenop gelegd zodra de kernstack draait." },
     ],
   },
@@ -779,7 +779,7 @@ const nl: Translations = {
       { criterion: "Lijsten opbouwen vanaf nul (ICP + geverifieerde data)", cells: ["check", "cross", "Generieke lijsten", "Afhankelijk"] },
       { criterion: "Multichannel geïntegreerd (bellen + mail + LinkedIn)", cells: ["check", "Enkel bellen", "Enkel mail", "Afhankelijk"] },
       { criterion: "Prospectie aangestuurd door de oprichters", cells: ["check", "cross", "cross", "Afhankelijk"] },
-      { criterion: "Open rapportage", cells: ["check", "Afhankelijk", "Afhankelijk", "Afhankelijk"] },
+      { criterion: "Samenvatting van elk gesprek, open rapportage", cells: ["check", "Afhankelijk", "Afhankelijk", "Afhankelijk"] },
       { criterion: "Operationeel binnen 1 à 2 weken", cells: ["check", "check", "Variabel", "3 à 6 maanden inwerktijd"] },
     ],
     scrollHint: "Scroll",
@@ -858,8 +858,8 @@ const fr: Translations = {
         "desc": "REDFOXX est le prolongement de votre équipe commerciale et travaille en votre nom, selon vos objectifs."
       },
       {
-        "title": "Du contexte à chaque rendez-vous",
-        "desc": "Chaque rendez-vous est accompagné de contexte et de notes, pour que vous arriviez bien préparé."
+        "title": "Un résumé de chaque appel",
+        "desc": "Vous recevez un court résumé de chaque conversation : rien ne se perd."
       },
       {
         "title": "Reporting transparent",
@@ -1140,7 +1140,7 @@ const fr: Translations = {
         highlight: true,
         tag: "Clé en main",
         title: "Exécution outbound complète",
-        desc: "Nous gérons toute la démarche outbound. Appels comme canal principal, suivi par e-mail, LinkedIn. Rapports hebdomadaires dans Notion.",
+        desc: "Nous gérons toute la démarche outbound. Appels comme canal principal, suivi par e-mail, LinkedIn. Rapports hebdomadaires + un résumé de chaque appel.",
         items: ["Campagnes d'appels à froid", "Suivi personnalisé par e-mail", "Prospection LinkedIn", "Tableau de bord KPI hebdomadaire"],
       },
       {
@@ -1165,7 +1165,7 @@ const fr: Translations = {
       { step: "ÉTAPE 03", title: "Signaux & personnalisation", desc: "Détecter les signaux d'achat : recrutements, actualités, levées de fonds, changements technologiques. Générer des accroches personnalisées par contact." },
       { step: "ÉTAPE 04", title: "CRM & gestion des données", desc: "Pipeline organisé, activité suivie, intégration à vos outils. Commencer simple, évoluer ensuite." },
       { step: "ÉTAPE 05", title: "Prospection multicanale", desc: "E-mails, messages LinkedIn et appels depuis une seule plateforme. E-mail + LinkedIn + téléphone = plus de réponses." },
-      { step: "ÉTAPE 06", title: "Planification & notes", desc: "Rendez-vous planifiés dans votre agenda, avec contexte et notes pour chacun. Ces informations alimentent votre CRM." },
+      { step: "ÉTAPE 06", title: "Planification & résumés", desc: "Rendez-vous planifiés dans votre agenda. Vous recevez un résumé de chaque appel, et ces informations alimentent votre CRM." },
       { step: "ÉTAPE 07", title: "Automatisation", desc: "Synchronisation des données, relances automatiques, tâches répétitives supprimées. Ajoutée une fois la stack de base opérationnelle." },
     ],
   },
@@ -1190,7 +1190,7 @@ const fr: Translations = {
       { criterion: "Listes construites à partir de zéro (ICP + données vérifiées)", cells: ["check", "cross", "Listes génériques", "Variable"] },
       { criterion: "Multicanal intégré (appel + e-mail + LinkedIn)", cells: ["check", "Appels uniquement", "E-mail uniquement", "Variable"] },
       { criterion: "Prospection pilotée par le fondateur", cells: ["check", "cross", "cross", "Variable"] },
-      { criterion: "Reporting transparent", cells: ["check", "Variable", "Variable", "Variable"] },
+      { criterion: "Résumé de chaque appel, reporting transparent", cells: ["check", "Variable", "Variable", "Variable"] },
       { criterion: "Opérationnel en 1 à 2 semaines", cells: ["check", "check", "Variable", "3 à 6 mois de montée en puissance"] },
     ],
     scrollHint: "Faire défiler",
