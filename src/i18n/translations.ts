@@ -474,8 +474,8 @@ const nl: Translations = {
         "desc": "We begrijpen technische producten en praten met beslissers in hun taal."
       },
       {
-        "title": "Aangestuurd door de founder",
-        "desc": "Prospectie en opvolging worden aangestuurd door de founder, niet uitbesteed aan een callcenter."
+        "title": "Aangestuurd door de founders",
+        "desc": "Prospectie en opvolging worden aangestuurd door de founders, niet uitbesteed aan een callcenter."
       },
       {
         "title": "Operationeel binnen 1 à 2 weken",
