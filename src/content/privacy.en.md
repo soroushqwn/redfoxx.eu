@@ -20,7 +20,7 @@ We are the data controller for the processing described in this statement, excep
 - Website visitors: we only place analytics cookies (Google Analytics) with your consent via the cookie banner.
 - The chat on our website is an AI assistant, not a person. Your details only go to our team if you explicitly confirm this in the chat.
 - Business contacts we approach are found through public and professional sources. You can object at any time and we will not contact you again.
-- We make a summary of calls with prospects and clients. A call may be recorded for that purpose.
+- We make a summary of calls with prospects and clients.
 - We do not sell personal data.
 
 ## 3. Which data, why, and on what legal basis
@@ -84,9 +84,9 @@ This is our core activity. We approach companies, for ourselves or on behalf of 
 
 | Data | Purpose | Legal basis |
 |---|---|---|
-| Summary of phone and video calls with prospects and clients, made from a recording and transcript | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
+| Summary of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
 
-If you do not want a call to be recorded, tell us and we stop the recording. We write the summary ourselves or with AI. We use lemlist, Fathom and Apollo.io for this.
+We write the summary ourselves or with AI. We use lemlist, Fathom and Apollo.io for this.
 
 ### 3.6 Clients, suppliers and partners
 
@@ -143,7 +143,7 @@ When we run a campaign or follow up inbound leads for a client, that client is t
 | Hashed IP address for chat security | In use for a maximum of 24 hours; the files are cleaned up automatically, usually within a few days |
 | Leads from the chat, Microsoft Bookings and contact requests | 2 years after the last contact |
 | Prospects (business contacts) | 2 years after the last contact. On objection: deleted immediately, only name and contact details remain on the suppression list |
-| Call summaries and the recordings they are based on | 6 months after the end of the campaign, unless the client asks for a shorter period |
+| Call summaries | 6 months after the end of the campaign, unless the client asks for a shorter period |
 | Data processed on behalf of a client | According to the agreement with the client; by default returned or deleted at the end of the assignment |
 | Clients and suppliers | Duration of the cooperation; invoices and accounting records 7 years (statutory retention period) |
 | Job applicants | Up to 6 months after the end of the procedure; with your consent up to 2 years for future vacancies |

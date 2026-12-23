@@ -20,7 +20,7 @@ Wij zijn verwerkingsverantwoordelijke voor de verwerkingen in deze verklaring, b
 - Websitebezoekers: wij plaatsen analytische cookies (Google Analytics) enkel met je toestemming via de cookiebanner.
 - De chat op onze website is een AI-assistent, geen mens. Je gegevens gaan enkel naar ons team als je dat in de chat uitdrukkelijk bevestigt.
 - Zakelijke contactpersonen die wij benaderen, vinden hun gegevens via openbare en professionele bronnen. Je kan je op elk moment verzetten en dan contacteren wij je niet meer.
-- Van gesprekken met prospects en klanten maken wij een samenvatting. Daarvoor kan een gesprek opgenomen worden.
+- Van gesprekken met prospects en klanten maken wij een samenvatting.
 - Wij verkopen geen persoonsgegevens.
 
 ## 3. Welke gegevens, waarom en op welke rechtsgrond
@@ -84,9 +84,9 @@ Dit is onze kernactiviteit. Wij benaderen bedrijven, voor onszelf of in opdracht
 
 | Gegevens | Doel | Rechtsgrond |
 |---|---|---|
-| Samenvatting van telefoon- en videogesprekken met prospects en klanten, gemaakt op basis van een opname en transcriptie | Kwaliteit van onze gesprekken bewaken en verbeteren; verslag en opvolging voor de klant voor wie wij bellen; afspraken correct vastleggen | Gerechtvaardigd belang (art. 6.1.f AVG) |
+| Samenvatting van telefoon- en videogesprekken met prospects en klanten | Kwaliteit van onze gesprekken bewaken en verbeteren; verslag en opvolging voor de klant voor wie wij bellen; afspraken correct vastleggen | Gerechtvaardigd belang (art. 6.1.f AVG) |
 
-Wil je niet dat een gesprek opgenomen wordt, zeg het ons, dan zetten wij de opname stop. De samenvatting maken wij zelf of met AI. Wij gebruiken hiervoor lemlist, Fathom en Apollo.io.
+De samenvatting maken wij zelf of met AI. Wij gebruiken hiervoor lemlist, Fathom en Apollo.io.
 
 ### 3.6 Klanten, leveranciers en partners
 
@@ -143,7 +143,7 @@ Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, 
 | Gehasht IP-adres voor de chatbeveiliging | Maximaal 24 uur in gebruik; de bestandjes worden automatisch opgeruimd, doorgaans binnen enkele dagen |
 | Leads uit de chat, Microsoft Bookings en contactaanvragen | 2 jaar na het laatste contact |
 | Prospects (zakelijke contactpersonen) | 2 jaar na het laatste contact. Bij bezwaar: meteen verwijderd, enkel naam en contactgegevens blijven op de uitsluitingslijst |
-| Samenvattingen van gesprekken en de opnames waarop ze gebaseerd zijn | 6 maanden na het einde van de campagne, tenzij de klant een kortere termijn vraagt |
+| Samenvattingen van gesprekken | 6 maanden na het einde van de campagne, tenzij de klant een kortere termijn vraagt |
 | Gegevens verwerkt in opdracht van een klant | Volgens de overeenkomst met de klant; standaard teruggegeven of verwijderd bij het einde van de opdracht |
 | Klanten en leveranciers | Duur van de samenwerking; facturen en boekhoudstukken 7 jaar (wettelijke bewaartermijn) |
 | Sollicitanten | Tot 6 maanden na het einde van de procedure; met je toestemming tot 2 jaar voor toekomstige vacatures |
