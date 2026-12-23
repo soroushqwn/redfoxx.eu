@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, BarChart3, Inbox, Mic, Rocket, Send, Users, Wrench, Cpu, UserCheck, Zap } from "lucide-react";
+import { ArrowUpRight, BarChart3, Inbox, FileText, Rocket, Send, Users, Wrench, Cpu, UserCheck, Zap } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 import { pagePath } from "@/seo/site";
 
@@ -59,7 +59,7 @@ export const ServicesOverview = () => {
   );
 };
 
-const HOW_ICONS = [Users, Mic, BarChart3, Wrench];
+const HOW_ICONS = [Users, FileText, BarChart3, Wrench];
 
 export const HowWeWork = () => {
   const { t } = useLang();
