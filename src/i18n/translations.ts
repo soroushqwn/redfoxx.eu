@@ -264,17 +264,17 @@ const en = {
     steps: [
       {
         title: "Build",
-        desc: "We build your prospect list from zero based on your ICP. Verified emails and phone numbers, ready to contact. Your existing leads become Tier 1.",
+        desc: "We build your list of companies and contacts from scratch, based on your ideal customer. With verified emails and phone numbers. Leads you already have come first.",
         tags: ["ICP research", "Account list", "Waterfall enrichment"],
       },
       {
         title: "Reach",
-        desc: "Multichannel outreach: cold email, cold calling, LinkedIn, or a combination. Every contact gets multiple touches across channels until we have a clear answer.",
+        desc: "We call, email and use LinkedIn. We approach every contact several times, through different channels, until we have a clear answer.",
         tags: ["Cold calls", "Email sequences", "LinkedIn"],
       },
       {
         title: "Book",
-        desc: "Qualified meetings land directly in your calendar. Every booking ships with context and qualification notes so you walk in fully prepped.",
+        desc: "Qualified meetings land straight in your calendar. With every meeting you get a summary of the call, so you start well prepared.",
         tags: ["Qualified", "Context-rich", "In your calendar"],
       },
     ],
@@ -679,17 +679,17 @@ const nl: Translations = {
     steps: [
       {
         title: "Build",
-        desc: "We zetten jullie prospectlijst vanaf nul op, op basis van jullie ICP. Geverifieerde mailadressen en telefoonnummers, klaar om te bellen of mailen. Bestaande leads krijgen Tier 1.",
+        desc: "We bouwen jullie lijst van bedrijven en contactpersonen vanaf nul, op basis van jullie ideale klant. Met nagekeken mailadressen en telefoonnummers. Leads die jullie al hebben, komen eerst aan bod.",
         tags: ["ICP-onderzoek", "Accountlijst", "Waterfall enrichment"],
       },
       {
         title: "Reach",
-        desc: "Multichannel: cold mail, telefoon, LinkedIn, of een combinatie. Elk contact krijgt meerdere touches over verschillende kanalen tot we een duidelijk antwoord hebben.",
+        desc: "We bellen, mailen en gebruiken LinkedIn. Elk contact benaderen we meerdere keren, via verschillende kanalen, tot we een duidelijk antwoord hebben.",
         tags: ["Cold calls", "Mailsequenties", "LinkedIn"],
       },
       {
         title: "Book",
-        desc: "Gekwalificeerde meetings komen rechtstreeks in jullie agenda. Bij elke afspraak krijgen jullie context en notities mee, zodat jullie goed voorbereid het gesprek ingaan.",
+        desc: "Gekwalificeerde afspraken komen rechtstreeks in jullie agenda. Bij elke afspraak krijgen jullie een samenvatting van het gesprek, zodat jullie goed voorbereid starten.",
         tags: ["Gekwalificeerd", "Met context", "In jullie agenda"],
       },
     ],
@@ -1093,17 +1093,17 @@ const fr: Translations = {
     steps: [
       {
         title: "Construire",
-        desc: "Nous construisons votre liste de prospects à partir de zéro, sur la base de votre ICP. E-mails et numéros vérifiés, prêts à être contactés. Vos leads existants deviennent Tier 1.",
+        desc: "Nous construisons votre liste d'entreprises et de contacts à partir de zéro, sur la base de votre client idéal. Avec des e-mails et numéros vérifiés. Les leads que vous avez déjà passent en premier.",
         tags: ["Recherche ICP", "Liste de comptes", "Enrichissement en cascade"],
       },
       {
         title: "Contacter",
-        desc: "Prospection multicanale : e-mail, appels, LinkedIn ou une combinaison. Chaque contact est sollicité plusieurs fois sur différents canaux jusqu'à obtenir une réponse claire.",
+        desc: "Nous appelons, envoyons des e-mails et utilisons LinkedIn. Nous contactons chaque personne plusieurs fois, par différents canaux, jusqu'à obtenir une réponse claire.",
         tags: ["Appels à froid", "Séquences e-mail", "LinkedIn"],
       },
       {
         title: "Planifier",
-        desc: "Les rendez-vous qualifiés arrivent directement dans votre agenda, avec contexte et notes de qualification, pour que vous arriviez parfaitement préparé.",
+        desc: "Les rendez-vous qualifiés arrivent directement dans votre agenda. Pour chaque rendez-vous, vous recevez un résumé de l'appel, pour bien vous préparer.",
         tags: ["Qualifié", "Avec contexte", "Dans votre agenda"],
       },
     ],
