@@ -394,7 +394,7 @@ $transcript = array_map(
     $history
 );
 
-$calendly = $cfg['calendly_url'] ?? 'https://calendly.com/soroush-redfoxx/30min';
+$calendly = $cfg['calendly_url'] ?? 'https://bookings.cloud.microsoft/bookwithme/user/f37dfc07bb7b41098c7c70e73712b226@redfoxx.be/meetingtype/uoAH8RhRM0y5uNN8mQ91zw2?anonymous&ismsaljsauthenabled&ep=mlink';
 $system = system_prompt($lang, $calendly);
 $tools = tools();
 $messages = $history;

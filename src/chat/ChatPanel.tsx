@@ -2,7 +2,7 @@ import { FormEvent, ReactNode, useEffect, useRef, useState } from "react";
 import { CalendarCheck, Send, X } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 import { pagePath } from "@/seo/site";
-import { CALENDLY_URL, CHAT_ENDPOINT, MAX_CHARS, MAX_USER_MESSAGES, WHATSAPP_NUMBER } from "./config";
+import { BOOKING_URL, CHAT_ENDPOINT, MAX_CHARS, MAX_USER_MESSAGES, WHATSAPP_NUMBER } from "./config";
 
 type Msg = { role: "user" | "assistant"; content: string };
 
@@ -19,13 +19,8 @@ const linkify = (text: string): ReactNode[] =>
   );
 type Booking = { name?: string; email?: string };
 
-const bookingUrl = ({ name, email }: Booking) => {
-  const q = new URLSearchParams();
-  if (name) q.set("name", name);
-  if (email) q.set("email", email);
-  const s = q.toString();
-  return s ? `${CALENDLY_URL}?${s}` : CALENDLY_URL;
-};
+// Bookings has no documented way to prefill name and email, so every visitor gets the same link.
+const bookingUrl = (_booking: Booking) => BOOKING_URL;
 
 const ChatPanel = ({ onClose }: { onClose: () => void }) => {
   const { lang, t } = useLang();
