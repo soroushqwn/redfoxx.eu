@@ -6,10 +6,10 @@ REDFOXX helps technical B2B companies win new customers through outbound prospec
 
 ## 1. Who is responsible?
 
-REDFOXX is the trade name of Soroush Qanawizian, a business under Belgian law.
+REDFOXX BV is a company under Belgian law.
 
 - Address: Liersesteenweg 97, 3200 Aarschot, Belgium
-- Company number: BE 0651.909.383
+- Company number: BE 1043.940.130 (RLE Leuven)
 - Email: info@redfoxx.be
 - Phone: +32 456 36 98 48
 

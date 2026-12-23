@@ -6,10 +6,10 @@ REDFOXX aide les entreprises B2B techniques à trouver de nouveaux clients grâc
 
 ## 1. Qui est responsable ?
 
-REDFOXX est le nom commercial de Soroush Qanawizian, entreprise de droit belge.
+REDFOXX BV est une société de droit belge.
 
 - Adresse : Liersesteenweg 97, 3200 Aarschot, Belgique
-- Numéro d'entreprise : BE 0651.909.383
+- Numéro d'entreprise : BE 1043.940.130 (RPM Leuven)
 - E-mail : info@redfoxx.be
 - Téléphone : +32 456 36 98 48
 
