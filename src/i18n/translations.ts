@@ -4,7 +4,7 @@ export type { Lang };
 const en = {
   home: {
     "badge": "Outbound & inbound sales · Technical B2B",
-    "title": "Outbound and inbound sales for technical B2B companies, fully outsourced.",
+    "title": "More qualified meetings for technical B2B companies.",
     "sub": "We find new prospects and handle every incoming lead fast. The result: more qualified conversations in your sales team's calendar.",
     "ctaPrimary": "Book an intro call",
     "tiles": [
@@ -416,7 +416,7 @@ export type Translations = typeof en;
 const nl: Translations = {
   home: {
     "badge": "Outbound & inbound sales · Technische B2B",
-    "title": "Outbound en inbound sales voor technische B2B-bedrijven, volledig uitbesteed.",
+    "title": "Meer gekwalificeerde afspraken voor technische B2B-bedrijven.",
     "sub": "Wij zoeken nieuwe prospects én werken elke binnenkomende lead snel weg. Zo komen er meer gekwalificeerde gesprekken in de agenda van jullie salesteam.",
     "ctaPrimary": "Plan een kennismakingsgesprek",
     "tiles": [
@@ -827,7 +827,7 @@ const nl: Translations = {
 const fr: Translations = {
   home: {
     "badge": "Ventes outbound & inbound · B2B technique",
-    "title": "Ventes outbound et inbound pour les entreprises B2B techniques, entièrement externalisées.",
+    "title": "Plus de rendez-vous qualifiés pour les entreprises B2B techniques.",
     "sub": "Nous trouvons de nouveaux prospects et traitons rapidement chaque lead entrant. Résultat : plus de rendez-vous qualifiés dans l'agenda de votre équipe commerciale.",
     "ctaPrimary": "Planifier un appel de découverte",
     "tiles": [

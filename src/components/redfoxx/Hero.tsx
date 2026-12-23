@@ -89,18 +89,15 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
             </motion.div>
 
             {isHome && (
-              <div className="mt-8 grid sm:grid-cols-2 gap-3 max-w-2xl">
+              <div className="mt-6 flex flex-wrap gap-x-8 gap-y-1">
                 {hm.tiles.map((tile, i) => (
                   <a
                     key={tile.title}
                     href={pagePath(i === 0 ? "outbound" : "inbound", lang)}
-                    className="group card-glass rounded-2xl p-4 hover:border-primary/40 transition-colors"
+                    className="group inline-flex min-h-11 items-center gap-1.5 text-sm font-medium underline decoration-border underline-offset-4 hover:decoration-primary"
                   >
-                    <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-primary">
-                      {i === 0 ? "Outbound" : "Inbound"}
-                    </p>
-                    <p className="mt-1.5 font-display font-semibold">{tile.title}</p>
-                    <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{tile.desc}</p>
+                    {tile.title}
+                    <ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-1" />
                   </a>
                 ))}
               </div>
