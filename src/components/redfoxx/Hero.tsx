@@ -7,6 +7,9 @@ import { HeroGrid } from "./HeroGrid";
 import { useLang } from "@/i18n/LanguageContext";
 import { pagePath } from "@/seo/site";
 
+// Country codes shown on the "dialing" card. Germany (+49) is left out on purpose.
+const DIAL_CODES = ["+32", "+31", "+33", "+44", "+352", "+41", "+45", "+46"];
+
 export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }) => {
   const isHome = variant === "home";
   const sectionRef = useRef<HTMLElement>(null);
@@ -178,7 +181,9 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               </div>
               <div>
                 <p className="text-xs font-mono text-muted-foreground">{h.cards.dialing}</p>
-                <p className="text-sm font-medium">{h.cards.dialingDetail}</p>
+                <p className="text-sm font-medium tabular-nums">
+                  {h.cards.dialingDetail.replace("+32", DIAL_CODES[rIdx % DIAL_CODES.length])}
+                </p>
               </div>
             </motion.div>
           </div>
