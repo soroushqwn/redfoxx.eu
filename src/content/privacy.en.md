@@ -1,15 +1,15 @@
 # REDFOXX Privacy Statement
 
-Last updated: 13 October 2026
+Last updated: 23 December 2026
 
 REDFOXX helps technical B2B companies win new customers through outbound prospecting (calling, email, LinkedIn) and the follow-up of inbound leads. In doing so, we process personal data. This statement explains which data we process, why, for how long, and what rights you have.
 
 ## 1. Who is responsible?
 
-REDFOXX is the trade name of Soroush Qanawizian, a business under Belgian law.
+REDFOXX BV is a company under Belgian law.
 
 - Address: Liersesteenweg 97, 3200 Aarschot, Belgium
-- Company number: BE 0651.909.383
+- Company number: BE 1043.940.130 (RLE Leuven)
 - Email: info@redfoxx.be
 - Phone: +32 456 36 98 48
 
@@ -20,7 +20,7 @@ We are the data controller for the processing described in this statement, excep
 - Website visitors: we only place analytics cookies (Google Analytics) with your consent via the cookie banner.
 - The chat on our website is an AI assistant, not a person. Your details only go to our team if you explicitly confirm this in the chat.
 - Business contacts we approach are found through public and professional sources. You can object at any time and we will not contact you again.
-- Calls with prospects and clients may be recorded and transcribed. We tell you at the start of the call.
+- We make a summary of calls with prospects and clients.
 - We do not sell personal data.
 
 ## 3. Which data, why, and on what legal basis
@@ -49,18 +49,18 @@ How it works:
 
 - To generate an answer, your messages are sent to the language model of Anthropic, which processes them as our processor. According to its terms, Anthropic stores inputs and outputs via the API temporarily (for a maximum of 30 days, or longer where needed to prevent abuse or required by law) and does not use them to train its models. The processing may take place outside the European Economic Area, with appropriate safeguards (see section 4.1).
 - We do not store chat conversations on our own server. Only if you ask to be contacted do we receive the conversation by email at info@redfoxx.be (via Microsoft 365).
-- If you book a call through the button in the chat, we pass the name and email address you gave in the chat to Calendly so the form is already filled in.
+- If you book a call through the button in the chat, we open our booking page at Microsoft Bookings. You enter your name and email address there yourself.
 - Do not share sensitive data in the chat (health, financial data, passwords).
 - Prefer a person? Email info@redfoxx.be or call +32 456 36 98 48.
 - The chat contains a link to continue on WhatsApp. If you click it, WhatsApp's (Meta's) privacy policy applies to that conversation.
 
-### 3.3 Booking a call via Calendly
+### 3.3 Booking a call via Microsoft Bookings
 
 | Data | Purpose | Legal basis |
 |---|---|---|
 | Name, email address, chosen time, any remarks | Planning and preparing an introductory call | Pre-contractual measures at your request (art. 6.1.b GDPR) |
 
-Calendly is embedded as a calendar on our website. Calendly may place its own cookies (see section 9).
+The button on our website opens our booking page at Microsoft Bookings (part of Microsoft 365). That page is not on our own website; Microsoft may place its own cookies there.
 
 ### 3.4 Business contacts we approach (prospecting)
 
@@ -80,13 +80,13 @@ This is our core activity. We approach companies, for ourselves or on behalf of 
 
 **Objection:** you can object to prospecting at any time, free of charge and without giving a reason (art. 21.2 GDPR). Reply to our message, tell us during the call, or email info@redfoxx.be. We then only keep your name and contact details on a suppression list so that we do not contact you again.
 
-### 3.5 Recordings and transcripts of calls
+### 3.5 Call summaries
 
 | Data | Purpose | Legal basis |
 |---|---|---|
-| Audio recording and automatic transcript of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
+| Summary of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; documenting agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
 
-We tell you at the start of the call that it is being recorded. If you do not want that, we stop the recording. For recordings and transcripts we use Fathom and Apollo.io.
+We write the summary ourselves or with AI. We use lemlist, Fathom and Apollo.io for this.
 
 ### 3.6 Clients, suppliers and partners
 
@@ -112,15 +112,14 @@ We do not sell personal data. We only share it with service providers who proces
 | Service provider | What |
 |---|---|
 | Hostinger | Hosting of the website |
-| Microsoft | Email and files (Microsoft 365, OneDrive), also for forwarding leads from the chat |
+| Microsoft | Email and files (Microsoft 365, OneDrive), also for forwarding leads from the chat, and appointment scheduling (Microsoft Bookings) |
 | Anthropic | AI chat on the website |
 | Google | Google Analytics (only with consent) |
 | CookieYes | Cookie consent |
-| Calendly | Appointment scheduling |
-| lemlist | Sending and following up email and call campaigns |
-| Apollo.io | Business contact data, email, recordings |
+| lemlist | Sending and following up email and call campaigns, reports of phone calls |
+| Apollo.io | Business contact data, email |
 | Clay | Enrichment of business contact data |
-| Fathom | Recording and transcription of calls |
+| Fathom | Call summaries |
 | Notion | Shared campaign reports and notes |
 | Dexxter | Invoicing and accounting |
 
@@ -132,7 +131,7 @@ Our staff and regular partners who run campaigns have access to the data they ne
 
 ### 4.3 When we work on behalf of a client
 
-When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and recordings with that client. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
+When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and call summaries with that client. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
 
 ## 5. How long do we keep data?
 
@@ -142,9 +141,9 @@ When we run a campaign or follow up inbound leads for a client, that client is t
 | Google Analytics | According to the setting in Google Analytics (maximum 14 months) |
 | Chat messages at Anthropic | Maximum 30 days (according to Anthropic's terms) |
 | Hashed IP address for chat security | In use for a maximum of 24 hours; the files are cleaned up automatically, usually within a few days |
-| Leads from the chat, Calendly and contact requests | 2 years after the last contact |
+| Leads from the chat, Microsoft Bookings and contact requests | 2 years after the last contact |
 | Prospects (business contacts) | 2 years after the last contact. On objection: deleted immediately, only name and contact details remain on the suppression list |
-| Recordings and transcripts | 6 months after the end of the campaign, unless the client asks for a shorter period |
+| Call summaries | 6 months after the end of the campaign, unless the client asks for a shorter period |
 | Data processed on behalf of a client | According to the agreement with the client; by default returned or deleted at the end of the assignment |
 | Clients and suppliers | Duration of the cooperation; invoices and accounting records 7 years (statutory retention period) |
 | Job applicants | Up to 6 months after the end of the procedure; with your consent up to 2 years for future vacancies |
@@ -180,7 +179,6 @@ We do not take decisions about people that are based solely on automated process
 | cookieyes-consent | CookieYes | Remembering your cookie choice | 1 year by default | No (necessary) |
 | _ga | Google Analytics | Distinguishing visitors for statistics | 2 years by default | Yes |
 | _ga_CMZ9MWK0XW | Google Analytics | Tracking the session for statistics | 2 years by default | Yes |
-| Calendly cookies | Calendly | Working of the embedded calendar | According to Calendly | See the cookie banner |
 
 The chat itself stores nothing in your browser (no cookies or local storage). You can change your choice at any time via the cookie settings of our cookie banner. The full, current list is in the CookieYes cookie banner, which scans the cookies on the site automatically.
 

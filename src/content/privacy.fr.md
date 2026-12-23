@@ -1,15 +1,15 @@
 # Déclaration de confidentialité REDFOXX
 
-Dernière mise à jour : 13 octobre 2026
+Dernière mise à jour : 23 décembre 2026
 
 REDFOXX aide les entreprises B2B techniques à trouver de nouveaux clients grâce à la prospection outbound (téléphone, e-mail, LinkedIn) et au suivi des leads entrants. Dans ce cadre, nous traitons des données à caractère personnel. Cette déclaration explique quelles données nous traitons, pourquoi, pendant combien de temps et quels sont vos droits.
 
 ## 1. Qui est responsable ?
 
-REDFOXX est le nom commercial de Soroush Qanawizian, entreprise de droit belge.
+REDFOXX BV est une société de droit belge.
 
 - Adresse : Liersesteenweg 97, 3200 Aarschot, Belgique
-- Numéro d'entreprise : BE 0651.909.383
+- Numéro d'entreprise : BE 1043.940.130 (RPM Leuven)
 - E-mail : info@redfoxx.be
 - Téléphone : +32 456 36 98 48
 
@@ -20,7 +20,7 @@ Nous sommes responsable du traitement pour les traitements décrits dans cette d
 - Visiteurs du site : nous ne plaçons des cookies d'analyse (Google Analytics) qu'avec votre consentement via la bannière de cookies.
 - Le chat sur notre site est un assistant IA, pas une personne. Vos données ne sont transmises à notre équipe que si vous le confirmez explicitement dans le chat.
 - Les contacts professionnels que nous approchons sont trouvés via des sources publiques et professionnelles. Vous pouvez vous opposer à tout moment et nous ne vous contacterons plus.
-- Les conversations avec des prospects et des clients peuvent être enregistrées et transcrites. Nous vous en informons au début de la conversation.
+- Nous rédigeons un résumé des conversations avec des prospects et des clients.
 - Nous ne vendons pas de données à caractère personnel.
 
 ## 3. Quelles données, pourquoi et sur quelle base juridique
@@ -49,18 +49,18 @@ Fonctionnement :
 
 - Pour générer une réponse, vos messages sont envoyés au modèle de langage d'Anthropic, qui les traite en tant que notre sous-traitant. Selon ses conditions, Anthropic conserve temporairement les entrées et sorties via l'API (30 jours au maximum, ou plus longtemps si nécessaire pour prévenir les abus ou si la loi l'exige) et ne les utilise pas pour entraîner ses modèles. Le traitement peut avoir lieu en dehors de l'Espace économique européen, avec des garanties appropriées (voir point 4.1).
 - Nous ne conservons pas les conversations du chat sur notre propre serveur. Ce n'est que si vous demandez à être contacté que nous recevons la conversation par e-mail à info@redfoxx.be (via Microsoft 365).
-- Si vous réservez un appel via le bouton du chat, nous transmettons à Calendly le nom et l'adresse e-mail que vous avez indiqués dans le chat afin de pré-remplir le formulaire.
+- Si vous réservez un appel via le bouton du chat, nous ouvrons notre page de réservation Microsoft Bookings. Vous y indiquez vous-même votre nom et votre adresse e-mail.
 - Ne partagez pas de données sensibles dans le chat (santé, données financières, mots de passe).
 - Vous préférez une personne ? Écrivez à info@redfoxx.be ou appelez le +32 456 36 98 48.
 - Le chat contient un lien pour continuer sur WhatsApp. Si vous cliquez dessus, la politique de confidentialité de WhatsApp (Meta) s'applique à cette conversation.
 
-### 3.3 Réserver un rendez-vous via Calendly
+### 3.3 Réserver un rendez-vous via Microsoft Bookings
 
 | Données | Finalité | Base juridique |
 |---|---|---|
 | Nom, adresse e-mail, moment choisi, éventuelles remarques | Planifier et préparer un appel de découverte | Mesures précontractuelles à votre demande (art. 6.1.b RGPD) |
 
-Calendly est intégré comme agenda sur notre site. Calendly peut placer ses propres cookies (voir point 9).
+Le bouton sur notre site ouvre notre page de réservation Microsoft Bookings (qui fait partie de Microsoft 365). Cette page ne se trouve pas sur notre propre site ; Microsoft peut y placer ses propres cookies.
 
 ### 3.4 Contacts professionnels que nous approchons (prospection)
 
@@ -80,13 +80,13 @@ C'est notre activité principale. Nous approchons des entreprises, pour nous-mê
 
 **Opposition :** vous pouvez vous opposer à tout moment à la prospection, gratuitement et sans motif (art. 21.2 RGPD). Répondez à notre message, dites-le pendant l'appel ou écrivez à info@redfoxx.be. Nous ne conservons alors que votre nom et vos coordonnées sur une liste d'exclusion afin de ne plus vous contacter.
 
-### 3.5 Enregistrements et transcriptions de conversations
+### 3.5 Résumés de conversations
 
 | Données | Finalité | Base juridique |
 |---|---|---|
-| Enregistrement audio et transcription automatique des appels téléphoniques et vidéo avec des prospects et des clients | Surveiller et améliorer la qualité de nos conversations ; compte rendu et suivi pour le client pour lequel nous appelons ; consigner correctement les accords | Intérêt légitime (art. 6.1.f RGPD) |
+| Résumé des appels téléphoniques et vidéo avec des prospects et des clients | Surveiller et améliorer la qualité de nos conversations ; compte rendu et suivi pour le client pour lequel nous appelons ; consigner correctement les accords | Intérêt légitime (art. 6.1.f RGPD) |
 
-Nous indiquons au début de la conversation qu'elle est enregistrée. Si vous ne le souhaitez pas, nous arrêtons l'enregistrement. Pour les enregistrements et transcriptions, nous utilisons Fathom et Apollo.io.
+Nous rédigeons le résumé nous-mêmes ou à l'aide de l'IA. Nous utilisons pour cela lemlist, Fathom et Apollo.io.
 
 ### 3.6 Clients, fournisseurs et partenaires
 
@@ -112,15 +112,14 @@ Nous ne vendons pas de données à caractère personnel. Nous ne les partageons 
 | Prestataire | Fonction |
 |---|---|
 | Hostinger | Hébergement du site |
-| Microsoft | E-mail et fichiers (Microsoft 365, OneDrive), y compris pour transmettre les leads du chat |
+| Microsoft | E-mail et fichiers (Microsoft 365, OneDrive), y compris pour transmettre les leads du chat, et planification de rendez-vous (Microsoft Bookings) |
 | Anthropic | Chat IA sur le site |
 | Google | Google Analytics (uniquement avec consentement) |
 | CookieYes | Consentement aux cookies |
-| Calendly | Planification de rendez-vous |
-| lemlist | Envoi et suivi de campagnes e-mail et d'appels |
-| Apollo.io | Coordonnées professionnelles, e-mail, enregistrements |
+| lemlist | Envoi et suivi de campagnes e-mail et d'appels, comptes rendus d'appels téléphoniques |
+| Apollo.io | Coordonnées professionnelles, e-mail |
 | Clay | Enrichissement de coordonnées professionnelles |
-| Fathom | Enregistrement et transcription de conversations |
+| Fathom | Résumés de conversations |
 | Notion | Rapports de campagne et notes partagés |
 | Dexxter | Facturation et comptabilité |
 
@@ -132,7 +131,7 @@ Nos collaborateurs et partenaires réguliers qui exécutent des campagnes ont ac
 
 ### 4.3 Lorsque nous travaillons pour le compte d'un client
 
-Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les enregistrements avec ce client. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
+Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les résumés des conversations avec ce client. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
 
 ## 5. Combien de temps conservons-nous les données ?
 
@@ -142,9 +141,9 @@ Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un 
 | Google Analytics | Selon le paramètre dans Google Analytics (14 mois au maximum) |
 | Messages du chat chez Anthropic | 30 jours au maximum (selon les conditions d'Anthropic) |
 | Adresse IP hachée pour la sécurité du chat | Utilisée 24 heures au maximum ; les fichiers sont nettoyés automatiquement, généralement en quelques jours |
-| Leads issus du chat, de Calendly et des demandes de contact | 2 ans après le dernier contact |
+| Leads issus du chat, de Microsoft Bookings et des demandes de contact | 2 ans après le dernier contact |
 | Prospects (contacts professionnels) | 2 ans après le dernier contact. En cas d'opposition : supprimés immédiatement, seuls le nom et les coordonnées restent sur la liste d'exclusion |
-| Enregistrements et transcriptions | 6 mois après la fin de la campagne, sauf si le client demande une durée plus courte |
+| Résumés de conversations | 6 mois après la fin de la campagne, sauf si le client demande une durée plus courte |
 | Données traitées pour le compte d'un client | Selon l'accord avec le client ; par défaut restituées ou supprimées à la fin de la mission |
 | Clients et fournisseurs | Durée de la collaboration ; factures et pièces comptables 7 ans (durée légale de conservation) |
 | Candidats | Jusqu'à 6 mois après la fin de la procédure ; avec votre consentement jusqu'à 2 ans pour de futures offres d'emploi |
@@ -180,7 +179,6 @@ Nous ne prenons pas de décisions concernant des personnes qui reposent uniqueme
 | cookieyes-consent | CookieYes | Mémoriser votre choix de cookies | 1 an par défaut | Non (nécessaire) |
 | _ga | Google Analytics | Distinguer les visiteurs pour les statistiques | 2 ans par défaut | Oui |
 | _ga_CMZ9MWK0XW | Google Analytics | Suivre la session pour les statistiques | 2 ans par défaut | Oui |
-| Cookies de Calendly | Calendly | Fonctionnement de l'agenda intégré | Selon Calendly | Voir la bannière de cookies |
 
 Le chat lui-même ne stocke rien dans votre navigateur (ni cookies ni stockage local). Vous pouvez modifier votre choix à tout moment via les paramètres de cookies de notre bannière. La liste complète et actuelle figure dans la bannière de cookies de CookieYes, qui analyse automatiquement les cookies du site.
 

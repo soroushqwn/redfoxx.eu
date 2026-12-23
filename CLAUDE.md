@@ -32,8 +32,8 @@ Pages: home, `/outbound`, `/inbound`, `/privacy` (all three languages) and `/job
 - Every page: one `<title>`, one description, one self-referencing canonical, hreflang for multilingual pages.
 - `public/.htaccess` is required on Hostinger (clean URLs, 404, HTTPS, www redirect). Keep it.
 - Don't invent facts, numbers, case studies, prices or response-time guarantees in copy. Pricing stays vague ("no fixed packages").
-- Decided by the owner: the real prospect names in the hero cards stay; French is a plus (not required) for the vacancy; the vacancy has no posting date, so there is deliberately no JobPosting structured data (Google requires a date).
-- Still open (ask the owner, don't guess): the "guaranteed 5:1 ROI" / "pay-per-demo" claims.
+- The hero cards use neutral descriptions, never real company names (confidentiality); French is a plus (not required) for the vacancy; the vacancy has no posting date, so there is deliberately no JobPosting structured data (Google requires a date).
+- Never promise a guaranteed ROI, pay-per-demo pricing or call recordings in the copy.
 
 ## Performance and hosting notes
 - Fonts are self-hosted via `@fontsource` (no Google Fonts requests: faster and GDPR-friendly). Don't add Google Fonts links.

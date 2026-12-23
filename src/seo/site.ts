@@ -43,36 +43,36 @@ type Meta = { title: string; description: string };
 export const META: Record<PageKey, Partial<Record<Lang, Meta>>> = {
   home: {
     nl: {
-      title: "REDFOXX | Outbound & inbound sales voor technische B2B",
+      title: "REDFOXX | Outbound GTM en sales voor technische B2B",
       description:
-        "REDFOXX neemt je outbound en inbound sales uit handen: nieuwe prospects zoeken en binnenkomende leads snel opvolgen. Voor technische B2B-bedrijven in België.",
+        "REDFOXX neemt je outbound go-to-market (GTM) van A tot Z over: listbuilding, bellen, mailen en afspraken in je agenda. Voor technische B2B in België.",
     },
     en: {
-      title: "REDFOXX | Outbound & inbound sales for technical B2B",
+      title: "REDFOXX | Outbound GTM and sales for technical B2B",
       description:
-        "REDFOXX takes outbound and inbound sales off your hands: finding new prospects and following up incoming leads fast. For technical B2B companies in Belgium.",
+        "REDFOXX takes over your outbound go-to-market (GTM) from A to Z: list building, calling, emailing and booked meetings. For technical B2B in Belgium.",
     },
     fr: {
-      title: "REDFOXX | Ventes outbound & inbound pour le B2B technique",
+      title: "REDFOXX | GTM outbound et ventes pour le B2B technique",
       description:
-        "REDFOXX prend en charge vos ventes outbound et inbound : prospection de nouveaux clients et suivi rapide des leads entrants. Pour le B2B technique en Belgique.",
+        "REDFOXX prend en charge votre go-to-market (GTM) outbound de A à Z : listes, appels, e-mails et rendez-vous. Pour le B2B technique en Belgique.",
     },
   },
   outbound: {
     nl: {
-      title: "Outbound sales uitbesteden | REDFOXX",
+      title: "Outbound GTM en sales uitbesteden in België | REDFOXX",
       description:
-        "Meer gekwalificeerde afspraken met technische B2B-prospects via telefoon, e-mail en LinkedIn. REDFOXX zet je outbound op en voert het uit.",
+        "Outbound GTM voor technische B2B: REDFOXX bouwt je lijst, belt en mailt je prospects en boekt gekwalificeerde afspraken. Van A tot Z uitbesteed.",
     },
     en: {
-      title: "Outsource outbound sales | REDFOXX",
+      title: "Outsource outbound GTM and sales in Belgium | REDFOXX",
       description:
-        "More qualified meetings with technical B2B prospects via phone, email and LinkedIn. REDFOXX sets up your outbound and runs it for you.",
+        "Outbound GTM for technical B2B: REDFOXX builds your list, calls and emails your prospects and books qualified meetings. Outsourced from A to Z.",
     },
     fr: {
-      title: "Externaliser vos ventes outbound | REDFOXX",
+      title: "Externaliser GTM outbound et ventes en Belgique | REDFOXX",
       description:
-        "Plus de rendez-vous qualifiés avec des prospects B2B techniques par téléphone, e-mail et LinkedIn. REDFOXX met en place et exécute votre outbound.",
+        "GTM outbound pour le B2B technique : REDFOXX construit votre liste, appelle et écrit à vos prospects et fixe des rendez-vous qualifiés. De A à Z.",
     },
   },
   inbound: {

@@ -141,7 +141,7 @@
 
   /* Client logo marquee — own timing so tool marquee is untouched */
   .marquee-clients {
-    animation: marquee 6s linear infinite;
+    animation: marquee 22s linear infinite;
     animation-timing-function: linear;
     will-change: transform;
     backface-visibility: hidden;
@@ -154,6 +154,56 @@
   }
 
 
+  /* Logo cloud: every logo drifts on its own path (x and y run at different speeds).
+     Phones get their own grid and smaller movements. */
+  .logo-cloud {
+    left: var(--lm);
+    top: var(--tm);
+    --amp: 0.7;
+    /* --px / --py: set by the mouse, icons step aside and glide back */
+    transform: translate(calc(-50% + var(--px, 0px)), calc(-50% + var(--py, 0px)));
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    mix-blend-mode: multiply; /* hides the white box some logo files carry */
+  }
+  @media (min-width: 768px) {
+    .logo-cloud {
+      left: var(--lt);
+      top: var(--tt);
+      --amp: 1;
+    }
+  }
+  @media (min-width: 1280px) {
+    .logo-cloud {
+      left: var(--ld);
+      top: var(--td);
+    }
+  }
+  .logo-cloud-x {
+    animation: logo-cloud-x var(--tx) ease-in-out var(--delay) infinite alternate;
+  }
+  .logo-cloud-y {
+    animation: logo-cloud-y var(--ty) ease-in-out var(--delay) infinite alternate;
+  }
+  @keyframes logo-cloud-x {
+    from { transform: translateX(calc(var(--dx) * var(--amp) * -1)); }
+    to { transform: translateX(calc(var(--dx) * var(--amp))); }
+  }
+  @keyframes logo-cloud-y {
+    from { transform: translateY(calc(var(--dy) * var(--amp) * -1)) rotate(calc(var(--rot) * -1)) scale(var(--scale)); }
+    to { transform: translateY(calc(var(--dy) * var(--amp))) rotate(var(--rot)) scale(var(--scale)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo-cloud-x { animation: none; }
+    .logo-cloud-y { animation: none; transform: scale(var(--scale)); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee,
+    .marquee-clients {
+      animation-play-state: paused;
+    }
+  }
+
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
@@ -164,6 +214,7 @@
     50% { transform: translateY(-14px); }
   }
   .animate-float { animation: float-y 6s ease-in-out infinite; }
+
 
   @keyframes pulse-ring {
     0% { transform: scale(0.9); opacity: 0.8; }

@@ -3,9 +3,9 @@ export type { Lang };
 
 const en = {
   home: {
-    "badge": "Outbound & inbound sales · Technical B2B",
-    "title": "Outbound and inbound sales for technical B2B companies, fully outsourced.",
-    "sub": "We find new prospects and handle every incoming lead fast. The result: more qualified conversations in your sales team's calendar.",
+    "badge": "Outbound GTM · Technical B2B",
+    "title": "More qualified meetings for technical B2B companies.",
+    "sub": "We take over your outbound from A to Z, from the company list to the meeting in your calendar. All you do is have the conversations.",
     "ctaPrimary": "Book an intro call",
     "tiles": [
       {
@@ -21,7 +21,7 @@ const en = {
     "servicesTitle": "Two services, one sales partner.",
     "servicesDesc": "Outbound, inbound or both. Every engagement is custom: no fixed packages.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Outbound sales management",
+    "outboundTitle": "Outbound GTM & sales management",
     "outboundDesc": "ICP research, list building and multichannel outreach by phone, email and LinkedIn. Qualified meetings, straight into your calendar.",
     "inboundTag": "Inbound",
     "inboundTitle": "Inbound lead management",
@@ -35,8 +35,8 @@ const en = {
         "desc": "REDFOXX is the extension of your sales team, working in your name and towards your goals."
       },
       {
-        "title": "Calls recorded",
-        "desc": "Every conversation is recorded and documented, so nothing gets lost."
+        "title": "A summary of every call",
+        "desc": "You get a short summary of every conversation, so nothing gets lost."
       },
       {
         "title": "Open reporting",
@@ -47,6 +47,9 @@ const en = {
         "desc": "All tools covered by REDFOXX. Zero extra tool costs for clients."
       }
     ],
+    "example": {"eyebrow": "Example", "title": "What does your salesperson know before the meeting?", "desc": "You get a short summary of every conversation. Your salesperson knows who is at the table, what is going on and how to open the meeting.", "label": "Fictional example: call with a wholesaler", "rows": [{"k": "Spoke with", "v": "The operations manager"}, {"k": "Today", "v": "Orders come in as PDFs. Two employees retype the order lines into the ERP system."}, {"k": "Trigger", "v": "At peak times, processing falls behind."}, {"k": "Question for the demo", "v": "What happens to an order when an item number is missing?"}, {"k": "Next step", "v": "Demo booked with the operations manager and the ERP owner."}]},
+    "az": {"eyebrow": "Outbound from A to Z", "title": "We do the groundwork. You take the meetings.", "desc": "List building, calling, emailing and follow-up: we take over the whole process.", "link": "See our outbound approach"},
+    "inboundSmall": {"title": "Want your incoming requests followed up too?", "desc": "When a price request, demo request or download comes in, we call the person back in your name, find out what they need and book the demo with the right salesperson. If we cannot reach someone, we keep following up until there is a clear answer.", "link": "More about inbound"},
     "whyEyebrow": "Why REDFOXX",
     "whyTitle": "Why companies choose REDFOXX.",
     "whyItems": [
@@ -201,7 +204,7 @@ const en = {
     language: "Language",
   },
   hero: {
-    badge: "Outbound Sales · Technical B2B",
+    badge: "Outbound GTM · Technical B2B",
     title1: "We book qualified",
     title2: "meetings for",
     titleAccent: "technical B2B",
@@ -213,18 +216,18 @@ const en = {
     cards: {
       meetingBooked: "Meeting booked",
       new: "NEW",
-      meetingDetail: "Operations Director · Spuntini — Thu",
+      meetingDetail: "Operations Director · Food company · Thu",
       meetingRotation: [
-        { detail: "Operations Director · Spuntini — Thu", isNew: true },
-        { detail: "Supply Chain Director · Poppies Bakeries — Wed", isNew: true },
-        { detail: "Operations Director · La William — Fri", isNew: false },
-        { detail: "General Manager · De Keyser Vleeswaren — Wed", isNew: true },
-        { detail: "COO · Westvlees — Tue", isNew: false },
-        { detail: "Operations Director · BekaertDeslee — Tue", isNew: true },
-        { detail: "ICT Manager · P&V Panels", isNew: true },
-        { detail: "Application Manager · Farys", isNew: false },
-        { detail: "General Manager · Vanhonsebrouck — Mon", isNew: true },
-        { detail: "Operations Manager · Meco — Thu", isNew: false },
+        { detail: "Operations Director · Food company · Thu", isNew: true },
+        { detail: "Supply Chain Director · Food manufacturer · Wed", isNew: true },
+        { detail: "Operations Director · Food manufacturer · Fri", isNew: false },
+        { detail: "General Manager · Food company · Wed", isNew: true },
+        { detail: "COO · Food company · Tue", isNew: false },
+        { detail: "Operations Director · Textile manufacturer · Tue", isNew: true },
+        { detail: "ICT Manager · Industrial company", isNew: true },
+        { detail: "Application Manager · Utility company", isNew: false },
+        { detail: "General Manager · Drinks manufacturer · Mon", isNew: true },
+        { detail: "Operations Manager · Technical company · Thu", isNew: false },
       ],
       replyRate: "Reply rate",
       dialing: "Dialing",
@@ -234,10 +237,10 @@ const en = {
     },
   },
   marquee: {
-    label: "Built on the modern outbound stack",
+    label: "We combine dozens of data sources and tools, so your list is right before we call.",
   },
   clients: {
-    label: "Trusted by ambitious B2B teams",
+    label: "Companies we work or have worked for",
   },
   problem: {
     eyebrow: "The Problem",
@@ -261,17 +264,17 @@ const en = {
     steps: [
       {
         title: "Build",
-        desc: "We build your prospect list from zero based on your ICP. Verified emails and phone numbers, ready to contact. Your existing leads become Tier 1.",
+        desc: "We build your list of companies and contacts from scratch, based on your ideal customer. With verified emails and phone numbers. Leads you already have come first.",
         tags: ["ICP research", "Account list", "Waterfall enrichment"],
       },
       {
         title: "Reach",
-        desc: "Multichannel outreach: cold email, cold calling, LinkedIn, or a combination. Every contact gets multiple touches across channels until we have a clear answer.",
+        desc: "We call, email and use LinkedIn. We approach every contact several times, through different channels, until we have a clear answer.",
         tags: ["Cold calls", "Email sequences", "LinkedIn"],
       },
       {
         title: "Book",
-        desc: "Qualified meetings land directly in your calendar. Every booking ships with context and qualification notes so you walk in fully prepped.",
+        desc: "Qualified meetings land straight in your calendar. With every meeting you get a summary of the call, so you start well prepared.",
         tags: ["Qualified", "Context-rich", "In your calendar"],
       },
     ],
@@ -317,7 +320,7 @@ const en = {
         highlight: true,
         tag: "Done For You",
         title: "Full Outbound Execution",
-        desc: "We run the entire outbound motion. Cold calling as primary, email follow-up, LinkedIn. Weekly Notion reports + recordings.",
+        desc: "We run the entire outbound motion. Cold calling as primary, email follow-up, LinkedIn. Weekly reports + a summary of every call.",
         items: ["Cold calling campaigns", "Personalized email follow-up", "LinkedIn outreach", "Weekly KPI dashboard"],
       },
       {
@@ -335,14 +338,14 @@ const en = {
     title1: "How we build your outbound",
     titleAccent: "machine",
     title2: ".",
-    desc: "Step by step. Tool by tool. The full stack we assemble under the hood.",
+    desc: "Step by step, from target audience to meeting.",
     steps: [
       { step: "STEP 01", title: "ICP & Account List", desc: "Define your Ideal Client Profile by sector, size, and deal value. Build targeted account lists with data." },
       { step: "STEP 02", title: "Waterfall Enrichment", desc: "Emails and phone numbers enriched via waterfall. If one source misses, the next fills the gap automatically." },
       { step: "STEP 03", title: "Signals & Personalization", desc: "Detect buying signals: hiring, news, funding, tech-stack changes. Generate personalized openers per contact." },
       { step: "STEP 04", title: "CRM & Data Management", desc: "Pipeline organized, activity tracked, integrated with your stack. Start simple, scale later." },
       { step: "STEP 05", title: "Multichannel Outreach", desc: "Cold emails, LinkedIn messages, and calls from one platform. Email + LinkedIn + phone = higher response." },
-      { step: "STEP 06", title: "Scheduling & Recordings", desc: "Meetings planned, recorded, transcribed. Every call becomes documented info that flows back to your CRM." },
+      { step: "STEP 06", title: "Scheduling & Summaries", desc: "Meetings planned in your calendar. You get a summary of every call, and that info flows back to your CRM." },
       { step: "STEP 07", title: "Automation", desc: "Data sync, automatic follow-ups, repetitive tasks eliminated. Layered on once the core stack runs." },
     ],
   },
@@ -367,10 +370,8 @@ const en = {
       { criterion: "List building from scratch (ICP + verified data)", cells: ["check", "cross", "Generic lists", "Depends"] },
       { criterion: "Integrated multichannel (call + email + LinkedIn)", cells: ["check", "Call only", "Email only", "Depends"] },
       { criterion: "Founder-led prospecting", cells: ["check", "cross", "cross", "Depends"] },
-      { criterion: "Calls recorded, open reporting", cells: ["check", "cross", "cross", "Depends"] },
-      { criterion: "Guaranteed 5:1 minimum ROI", cells: ["check", "cross", "cross", "cross"] },
+      { criterion: "Summary of every call, open reporting", cells: ["check", "Depends", "Depends", "Depends"] },
       { criterion: "Operational within 1 to 2 weeks", cells: ["check", "check", "Variable", "3 to 6 month ramp-up"] },
-      { criterion: "Pay-per-demo pricing model", cells: ["check", "cross", "cross", "Fixed salary"] },
     ],
     scrollHint: "Scroll",
     tagline: "We win. You win bigger.",
@@ -391,8 +392,9 @@ const en = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX — Outbound & inbound sales for technical B2B.",
+    rights: "REDFOXX · Outbound sales for technical B2B.",
     privacy: "Privacy statement",
+    legal: "REDFOXX BV · VAT BE 1043.940.130 · RLE Leuven",
   },
   chat: {
     open: "Chat with us",
@@ -417,9 +419,9 @@ export type Translations = typeof en;
 
 const nl: Translations = {
   home: {
-    "badge": "Outbound & inbound sales · Technische B2B",
-    "title": "Outbound en inbound sales voor technische B2B-bedrijven, volledig uitbesteed.",
-    "sub": "Wij zoeken nieuwe prospects én werken elke binnenkomende lead snel weg. Zo komen er meer gekwalificeerde gesprekken in de agenda van jullie salesteam.",
+    "badge": "Outbound GTM · Technische B2B",
+    "title": "Meer gekwalificeerde afspraken voor technische B2B-bedrijven.",
+    "sub": "Wij nemen jullie outbound van A tot Z over, van de lijst met bedrijven tot de afspraak in jullie agenda. Jullie doen enkel nog de gesprekken.",
     "ctaPrimary": "Plan een kennismakingsgesprek",
     "tiles": [
       {
@@ -435,7 +437,7 @@ const nl: Translations = {
     "servicesTitle": "Twee diensten, één salespartner.",
     "servicesDesc": "Outbound, inbound of allebei. Elk traject is op maat: geen vaste pakketten.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Outbound sales management",
+    "outboundTitle": "Outbound GTM & sales management",
     "outboundDesc": "ICP-onderzoek, lijsten opbouwen en multichannel outreach via telefoon, e-mail en LinkedIn. Gekwalificeerde afspraken, rechtstreeks in jullie agenda.",
     "inboundTag": "Inbound",
     "inboundTitle": "Inbound lead management",
@@ -449,8 +451,8 @@ const nl: Translations = {
         "desc": "REDFOXX is onderdeel van jullie salesteam en werkt in jullie naam, naar jullie doelen."
       },
       {
-        "title": "Gesprekken opgenomen",
-        "desc": "Elk gesprek wordt opgenomen en gedocumenteerd, zodat er niets verloren gaat."
+        "title": "Samenvatting van elk gesprek",
+        "desc": "Van elk gesprek krijgen jullie een korte samenvatting, zodat er niets verloren gaat."
       },
       {
         "title": "Open rapportage",
@@ -461,6 +463,9 @@ const nl: Translations = {
         "desc": "Alle tools zitten bij REDFOXX inbegrepen. Geen extra toolkosten voor klanten."
       }
     ],
+    "example": {"eyebrow": "Voorbeeld", "title": "Wat weet jullie verkoper vóór de afspraak?", "desc": "Van elk gesprek krijgen jullie een korte samenvatting. Zo weet jullie verkoper wie er aan tafel zit, wat er speelt en waarmee hij het gesprek kan openen.", "label": "Fictief voorbeeld: gesprek met een groothandel", "rows": [{"k": "Gesproken met", "v": "De operations manager"}, {"k": "Vandaag", "v": "Bestellingen komen binnen als pdf. Twee medewerkers typen de orderregels over in het ERP-systeem."}, {"k": "Aanleiding", "v": "Bij pieken loopt de verwerking achter."}, {"k": "Vraag voor de demo", "v": "Wat gebeurt er met een bestelling als een artikelnummer ontbreekt?"}, {"k": "Volgende stap", "v": "Demo ingepland met de operations manager en de ERP-verantwoordelijke."}]},
+    "az": {"eyebrow": "Outbound van A tot Z", "title": "Wij doen het voorwerk. Jullie doen de afspraken.", "desc": "Listbuilding, bellen, mailen en opvolgen: wij nemen het hele traject over.", "link": "Bekijk onze outbound-aanpak"},
+    "inboundSmall": {"title": "Ook jullie binnenkomende aanvragen opvolgen?", "desc": "Komt er een prijsaanvraag, demo-aanvraag of download binnen? Wij bellen de aanvrager terug in jullie naam, gaan na wat hij nodig heeft en plannen de demo bij de juiste verkoper. Wie we niet bereiken, blijven we opvolgen tot er een duidelijk antwoord is.", "link": "Meer over inbound"},
     "whyEyebrow": "Waarom REDFOXX",
     "whyTitle": "Waarom bedrijven voor REDFOXX kiezen.",
     "whyItems": [
@@ -469,8 +474,8 @@ const nl: Translations = {
         "desc": "We begrijpen technische producten en praten met beslissers in hun taal."
       },
       {
-        "title": "Aangestuurd door de oprichter",
-        "desc": "Prospectie en opvolging worden aangestuurd door de oprichter, niet uitbesteed aan een callcenter."
+        "title": "Aangestuurd door de founder",
+        "desc": "Prospectie en opvolging worden aangestuurd door de founder, niet uitbesteed aan een callcenter."
       },
       {
         "title": "Operationeel binnen 1 à 2 weken",
@@ -615,7 +620,7 @@ const nl: Translations = {
     language: "Taal",
   },
   hero: {
-    badge: "Outbound Sales · Technische B2B",
+    badge: "Outbound GTM · Technische B2B",
     title1: "We boeken gekwalificeerde",
     title2: "meetings voor",
     titleAccent: "technische B2B",
@@ -627,18 +632,18 @@ const nl: Translations = {
     cards: {
       meetingBooked: "Meeting geboekt",
       new: "NIEUW",
-      meetingDetail: "Operations Director · Spuntini — Do",
+      meetingDetail: "Operations Director · Voedingsbedrijf · Do",
       meetingRotation: [
-        { detail: "Operations Director · Spuntini — Do", isNew: true },
-        { detail: "Supply Chain Director · Poppies Bakeries — Woe", isNew: true },
-        { detail: "Operations Director · La William — Vr", isNew: false },
-        { detail: "General Manager · De Keyser Vleeswaren — Woe", isNew: true },
-        { detail: "COO · Westvlees — Di", isNew: false },
-        { detail: "Operations Director · BekaertDeslee — Di", isNew: true },
-        { detail: "ICT-manager · P&V Panels", isNew: true },
-        { detail: "Application Manager · Farys", isNew: false },
-        { detail: "General Manager · Vanhonsebrouck — Ma", isNew: true },
-        { detail: "Operations Manager · Meco — Do", isNew: false },
+        { detail: "Operations Director · Voedingsbedrijf · Do", isNew: true },
+        { detail: "Supply Chain Director · Voedingsproducent · Woe", isNew: true },
+        { detail: "Operations Director · Voedingsproducent · Vr", isNew: false },
+        { detail: "General Manager · Voedingsbedrijf · Woe", isNew: true },
+        { detail: "COO · Voedingsbedrijf · Di", isNew: false },
+        { detail: "Operations Director · Textielproducent · Di", isNew: true },
+        { detail: "ICT-manager · Industrieel bedrijf", isNew: true },
+        { detail: "Application Manager · Nutsbedrijf", isNew: false },
+        { detail: "General Manager · Drankenproducent · Ma", isNew: true },
+        { detail: "Operations Manager · Technisch bedrijf · Do", isNew: false },
       ],
       replyRate: "Antwoordratio",
       dialing: "Aan het bellen",
@@ -648,10 +653,10 @@ const nl: Translations = {
     },
   },
   marquee: {
-    label: "Gebouwd op de moderne outbound-stack",
+    label: "Wij combineren tientallen databronnen en tools, zodat jullie lijst klopt voor we bellen.",
   },
   clients: {
-    label: "Vertrouwd door ambitieuze B2B-teams",
+    label: "Bedrijven waarvoor we werkten of werken",
   },
   problem: {
     eyebrow: "Het probleem",
@@ -674,18 +679,18 @@ const nl: Translations = {
     desc: "Een simpele cyclus die zichzelf versterkt. Elke week scherpen we targeting, boodschap en timing verder aan.",
     steps: [
       {
-        title: "Opbouwen",
-        desc: "We zetten jullie prospectlijst vanaf nul op, op basis van jullie ICP. Geverifieerde mailadressen en telefoonnummers, klaar om te bellen of mailen. Bestaande leads krijgen Tier 1.",
+        title: "Build",
+        desc: "We bouwen jullie lijst van bedrijven en contactpersonen vanaf nul, op basis van jullie ideale klant. Met nagekeken mailadressen en telefoonnummers. Leads die jullie al hebben, komen eerst aan bod.",
         tags: ["ICP-onderzoek", "Accountlijst", "Waterfall enrichment"],
       },
       {
-        title: "Bereiken",
-        desc: "Multichannel: cold mail, telefoon, LinkedIn, of een combinatie. Elk contact krijgt meerdere touches over verschillende kanalen tot we een duidelijk antwoord hebben.",
+        title: "Reach",
+        desc: "We bellen, mailen en gebruiken LinkedIn. Elk contact benaderen we meerdere keren, via verschillende kanalen, tot we een duidelijk antwoord hebben.",
         tags: ["Cold calls", "Mailsequenties", "LinkedIn"],
       },
       {
-        title: "Boeken",
-        desc: "Gekwalificeerde meetings komen rechtstreeks in jullie agenda. Bij elke afspraak krijgen jullie context en notities mee, zodat jullie goed voorbereid het gesprek ingaan.",
+        title: "Book",
+        desc: "Gekwalificeerde afspraken komen rechtstreeks in jullie agenda. Bij elke afspraak krijgen jullie een samenvatting van het gesprek, zodat jullie goed voorbereid starten.",
         tags: ["Gekwalificeerd", "Met context", "In jullie agenda"],
       },
     ],
@@ -731,7 +736,7 @@ const nl: Translations = {
         highlight: true,
         tag: "Done For You",
         title: "Volledige outbound-uitvoering",
-        desc: "Wij draaien de hele outbound. Bellen als hoofdkanaal, mail-opvolging en LinkedIn ernaast. Wekelijks rapport in Notion + opnames van de gesprekken.",
+        desc: "Wij draaien de hele outbound. Bellen als hoofdkanaal, mail-opvolging en LinkedIn ernaast. Wekelijks rapport + een samenvatting van elk gesprek.",
         items: ["Cold calling-campagnes", "Persoonlijke mailopvolging", "LinkedIn-outreach", "Wekelijks KPI-dashboard"],
       },
       {
@@ -749,14 +754,14 @@ const nl: Translations = {
     title1: "Hoe we jullie outbound",
     titleAccent: "machine",
     title2: " bouwen.",
-    desc: "Stap voor stap. Tool per tool. De volledige stack die we onder de motorkap monteren.",
+    desc: "Stap voor stap, van doelgroep tot afspraak.",
     steps: [
       { step: "STAP 01", title: "ICP & account-lijst", desc: "Definieer jullie Ideal Client Profile per sector, grootte en dealwaarde. Bouw gerichte account-lijsten met data." },
       { step: "STAP 02", title: "Waterfall enrichment", desc: "E-mails en telefoonnummers verrijkt via waterfall. Mist één bron, de volgende vult automatisch aan." },
       { step: "STAP 03", title: "Signalen & personalisatie", desc: "Detecteer buying signals: hiring, nieuws, funding, tech-stack veranderingen. Genereer per contact gepersonaliseerde openers." },
       { step: "STAP 04", title: "CRM & databeheer", desc: "Pipeline georganiseerd, activiteit getrackt, geïntegreerd met jullie stack. Start simpel, schaal later." },
       { step: "STAP 05", title: "Multichannel outreach", desc: "Cold mails, LinkedIn-berichten en calls vanuit één platform. E-mail + LinkedIn + telefoon = hogere respons." },
-      { step: "STAP 06", title: "Planning & opnames", desc: "Meetings gepland, opgenomen, getranscribeerd. Elke call wordt gedocumenteerde info die terugvloeit naar jullie CRM." },
+      { step: "STAP 06", title: "Planning & samenvatting", desc: "Meetings gepland in jullie agenda. Van elk gesprek krijgen jullie een samenvatting, en die info vloeit terug naar jullie CRM." },
       { step: "STAP 07", title: "Automatisatie", desc: "Datasync, automatische follow-ups, repetitieve taken weg. Bovenop gelegd zodra de kernstack draait." },
     ],
   },
@@ -780,11 +785,9 @@ const nl: Translations = {
       { criterion: "Technische B2B-expertise", cells: ["check", "cross", "cross", "Afhankelijk"] },
       { criterion: "Lijsten opbouwen vanaf nul (ICP + geverifieerde data)", cells: ["check", "cross", "Generieke lijsten", "Afhankelijk"] },
       { criterion: "Multichannel geïntegreerd (bellen + mail + LinkedIn)", cells: ["check", "Enkel bellen", "Enkel mail", "Afhankelijk"] },
-      { criterion: "Prospectie aangestuurd door de oprichters", cells: ["check", "cross", "cross", "Afhankelijk"] },
-      { criterion: "Gesprekken opgenomen, open rapportage", cells: ["check", "cross", "cross", "Afhankelijk"] },
-      { criterion: "Minimaal 5:1 ROI gegarandeerd", cells: ["check", "cross", "cross", "cross"] },
+      { criterion: "Prospectie aangestuurd door de founder", cells: ["check", "cross", "cross", "Afhankelijk"] },
+      { criterion: "Samenvatting van elk gesprek, open rapportage", cells: ["check", "Afhankelijk", "Afhankelijk", "Afhankelijk"] },
       { criterion: "Operationeel binnen 1 à 2 weken", cells: ["check", "check", "Variabel", "3 à 6 maanden inwerktijd"] },
-      { criterion: "Pay-per-demo: jullie betalen per afspraak", cells: ["check", "cross", "cross", "Vast loon"] },
     ],
     scrollHint: "Scroll",
     tagline: "We win. You win bigger.", // slogan stays in English in every language
@@ -805,8 +808,9 @@ const nl: Translations = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX — Outbound & inbound sales voor technische B2B.",
+    rights: "REDFOXX · Outbound sales voor technische B2B.",
     privacy: "Privacyverklaring",
+    legal: "REDFOXX BV · BTW BE 1043.940.130 · RPR Leuven",
   },
   chat: {
     open: "Chat met ons",
@@ -830,9 +834,9 @@ const nl: Translations = {
 
 const fr: Translations = {
   home: {
-    "badge": "Ventes outbound & inbound · B2B technique",
-    "title": "Ventes outbound et inbound pour les entreprises B2B techniques, entièrement externalisées.",
-    "sub": "Nous trouvons de nouveaux prospects et traitons rapidement chaque lead entrant. Résultat : plus de rendez-vous qualifiés dans l'agenda de votre équipe commerciale.",
+    "badge": "GTM outbound · B2B technique",
+    "title": "Plus de rendez-vous qualifiés pour les entreprises B2B techniques.",
+    "sub": "Nous prenons en charge votre outbound de A à Z, de la liste d'entreprises au rendez-vous dans votre agenda. Il ne vous reste qu'à mener les entretiens.",
     "ctaPrimary": "Planifier un appel de découverte",
     "tiles": [
       {
@@ -848,7 +852,7 @@ const fr: Translations = {
     "servicesTitle": "Deux services, un seul partenaire commercial.",
     "servicesDesc": "Outbound, inbound ou les deux. Chaque collaboration est sur mesure : pas de forfaits fixes.",
     "outboundTag": "Outbound",
-    "outboundTitle": "Gestion des ventes outbound",
+    "outboundTitle": "GTM outbound et gestion des ventes",
     "outboundDesc": "Recherche ICP, constitution de listes et prospection multicanale par téléphone, e-mail et LinkedIn. Des rendez-vous qualifiés, directement dans votre agenda.",
     "inboundTag": "Inbound",
     "inboundTitle": "Gestion des leads inbound",
@@ -862,8 +866,8 @@ const fr: Translations = {
         "desc": "REDFOXX est le prolongement de votre équipe commerciale et travaille en votre nom, selon vos objectifs."
       },
       {
-        "title": "Appels enregistrés",
-        "desc": "Chaque conversation est enregistrée et documentée : rien ne se perd."
+        "title": "Un résumé de chaque appel",
+        "desc": "Vous recevez un court résumé de chaque conversation : rien ne se perd."
       },
       {
         "title": "Reporting transparent",
@@ -874,6 +878,9 @@ const fr: Translations = {
         "desc": "Tous les outils sont pris en charge par REDFOXX. Aucun coût d'outil supplémentaire."
       }
     ],
+    "example": {"eyebrow": "Exemple", "title": "Que sait votre commercial avant le rendez-vous ?", "desc": "Vous recevez un court résumé de chaque conversation. Votre commercial sait qui sera présent, quel est l'enjeu et comment ouvrir l'entretien.", "label": "Exemple fictif : appel avec un grossiste", "rows": [{"k": "Interlocuteur", "v": "Le responsable des opérations"}, {"k": "Aujourd'hui", "v": "Les commandes arrivent en PDF. Deux employés retapent les lignes de commande dans l'ERP."}, {"k": "Déclencheur", "v": "Lors des pics, le traitement prend du retard."}, {"k": "Question pour la démo", "v": "Que se passe-t-il quand une référence d'article manque ?"}, {"k": "Prochaine étape", "v": "Démo planifiée avec le responsable des opérations et le responsable ERP."}]},
+    "az": {"eyebrow": "L'outbound de A à Z", "title": "Nous préparons le terrain. Vous menez les rendez-vous.", "desc": "Constitution de listes, appels, e-mails et suivi : nous prenons en charge tout le parcours.", "link": "Découvrir notre approche outbound"},
+    "inboundSmall": {"title": "Vos demandes entrantes aussi ?", "desc": "Lorsqu'une demande de prix, une demande de démo ou un téléchargement arrive, nous rappelons la personne en votre nom, cernons son besoin et planifions la démo avec le bon commercial. Si nous ne parvenons pas à la joindre, nous poursuivons le suivi jusqu'à obtenir une réponse claire.", "link": "En savoir plus sur l'inbound"},
     "whyEyebrow": "Pourquoi REDFOXX",
     "whyTitle": "Pourquoi les entreprises choisissent REDFOXX.",
     "whyItems": [
@@ -1028,7 +1035,7 @@ const fr: Translations = {
     language: "Langue",
   },
   hero: {
-    badge: "Ventes outbound · B2B technique",
+    badge: "GTM outbound · B2B technique",
     title1: "Nous décrochons des",
     title2: "rendez-vous qualifiés pour",
     titleAccent: "les entreprises B2B",
@@ -1040,18 +1047,18 @@ const fr: Translations = {
     cards: {
       meetingBooked: "Rendez-vous fixé",
       new: "NOUVEAU",
-      meetingDetail: "Operations Director · Spuntini — jeu.",
+      meetingDetail: "Operations Director · Entreprise alimentaire · jeu.",
       meetingRotation: [
-        { detail: "Operations Director · Spuntini — jeu.", isNew: true },
-        { detail: "Supply Chain Director · Poppies Bakeries — mer.", isNew: true },
-        { detail: "Operations Director · La William — ven.", isNew: false },
-        { detail: "General Manager · De Keyser Vleeswaren — mer.", isNew: true },
-        { detail: "COO · Westvlees — mar.", isNew: false },
-        { detail: "Operations Director · BekaertDeslee — mar.", isNew: true },
-        { detail: "ICT Manager · P&V Panels", isNew: true },
-        { detail: "Application Manager · Farys", isNew: false },
-        { detail: "General Manager · Vanhonsebrouck — lun.", isNew: true },
-        { detail: "Operations Manager · Meco — jeu.", isNew: false },
+        { detail: "Operations Director · Entreprise alimentaire · jeu.", isNew: true },
+        { detail: "Supply Chain Director · Producteur alimentaire · mer.", isNew: true },
+        { detail: "Operations Director · Producteur alimentaire · ven.", isNew: false },
+        { detail: "General Manager · Entreprise alimentaire · mer.", isNew: true },
+        { detail: "COO · Entreprise alimentaire · mar.", isNew: false },
+        { detail: "Operations Director · Producteur textile · mar.", isNew: true },
+        { detail: "ICT Manager · Entreprise industrielle", isNew: true },
+        { detail: "Application Manager · Service public", isNew: false },
+        { detail: "General Manager · Producteur de boissons · lun.", isNew: true },
+        { detail: "Operations Manager · Entreprise technique · jeu.", isNew: false },
       ],
       replyRate: "Taux de réponse",
       dialing: "Appel en cours",
@@ -1061,10 +1068,10 @@ const fr: Translations = {
     },
   },
   marquee: {
-    label: "Construit sur une stack outbound moderne",
+    label: "Nous combinons des dizaines de sources de données et d'outils, pour que votre liste soit juste avant le premier appel.",
   },
   clients: {
-    label: "Ils nous font confiance",
+    label: "Entreprises pour lesquelles nous travaillons ou avons travaillé",
   },
   problem: {
     eyebrow: "Le problème",
@@ -1088,17 +1095,17 @@ const fr: Translations = {
     steps: [
       {
         title: "Construire",
-        desc: "Nous construisons votre liste de prospects à partir de zéro, sur la base de votre ICP. E-mails et numéros vérifiés, prêts à être contactés. Vos leads existants deviennent Tier 1.",
+        desc: "Nous construisons votre liste d'entreprises et de contacts à partir de zéro, sur la base de votre client idéal. Avec des e-mails et numéros vérifiés. Les leads que vous avez déjà passent en premier.",
         tags: ["Recherche ICP", "Liste de comptes", "Enrichissement en cascade"],
       },
       {
         title: "Contacter",
-        desc: "Prospection multicanale : e-mail, appels, LinkedIn ou une combinaison. Chaque contact est sollicité plusieurs fois sur différents canaux jusqu'à obtenir une réponse claire.",
+        desc: "Nous appelons, envoyons des e-mails et utilisons LinkedIn. Nous contactons chaque personne plusieurs fois, par différents canaux, jusqu'à obtenir une réponse claire.",
         tags: ["Appels à froid", "Séquences e-mail", "LinkedIn"],
       },
       {
         title: "Planifier",
-        desc: "Les rendez-vous qualifiés arrivent directement dans votre agenda, avec contexte et notes de qualification, pour que vous arriviez parfaitement préparé.",
+        desc: "Les rendez-vous qualifiés arrivent directement dans votre agenda. Pour chaque rendez-vous, vous recevez un résumé de l'appel, pour bien vous préparer.",
         tags: ["Qualifié", "Avec contexte", "Dans votre agenda"],
       },
     ],
@@ -1144,7 +1151,7 @@ const fr: Translations = {
         highlight: true,
         tag: "Clé en main",
         title: "Exécution outbound complète",
-        desc: "Nous gérons toute la démarche outbound. Appels comme canal principal, suivi par e-mail, LinkedIn. Rapports hebdomadaires dans Notion + enregistrements.",
+        desc: "Nous gérons toute la démarche outbound. Appels comme canal principal, suivi par e-mail, LinkedIn. Rapports hebdomadaires + un résumé de chaque appel.",
         items: ["Campagnes d'appels à froid", "Suivi personnalisé par e-mail", "Prospection LinkedIn", "Tableau de bord KPI hebdomadaire"],
       },
       {
@@ -1162,14 +1169,14 @@ const fr: Translations = {
     title1: "Comment nous construisons votre",
     titleAccent: "machine",
     title2: " outbound.",
-    desc: "Étape par étape. Outil par outil. Toute la stack que nous assemblons en coulisses.",
+    desc: "Étape par étape, du public cible au rendez-vous.",
     steps: [
       { step: "ÉTAPE 01", title: "ICP & liste de comptes", desc: "Définir votre profil client idéal par secteur, taille et valeur de deal. Constituer des listes de comptes ciblées sur la base de données." },
       { step: "ÉTAPE 02", title: "Enrichissement en cascade", desc: "E-mails et numéros enrichis en cascade. Si une source échoue, la suivante prend automatiquement le relais." },
       { step: "ÉTAPE 03", title: "Signaux & personnalisation", desc: "Détecter les signaux d'achat : recrutements, actualités, levées de fonds, changements technologiques. Générer des accroches personnalisées par contact." },
       { step: "ÉTAPE 04", title: "CRM & gestion des données", desc: "Pipeline organisé, activité suivie, intégration à vos outils. Commencer simple, évoluer ensuite." },
       { step: "ÉTAPE 05", title: "Prospection multicanale", desc: "E-mails, messages LinkedIn et appels depuis une seule plateforme. E-mail + LinkedIn + téléphone = plus de réponses." },
-      { step: "ÉTAPE 06", title: "Planification & enregistrements", desc: "Rendez-vous planifiés, enregistrés, transcrits. Chaque appel devient une information documentée qui alimente votre CRM." },
+      { step: "ÉTAPE 06", title: "Planification & résumés", desc: "Rendez-vous planifiés dans votre agenda. Vous recevez un résumé de chaque appel, et ces informations alimentent votre CRM." },
       { step: "ÉTAPE 07", title: "Automatisation", desc: "Synchronisation des données, relances automatiques, tâches répétitives supprimées. Ajoutée une fois la stack de base opérationnelle." },
     ],
   },
@@ -1194,10 +1201,8 @@ const fr: Translations = {
       { criterion: "Listes construites à partir de zéro (ICP + données vérifiées)", cells: ["check", "cross", "Listes génériques", "Variable"] },
       { criterion: "Multicanal intégré (appel + e-mail + LinkedIn)", cells: ["check", "Appels uniquement", "E-mail uniquement", "Variable"] },
       { criterion: "Prospection pilotée par le fondateur", cells: ["check", "cross", "cross", "Variable"] },
-      { criterion: "Appels enregistrés, reporting transparent", cells: ["check", "cross", "cross", "Variable"] },
-      { criterion: "ROI minimum de 5:1 garanti", cells: ["check", "cross", "cross", "cross"] },
+      { criterion: "Résumé de chaque appel, reporting transparent", cells: ["check", "Variable", "Variable", "Variable"] },
       { criterion: "Opérationnel en 1 à 2 semaines", cells: ["check", "check", "Variable", "3 à 6 mois de montée en puissance"] },
-      { criterion: "Modèle de paiement par démo", cells: ["check", "cross", "cross", "Salaire fixe"] },
     ],
     scrollHint: "Faire défiler",
     tagline: "We win. You win bigger.", // slogan stays in English in every language
@@ -1218,8 +1223,9 @@ const fr: Translations = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX — Ventes outbound & inbound pour le B2B technique.",
+    rights: "REDFOXX · Ventes outbound pour le B2B technique.",
     privacy: "Déclaration de confidentialité",
+    legal: "REDFOXX BV · TVA BE 1043.940.130 · RPM Leuven",
   },
   chat: {
     open: "Discuter avec nous",

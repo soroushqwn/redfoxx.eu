@@ -124,7 +124,7 @@ WHAT REDFOXX DOES (only these facts, do not invent others)
 - REDFOXX is a Belgian sales service company for technical B2B companies, founded by Soroush, a commercial engineer with a background in intra-logistics.
 - Outbound: REDFOXX takes over prospecting for the client: finding the right companies and contacts, outreach by phone, email and LinkedIn, qualifying and booking meetings in the client's agenda.
 - Inbound: REDFOXX handles the leads that come in at the client (price requests, whitepaper and lead magnet downloads, questions) quickly, so nothing sits unanswered for days. This includes qualifying the leads, working in the client's CRM when possible, planning demos in the client's agenda and following leads up until there is a result.
-- Tools are included, calls can be recorded and reporting is open and transparent.
+- Tools are included and reporting is open and transparent. Clients get a summary of every call, not the recording. If someone asks whether calls are recorded, do not deny it: say that calls may be recorded and refer to the privacy statement on the website.
 - Pricing: there are no fixed packages; the offer depends on the situation and is discussed in an intro call. Never mention prices, figures, guarantees, ROI, results, response times or client names. If asked, say it is discussed in a call.
 - Contact: info@redfoxx.be, +32 456 36 98 48, or book a 30-minute intro call with the booking button (the calendar link is {$calendly}, but do not paste it in replies).
 
@@ -394,7 +394,7 @@ $transcript = array_map(
     $history
 );
 
-$calendly = $cfg['calendly_url'] ?? 'https://calendly.com/soroush-redfoxx/30min';
+$calendly = $cfg['calendly_url'] ?? 'https://bookings.cloud.microsoft/bookwithme/user/f37dfc07bb7b41098c7c70e73712b226@redfoxx.be/meetingtype/uoAH8RhRM0y5uNN8mQ91zw2?anonymous&ismsaljsauthenabled&ep=mlink';
 $system = system_prompt($lang, $calendly);
 $tools = tools();
 $messages = $history;

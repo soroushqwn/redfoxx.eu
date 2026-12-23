@@ -1,11 +1,14 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Calendar, CheckCircle2, Inbox, Phone } from "lucide-react";
+import { ArrowRight, Calendar, CheckCircle2, Phone } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import foxEmblem from "@/assets/redfoxx-3d.webp";
 import { HeroGrid } from "./HeroGrid";
 import { useLang } from "@/i18n/LanguageContext";
 import { pagePath } from "@/seo/site";
+
+// Country codes shown on the "dialing" card. Germany (+49) is left out on purpose.
+const DIAL_CODES = ["+32", "+31", "+33", "+44", "+352", "+41", "+45", "+46"];
 
 export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }) => {
   const isHome = variant === "home";
@@ -14,20 +17,13 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
   const h = t.hero;
   const hm = t.home;
   const rotations = h.cards.meetingRotation;
-  const inboundSteps = h.cards.inboundSteps;
   const [rIdx, setRIdx] = useState(0);
-  const [iIdx, setIIdx] = useState(0);
   useEffect(() => {
     const id = setInterval(() => setRIdx((i) => (i + 1) % rotations.length), 2800);
     return () => clearInterval(id);
   }, [rotations.length]);
-  useEffect(() => {
-    if (!isHome) return;
-    const id = setInterval(() => setIIdx((i) => (i + 1) % inboundSteps.length), 2200);
-    return () => clearInterval(id);
-  }, [isHome, inboundSteps.length]);
   return (
-    <section ref={sectionRef} className="relative overflow-hidden pt-36 pb-24 md:pt-44 md:pb-32">
+    <section ref={sectionRef} className="relative overflow-hidden pt-28 pb-16 md:pt-44 md:pb-32">
       <HeroGrid sectionRef={sectionRef} />
       <div className="absolute inset-x-0 top-0 h-[800px] bg-gradient-ember pointer-events-none" />
       <div className="absolute left-1/2 top-20 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/20 blur-[120px] pointer-events-none" />
@@ -66,29 +62,11 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               {isHome ? hm.sub : h.desc}
             </p>
 
-            {isHome && (
-              <div className="mt-8 grid sm:grid-cols-2 gap-3 max-w-2xl">
-                {hm.tiles.map((tile, i) => (
-                  <a
-                    key={tile.title}
-                    href={pagePath(i === 0 ? "outbound" : "inbound", lang)}
-                    className="group card-glass rounded-2xl p-4 hover:border-primary/40 transition-colors"
-                  >
-                    <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-primary">
-                      {i === 0 ? "Outbound" : "Inbound"}
-                    </p>
-                    <p className="mt-1.5 font-display font-semibold">{tile.title}</p>
-                    <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{tile.desc}</p>
-                  </a>
-                ))}
-              </div>
-            )}
-
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.25 }}
-              className="mt-10 flex flex-wrap items-center gap-4"
+              className="mt-8 flex flex-wrap items-center gap-4"
             >
               <a
                 href="#contact"
@@ -106,6 +84,16 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               </a>}
             </motion.div>
 
+            {isHome && (
+              <a
+                href={pagePath("outbound", lang)}
+                className="group mt-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium underline decoration-border underline-offset-4 hover:decoration-primary"
+              >
+                {hm.az.link}
+                <ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-1" />
+              </a>
+            )}
+
             {!isHome && <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -121,7 +109,8 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
             </motion.div>}
           </div>
 
-          <div className="relative h-[520px] hidden lg:block">
+          {/* Same visual on every screen size: the floating fox with its cards, smaller on phones */}
+          <div className="relative mx-auto h-[360px] w-full max-w-sm lg:h-[520px] lg:max-w-none">
             <motion.img
               src={foxEmblem}
               alt="REDFOXX emblem"
@@ -132,14 +121,14 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute inset-0 m-auto h-[420px] w-[420px] object-contain drop-shadow-[0_30px_80px_rgba(203,3,3,0.45)] animate-float"
+              className="absolute inset-0 m-auto h-[250px] w-[250px] lg:h-[420px] lg:w-[420px] object-contain drop-shadow-[0_30px_80px_rgba(203,3,3,0.45)] animate-float"
             />
 
             <motion.div
               initial={{ opacity: 0, y: 30, x: -20 }}
               animate={{ opacity: 1, y: 0, x: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="absolute top-4 -left-4 card-glass rounded-2xl p-4 w-64 shadow-card"
+              className="absolute top-0 left-0 lg:top-4 lg:-left-4 card-glass rounded-2xl p-3 lg:p-4 w-60 lg:w-64 shadow-card"
             >
               <div className="flex items-start gap-3">
                 <div className="h-9 w-9 rounded-lg bg-gradient-primary flex items-center justify-center shrink-0">
@@ -185,7 +174,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1 }}
-              className="absolute bottom-0 left-6 card-glass rounded-2xl p-3 flex items-center gap-3 shadow-card"
+              className="absolute bottom-0 right-0 lg:right-auto lg:left-6 card-glass rounded-2xl p-3 flex items-center gap-3 shadow-card"
             >
               <div className="relative h-9 w-9 rounded-full bg-primary/15 flex items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-primary/30 animate-pulse-ring" />
@@ -193,40 +182,11 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               </div>
               <div>
                 <p className="text-xs font-mono text-muted-foreground">{h.cards.dialing}</p>
-                <p className="text-sm font-medium">{h.cards.dialingDetail}</p>
+                <p className="text-sm font-medium tabular-nums">
+                  {h.cards.dialingDetail.replace("+32", DIAL_CODES[rIdx % DIAL_CODES.length])}
+                </p>
               </div>
             </motion.div>
-            {isHome && (
-              <motion.div
-                initial={{ opacity: 0, y: 20, x: 20 }}
-                animate={{ opacity: 1, y: 0, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.8 }}
-                className="absolute bottom-24 -right-4 card-glass rounded-2xl p-4 w-60 shadow-card"
-              >
-                <div className="flex items-start gap-3">
-                  <div className="h-9 w-9 rounded-lg bg-gradient-primary flex items-center justify-center shrink-0">
-                    <Inbox className="h-4 w-4 text-primary-foreground" />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-sm font-medium">{h.cards.inboundLabel}</p>
-                    <div className="relative h-4 mt-0.5 overflow-hidden">
-                      <AnimatePresence mode="wait">
-                        <motion.p
-                          key={iIdx}
-                          initial={{ y: 12, opacity: 0 }}
-                          animate={{ y: 0, opacity: 1 }}
-                          exit={{ y: -12, opacity: 0 }}
-                          transition={{ duration: 0.35 }}
-                          className="text-xs text-muted-foreground truncate"
-                        >
-                          {inboundSteps[iIdx]}
-                        </motion.p>
-                      </AnimatePresence>
-                    </div>
-                  </div>
-                </div>
-              </motion.div>
-            )}
           </div>
         </div>
       </div>

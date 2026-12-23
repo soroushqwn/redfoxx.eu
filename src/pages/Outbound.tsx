@@ -4,7 +4,6 @@ import { ClientMarquee } from "@/components/redfoxx/ClientMarquee";
 import { LogoMarquee } from "@/components/redfoxx/LogoMarquee";
 import { Problem } from "@/components/redfoxx/Problem";
 import { HowItWorks } from "@/components/redfoxx/HowItWorks";
-import { ForWhom } from "@/components/redfoxx/ForWhom";
 import { Services } from "@/components/redfoxx/Services";
 import { System } from "@/components/redfoxx/System";
 import { WhyRedfoxx } from "@/components/redfoxx/WhyRedfoxx";
@@ -22,7 +21,6 @@ const Outbound = () => {
       <ClientMarquee />
       <Problem />
       <HowItWorks />
-      <ForWhom />
       <Services />
       <LogoMarquee />
       <System />

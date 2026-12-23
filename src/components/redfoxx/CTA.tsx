@@ -6,7 +6,7 @@ import soroushPhoto from "@/assets/soroush.jpg";
 import helenaPhoto from "@/assets/helena.jpg";
 import { HeroGrid } from "./HeroGrid";
 import { useLang } from "@/i18n/LanguageContext";
-import { CALENDLY_URL } from "@/chat/config";
+import { BOOKING_URL } from "@/chat/config";
 import { pagePath } from "@/seo/site";
 
 
@@ -35,7 +35,7 @@ export const CTA = () => {
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
-              href={CALENDLY_URL}
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full bg-gradient-primary px-7 py-4 text-base font-medium text-primary-foreground shadow-ember hover:scale-[1.02] transition-transform"
@@ -43,21 +43,6 @@ export const CTA = () => {
               {c.button}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
-          </div>
-
-          <div
-            className="mt-10 mx-auto rounded-2xl overflow-hidden border border-border bg-card/40 backdrop-blur"
-            style={{ minWidth: "320px", height: "700px" }}
-          >
-            <iframe
-              src={`${CALENDLY_URL}?embed_type=Inline&hide_gdpr_banner=1`}
-              title={c.iframeTitle}
-              width="100%"
-              height="100%"
-              frameBorder="0"
-              loading="lazy"
-              className="w-full h-full"
-            />
           </div>
 
           <div className="mt-12 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-base text-muted-foreground">
@@ -142,6 +127,7 @@ export const Footer = () => {
             {t.footer.privacy}
           </Link>
         </div>
+        <p className="mt-6 text-center text-xs text-muted-foreground">{t.footer.legal}</p>
       </div>
     </footer>
   );
