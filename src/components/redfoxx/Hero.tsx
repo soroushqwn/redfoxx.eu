@@ -23,7 +23,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
     return () => clearInterval(id);
   }, [rotations.length]);
   return (
-    <section ref={sectionRef} className="relative overflow-hidden pt-24 pb-20 md:pt-44 md:pb-32">
+    <section ref={sectionRef} className="relative overflow-hidden pt-28 pb-16 md:pt-44 md:pb-32">
       <HeroGrid sectionRef={sectionRef} />
       <div className="absolute inset-x-0 top-0 h-[800px] bg-gradient-ember pointer-events-none" />
       <div className="absolute left-1/2 top-20 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/20 blur-[120px] pointer-events-none" />
@@ -31,15 +31,6 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
       <div className="container relative">
         <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-center">
           <div>
-            {/* Phones and tablets: the 3D fox small and still, above the headline */}
-            <img
-              src={foxEmblem}
-              alt=""
-              width={112}
-              height={112}
-              decoding="async"
-              className="lg:hidden mb-4 h-24 w-24 object-contain drop-shadow-[0_12px_28px_rgba(203,3,3,0.35)]"
-            />
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -116,6 +107,16 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
                 </div>
               ))}
             </motion.div>}
+            {/* Phones and tablets: the 3D fox, still, below the text and the button */}
+            <img
+              src={foxEmblem}
+              alt=""
+              width={176}
+              height={176}
+              loading="lazy"
+              decoding="async"
+              className="lg:hidden mx-auto mt-10 h-44 w-44 object-contain drop-shadow-[0_18px_40px_rgba(203,3,3,0.35)]"
+            />
           </div>
 
           <div className="relative h-[520px] hidden lg:block">
