@@ -136,24 +136,26 @@ export const WhyShort = () => {
   const h = t.home;
   return (
     <section id="why" className="relative py-24 md:py-32">
-      <div className="container">
-        <div className="max-w-2xl mb-14">
+      <div className="container grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-20">
+        <div>
           <Eyebrow>{h.whyEyebrow}</Eyebrow>
           <h2 className="text-4xl md:text-5xl font-display font-semibold text-balance">{h.whyTitle}</h2>
+          <p lang="en" className="mt-8 text-2xl md:text-3xl font-display font-semibold gradient-text">{t.comparison.tagline}</p>
         </div>
-        <div className="grid md:grid-cols-3 gap-5">
+        <ul className="divide-y divide-border border-y border-border">
           {h.whyItems.map((it, i) => {
             const Icon = WHY_ICONS[i % WHY_ICONS.length];
             return (
-              <div key={it.title} className="card-glass rounded-2xl p-7">
-                <Icon className="h-6 w-6 text-primary-glow" />
-                <h3 className="mt-5 text-xl font-display font-semibold">{it.title}</h3>
-                <p className="mt-2 text-muted-foreground leading-relaxed">{it.desc}</p>
-              </div>
+              <li key={it.title} className="flex gap-5 py-7">
+                <Icon className="mt-1 h-6 w-6 shrink-0 text-primary-glow" aria-hidden="true" />
+                <div>
+                  <h3 className="text-xl font-display font-semibold">{it.title}</h3>
+                  <p className="mt-2 text-muted-foreground leading-relaxed">{it.desc}</p>
+                </div>
+              </li>
             );
           })}
-        </div>
-        <p lang="en" className="mt-12 text-2xl md:text-3xl font-display font-semibold gradient-text">{t.comparison.tagline}</p>
+        </ul>
       </div>
     </section>
   );
