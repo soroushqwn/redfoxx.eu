@@ -107,19 +107,10 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
                 </div>
               ))}
             </motion.div>}
-            {/* Phones and tablets: the 3D fox, still, below the text and the button */}
-            <img
-              src={foxEmblem}
-              alt=""
-              width={176}
-              height={176}
-              loading="lazy"
-              decoding="async"
-              className="lg:hidden mx-auto mt-10 h-44 w-44 object-contain animate-float-lively drop-shadow-[0_18px_40px_rgba(203,3,3,0.35)]"
-            />
           </div>
 
-          <div className="relative h-[520px] hidden lg:block">
+          {/* Same visual on every screen size: the floating fox with its cards, smaller on phones */}
+          <div className="relative mx-auto h-[360px] w-full max-w-sm lg:h-[520px] lg:max-w-none">
             <motion.img
               src={foxEmblem}
               alt="REDFOXX emblem"
@@ -130,14 +121,14 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute inset-0 m-auto h-[420px] w-[420px] object-contain drop-shadow-[0_30px_80px_rgba(203,3,3,0.45)] animate-float"
+              className="absolute inset-0 m-auto h-[250px] w-[250px] lg:h-[420px] lg:w-[420px] object-contain drop-shadow-[0_30px_80px_rgba(203,3,3,0.45)] animate-float"
             />
 
             <motion.div
               initial={{ opacity: 0, y: 30, x: -20 }}
               animate={{ opacity: 1, y: 0, x: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="absolute top-4 -left-4 card-glass rounded-2xl p-4 w-64 shadow-card"
+              className="absolute top-0 left-0 lg:top-4 lg:-left-4 card-glass rounded-2xl p-3 lg:p-4 w-60 lg:w-64 shadow-card"
             >
               <div className="flex items-start gap-3">
                 <div className="h-9 w-9 rounded-lg bg-gradient-primary flex items-center justify-center shrink-0">
@@ -183,7 +174,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1 }}
-              className="absolute bottom-0 left-6 card-glass rounded-2xl p-3 flex items-center gap-3 shadow-card"
+              className="absolute bottom-0 right-0 lg:right-auto lg:left-6 card-glass rounded-2xl p-3 flex items-center gap-3 shadow-card"
             >
               <div className="relative h-9 w-9 rounded-full bg-primary/15 flex items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-primary/30 animate-pulse-ring" />
