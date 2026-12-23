@@ -234,7 +234,7 @@ const en = {
     },
   },
   marquee: {
-    label: "Built on the modern outbound stack",
+    label: "The data sources and tools behind our list building",
   },
   clients: {
     label: "Trusted by ambitious B2B teams",
@@ -335,7 +335,7 @@ const en = {
     title1: "How we build your outbound",
     titleAccent: "machine",
     title2: ".",
-    desc: "Step by step. Tool by tool. The full stack we assemble under the hood.",
+    desc: "Step by step, from target audience to meeting.",
     steps: [
       { step: "STEP 01", title: "ICP & Account List", desc: "Define your Ideal Client Profile by sector, size, and deal value. Build targeted account lists with data." },
       { step: "STEP 02", title: "Waterfall Enrichment", desc: "Emails and phone numbers enriched via waterfall. If one source misses, the next fills the gap automatically." },
@@ -646,7 +646,7 @@ const nl: Translations = {
     },
   },
   marquee: {
-    label: "Gebouwd op de moderne outbound-stack",
+    label: "De databronnen en tools achter onze listbuilding",
   },
   clients: {
     label: "Vertrouwd door ambitieuze B2B-teams",
@@ -747,7 +747,7 @@ const nl: Translations = {
     title1: "Hoe we jullie outbound",
     titleAccent: "machine",
     title2: " bouwen.",
-    desc: "Stap voor stap. Tool per tool. De volledige stack die we onder de motorkap monteren.",
+    desc: "Stap voor stap, van doelgroep tot afspraak.",
     steps: [
       { step: "STAP 01", title: "ICP & account-lijst", desc: "Definieer jullie Ideal Client Profile per sector, grootte en dealwaarde. Bouw gerichte account-lijsten met data." },
       { step: "STAP 02", title: "Waterfall enrichment", desc: "E-mails en telefoonnummers verrijkt via waterfall. Mist één bron, de volgende vult automatisch aan." },
@@ -1057,7 +1057,7 @@ const fr: Translations = {
     },
   },
   marquee: {
-    label: "Construit sur une stack outbound moderne",
+    label: "Les sources de données et outils derrière nos listes",
   },
   clients: {
     label: "Ils nous font confiance",
@@ -1158,7 +1158,7 @@ const fr: Translations = {
     title1: "Comment nous construisons votre",
     titleAccent: "machine",
     title2: " outbound.",
-    desc: "Étape par étape. Outil par outil. Toute la stack que nous assemblons en coulisses.",
+    desc: "Étape par étape, du public cible au rendez-vous.",
     steps: [
       { step: "ÉTAPE 01", title: "ICP & liste de comptes", desc: "Définir votre profil client idéal par secteur, taille et valeur de deal. Constituer des listes de comptes ciblées sur la base de données." },
       { step: "ÉTAPE 02", title: "Enrichissement en cascade", desc: "E-mails et numéros enrichis en cascade. Si une source échoue, la suivante prend automatiquement le relais." },

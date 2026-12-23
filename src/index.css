@@ -154,6 +154,29 @@
   }
 
 
+  /* Logo cloud: every logo drifts on its own path (x and y run at different speeds) */
+  .logo-cloud-x {
+    margin: -22px 0 0 -55px;
+    animation: logo-cloud-x var(--tx) ease-in-out var(--delay) infinite alternate;
+    will-change: transform;
+  }
+  .logo-cloud-y {
+    animation: logo-cloud-y var(--ty) ease-in-out var(--delay) infinite alternate;
+    will-change: transform;
+  }
+  @keyframes logo-cloud-x {
+    from { transform: translateX(calc(var(--dx) * -1)); }
+    to { transform: translateX(var(--dx)); }
+  }
+  @keyframes logo-cloud-y {
+    from { transform: translateY(calc(var(--dy) * -1)) rotate(calc(var(--rot) * -1)) scale(var(--scale)); }
+    to { transform: translateY(var(--dy)) rotate(var(--rot)) scale(var(--scale)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo-cloud-x { animation: none; }
+    .logo-cloud-y { animation: none; transform: scale(var(--scale)); }
+  }
+
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }

@@ -1,6 +1,5 @@
+import type { CSSProperties } from "react";
 import aircall from "@/assets/logos/aircall.png";
-import airtable from "@/assets/logos/airtable.png";
-import apify from "@/assets/logos/apify.png";
 import apollo from "@/assets/logos/apollo.png";
 import calendly from "@/assets/logos/calendly.png";
 import claude from "@/assets/logos/claude.png";
@@ -9,71 +8,72 @@ import fathom from "@/assets/logos/fathom.png";
 import findymail from "@/assets/logos/findymail.png";
 import googleMeet from "@/assets/logos/google-meet.png";
 import hubspot from "@/assets/logos/hubspot.png";
-import hunter from "@/assets/logos/hunter.png";
-import instantly from "@/assets/logos/instantly.png";
 import lemlist from "@/assets/logos/lemlist.png";
-import n8n from "@/assets/logos/n8n.png";
 import notion from "@/assets/logos/notion.png";
-import phantombuster from "@/assets/logos/phantombuster.webp";
 import prospeo from "@/assets/logos/prospeo.png";
 import salesNav from "@/assets/logos/sales-nav.png";
-import smartlead from "@/assets/logos/smartlead.png";
 import teams from "@/assets/logos/teams.png";
-import zapier from "@/assets/logos/zapier.png";
+import { useLang } from "@/i18n/LanguageContext";
 
-const tools = [
-  { name: "Apollo.io", src: apollo },
-  { name: "Clay", src: clay },
-  { name: "HubSpot", src: hubspot },
-  { name: "Lemlist", src: lemlist },
-  { name: "Instantly", src: instantly },
-  { name: "Smartlead", src: smartlead },
-  { name: "LinkedIn Sales Navigator", src: salesNav },
-  { name: "Aircall", src: aircall },
-  { name: "PhantomBuster", src: phantombuster },
-  { name: "Findymail", src: findymail },
-  { name: "Hunter", src: hunter },
-  { name: "Prospeo", src: prospeo },
-  { name: "Apify", src: apify },
-  { name: "Notion", src: notion },
-  { name: "Airtable", src: airtable },
-  { name: "n8n", src: n8n },
-  { name: "Zapier", src: zapier },
-  { name: "Calendly", src: calendly },
-  { name: "Google Meet", src: googleMeet },
-  { name: "Microsoft Teams", src: teams },
-  { name: "Fathom", src: fathom },
-  { name: "Claude", src: claude },
+// Only tools and data sources REDFOXX really uses (directly or through an enrichment
+// waterfall). Add a logo here only after the owner confirmed it. No names are shown.
+const logos = [
+  apollo, clay, lemlist, prospeo, findymail, salesNav, hubspot,
+  notion, fathom, calendly, googleMeet, teams, aircall, claude,
 ];
 
-import { useLang } from "@/i18n/LanguageContext";
+// Small seeded generator: the same layout on the server and in the browser.
+const seeded = (seed: number) => () => {
+  seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+
+const COLS = Math.ceil(Math.sqrt(logos.length * 2.2));
+const ROWS = Math.ceil(logos.length / COLS);
+const rand = seeded(7);
+const items = logos.map((src, i) => {
+  const col = i % COLS;
+  const row = Math.floor(i / COLS);
+  return {
+    src,
+    style: {
+      left: `${((col + 0.5 + (rand() - 0.5) * 0.5) / COLS) * 100}%`,
+      top: `${((row + 0.5 + (rand() - 0.5) * 0.4) / ROWS) * 100}%`,
+      "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
+      "--dy": `${Math.round(20 + rand() * 40) * (rand() > 0.5 ? 1 : -1)}px`,
+      "--rot": `${Math.round((rand() - 0.5) * 16)}deg`,
+      "--tx": `${(5 + rand() * 6).toFixed(1)}s`,
+      "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
+      "--delay": `${(-rand() * 8).toFixed(1)}s`,
+      "--scale": (0.8 + rand() * 0.5).toFixed(2),
+    } as CSSProperties,
+  };
+});
 
 export const LogoMarquee = () => {
   const { t } = useLang();
   return (
-    <section className="relative py-14 border-y border-border bg-card/30">
-      <div className="container mb-10">
+    <section className="relative py-14 border-y border-border bg-card/30 overflow-hidden">
+      <div className="container mb-6">
         <p className="text-center text-xs font-mono uppercase tracking-[0.25em] text-muted-foreground">
           {t.marquee.label}
         </p>
       </div>
-      <div className="relative overflow-hidden">
-        <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none" />
-        <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-background to-transparent z-10 pointer-events-none" />
-        <div className="flex marquee gap-8 md:gap-16 whitespace-nowrap items-center">
-          {[...tools, ...tools].map((tool, i) => (
-            <div
-              key={i}
-              className="shrink-0 flex items-center justify-center h-10 md:h-14"
-              title={tool.name}
-              aria-hidden={i >= tools.length ? "true" : undefined}
-            >
-              <img
-                src={tool.src}
-                alt={i >= tools.length ? "" : tool.name}
-                loading="lazy"
-                className="h-full w-auto max-w-[120px] md:max-w-[180px] object-contain opacity-70 hover:opacity-100 transition-opacity"
-              />
+      <div className="container">
+        <div className="relative mx-auto max-w-5xl h-[300px] md:h-[360px]" aria-hidden="true">
+          {items.map((it, i) => (
+            <div key={i} className="logo-cloud-x absolute" style={it.style}>
+              <div className="logo-cloud-y">
+                <img
+                  src={it.src}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="h-8 md:h-11 w-auto max-w-[90px] md:max-w-[130px] object-contain"
+                />
+              </div>
             </div>
           ))}
         </div>

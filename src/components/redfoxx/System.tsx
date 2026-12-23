@@ -1,63 +1,5 @@
 import { motion } from "framer-motion";
-import aircall from "@/assets/logos/aircall.png";
-import airtable from "@/assets/logos/airtable.png";
-import apify from "@/assets/logos/apify.png";
-import apollo from "@/assets/logos/apollo.png";
-import calendly from "@/assets/logos/calendly.png";
-import claude from "@/assets/logos/claude.png";
-import clay from "@/assets/logos/clay.png";
-import fathom from "@/assets/logos/fathom.png";
-import findymail from "@/assets/logos/findymail.png";
-import googleMeet from "@/assets/logos/google-meet.png";
-import hubspot from "@/assets/logos/hubspot.png";
-import instantly from "@/assets/logos/instantly.png";
-import lemlist from "@/assets/logos/lemlist.png";
-import n8n from "@/assets/logos/n8n.png";
-import notion from "@/assets/logos/notion.png";
-import phantombuster from "@/assets/logos/phantombuster.webp";
-import prospeo from "@/assets/logos/prospeo.png";
-import salesNav from "@/assets/logos/sales-nav.png";
-import smartlead from "@/assets/logos/smartlead.png";
-import teams from "@/assets/logos/teams.png";
-import zapier from "@/assets/logos/zapier.png";
 import { useLang } from "@/i18n/LanguageContext";
-
-type Tool = { name: string; src: string };
-
-const T = {
-  salesNav: { name: "LinkedIn Sales Navigator", src: salesNav },
-  apollo: { name: "Apollo.io", src: apollo },
-  phantombuster: { name: "PhantomBuster", src: phantombuster },
-  clay: { name: "Clay", src: clay },
-  findymail: { name: "Findymail", src: findymail },
-  prospeo: { name: "Prospeo", src: prospeo },
-  apify: { name: "Apify", src: apify },
-  lemlist: { name: "Lemlist", src: lemlist },
-  claude: { name: "Claude", src: claude },
-  n8n: { name: "n8n", src: n8n },
-  hubspot: { name: "HubSpot", src: hubspot },
-  airtable: { name: "Airtable", src: airtable },
-  notion: { name: "Notion", src: notion },
-  instantly: { name: "Instantly", src: instantly },
-  smartlead: { name: "Smartlead", src: smartlead },
-  aircall: { name: "Aircall", src: aircall },
-  linkedin: { name: "LinkedIn Sales Navigator", src: salesNav },
-  calendly: { name: "Calendly", src: calendly },
-  fathom: { name: "Fathom", src: fathom },
-  googleMeet: { name: "Google Meet", src: googleMeet },
-  teams: { name: "Microsoft Teams", src: teams },
-  zapier: { name: "Zapier", src: zapier },
-} satisfies Record<string, Tool>;
-
-const stepTools: Tool[][] = [
-  [T.salesNav, T.apollo, T.phantombuster, T.clay, T.findymail, T.prospeo],
-  [T.apollo, T.clay, T.prospeo, T.apify, T.findymail, T.lemlist],
-  [T.clay, T.claude, T.phantombuster, T.n8n, T.apollo],
-  [T.hubspot, T.airtable, T.notion],
-  [T.lemlist, T.instantly, T.smartlead, T.aircall, T.linkedin],
-  [T.calendly, T.fathom, T.googleMeet, T.teams],
-  [T.n8n, T.zapier, T.claude],
-];
 
 export const System = () => {
   const { t } = useLang();
@@ -103,22 +45,6 @@ export const System = () => {
                 <div className="pl-10 md:pl-10">
                   <h3 className="text-xl md:text-2xl font-display font-semibold">{step.title}</h3>
                   <p className="mt-2 text-muted-foreground max-w-2xl">{step.desc}</p>
-                  <div className="mt-5 flex flex-wrap gap-2.5">
-                    {stepTools[i].map((tool, idx) => (
-                      <div
-                        key={`${tool.name}-${idx}`}
-                        title={tool.name}
-                        className="inline-flex items-center justify-center h-12 w-28 md:w-32 px-3 rounded-xl bg-card border border-border hover:border-primary/40 transition-colors"
-                      >
-                        <img
-                          src={tool.src}
-                          alt={tool.name}
-                          loading="lazy"
-                          className="max-h-7 md:max-h-8 max-w-full w-auto object-contain"
-                        />
-                      </div>
-                    ))}
-                  </div>
                 </div>
               </motion.div>
             ))}
