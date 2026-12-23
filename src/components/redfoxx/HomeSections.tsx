@@ -59,6 +59,45 @@ export const ServicesOverview = () => {
   );
 };
 
+/** A fictional call summary: shows what the client's salesperson gets before a meeting. */
+export const SummaryExample = () => {
+  const { t } = useLang();
+  const e = t.home.example;
+  return (
+    <section id="example" className="relative py-24 md:py-32">
+      <div className="container grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
+        <div>
+          <Eyebrow>{e.eyebrow}</Eyebrow>
+          <h2 className="text-4xl md:text-5xl font-display font-semibold text-balance">{e.title}</h2>
+          <p className="mt-5 text-lg text-muted-foreground leading-relaxed max-w-xl">{e.desc}</p>
+        </div>
+        <motion.figure
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="rounded-3xl border border-border bg-card shadow-card overflow-hidden"
+        >
+          <figcaption className="flex items-center gap-3 border-b border-border bg-secondary/60 px-6 py-4">
+            <span className="h-9 w-9 shrink-0 rounded-lg bg-gradient-primary flex items-center justify-center">
+              <FileText className="h-4 w-4 text-primary-foreground" aria-hidden="true" />
+            </span>
+            <span className="text-sm font-medium">{e.label}</span>
+          </figcaption>
+          <dl className="divide-y divide-border">
+            {e.rows.map((r) => (
+              <div key={r.k} className="grid sm:grid-cols-[170px_1fr] gap-1 sm:gap-6 px-6 py-4">
+                <dt className="text-sm text-muted-foreground">{r.k}</dt>
+                <dd className="text-sm sm:text-base">{r.v}</dd>
+              </div>
+            ))}
+          </dl>
+        </motion.figure>
+      </div>
+    </section>
+  );
+};
+
 const HOW_ICONS = [Users, FileText, BarChart3, Wrench];
 
 export const HowWeWork = () => {

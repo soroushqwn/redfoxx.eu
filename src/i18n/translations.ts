@@ -47,6 +47,7 @@ const en = {
         "desc": "All tools covered by REDFOXX. Zero extra tool costs for clients."
       }
     ],
+    "example": {"eyebrow": "Example", "title": "What does your salesperson know before the meeting?", "desc": "You get a short summary of every conversation. Your salesperson knows who is at the table, what is going on and how to open the meeting.", "label": "Fictional example: call with a wholesaler", "rows": [{"k": "Spoke with", "v": "The operations manager"}, {"k": "Today", "v": "Orders come in as PDFs. Two employees retype the order lines into the ERP system."}, {"k": "Trigger", "v": "At peak times, processing falls behind."}, {"k": "Question for the demo", "v": "What happens to an order when an item number is missing?"}, {"k": "Next step", "v": "Demo booked with the operations manager and the ERP owner."}]},
     "whyEyebrow": "Why REDFOXX",
     "whyTitle": "Why companies choose REDFOXX.",
     "whyItems": [
@@ -237,7 +238,7 @@ const en = {
     label: "We combine dozens of data sources, so your list is right before we call.",
   },
   clients: {
-    label: "Trusted by ambitious B2B teams",
+    label: "Companies we work or have worked for",
   },
   problem: {
     eyebrow: "The Problem",
@@ -459,6 +460,7 @@ const nl: Translations = {
         "desc": "Alle tools zitten bij REDFOXX inbegrepen. Geen extra toolkosten voor klanten."
       }
     ],
+    "example": {"eyebrow": "Voorbeeld", "title": "Wat weet jullie verkoper vóór de afspraak?", "desc": "Van elk gesprek krijgen jullie een korte samenvatting. Zo weet jullie verkoper wie er aan tafel zit, wat er speelt en waarmee hij het gesprek kan openen.", "label": "Fictief voorbeeld: gesprek met een groothandel", "rows": [{"k": "Gesproken met", "v": "De operations manager"}, {"k": "Vandaag", "v": "Bestellingen komen binnen als pdf. Twee medewerkers typen de orderregels over in het ERP-systeem."}, {"k": "Aanleiding", "v": "Bij pieken loopt de verwerking achter."}, {"k": "Vraag voor de demo", "v": "Wat gebeurt er met een bestelling als een artikelnummer ontbreekt?"}, {"k": "Volgende stap", "v": "Demo ingepland met de operations manager en de ERP-verantwoordelijke."}]},
     "whyEyebrow": "Waarom REDFOXX",
     "whyTitle": "Waarom bedrijven voor REDFOXX kiezen.",
     "whyItems": [
@@ -649,7 +651,7 @@ const nl: Translations = {
     label: "Wij combineren tientallen databronnen, zodat jullie lijst klopt voor we bellen.",
   },
   clients: {
-    label: "Vertrouwd door ambitieuze B2B-teams",
+    label: "Bedrijven waarvoor we werkten of werken",
   },
   problem: {
     eyebrow: "Het probleem",
@@ -870,6 +872,7 @@ const fr: Translations = {
         "desc": "Tous les outils sont pris en charge par REDFOXX. Aucun coût d'outil supplémentaire."
       }
     ],
+    "example": {"eyebrow": "Exemple", "title": "Que sait votre commercial avant le rendez-vous ?", "desc": "Vous recevez un court résumé de chaque conversation. Votre commercial sait qui sera présent, quel est l'enjeu et comment ouvrir l'entretien.", "label": "Exemple fictif : appel avec un grossiste", "rows": [{"k": "Interlocuteur", "v": "Le responsable des opérations"}, {"k": "Aujourd'hui", "v": "Les commandes arrivent en PDF. Deux employés retapent les lignes de commande dans l'ERP."}, {"k": "Déclencheur", "v": "Lors des pics, le traitement prend du retard."}, {"k": "Question pour la démo", "v": "Que se passe-t-il quand une référence d'article manque ?"}, {"k": "Prochaine étape", "v": "Démo planifiée avec le responsable des opérations et le responsable ERP."}]},
     "whyEyebrow": "Pourquoi REDFOXX",
     "whyTitle": "Pourquoi les entreprises choisissent REDFOXX.",
     "whyItems": [
@@ -1060,7 +1063,7 @@ const fr: Translations = {
     label: "Nous combinons des dizaines de sources de données, pour que votre liste soit juste avant le premier appel.",
   },
   clients: {
-    label: "Ils nous font confiance",
+    label: "Entreprises pour lesquelles nous travaillons ou avons travaillé",
   },
   problem: {
     eyebrow: "Le problème",
