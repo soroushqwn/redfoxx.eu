@@ -84,7 +84,7 @@ This is our core activity. We approach companies, for ourselves or on behalf of 
 
 | Data | Purpose | Legal basis |
 |---|---|---|
-| Summary of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
+| Summary of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; documenting agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
 
 We write the summary ourselves or with AI. We use lemlist, Fathom and Apollo.io for this.
 
