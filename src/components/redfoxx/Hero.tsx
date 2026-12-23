@@ -86,7 +86,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
 
             {isHome && (
               <a
-                href={pagePath("outbound", lang)}
+                href={pagePath("home", lang)}
                 className="group mt-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium underline decoration-border underline-offset-4 hover:decoration-primary"
               >
                 {hm.az.link}

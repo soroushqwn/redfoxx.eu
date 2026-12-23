@@ -30,7 +30,8 @@ describe("routes and metadata", () => {
 
   it("sitemap lists every route exactly once", () => {
     const xml = buildSitemap("2026-01-01");
-    expect(xml.match(/<loc>/g)?.length).toBe(ALL_ROUTES.length);
+    // /outbound redirects to the home page and is left out of the sitemap on purpose
+    expect(xml.match(/<loc>/g)?.length).toBe(ALL_ROUTES.filter((r) => r.page !== "outbound").length);
   });
 });
 

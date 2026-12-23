@@ -71,7 +71,7 @@ export const OutboundAZ = () => {
           <h2 className="text-4xl md:text-5xl font-display font-semibold text-balance">{a.title}</h2>
           <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{a.desc}</p>
           <a
-            href={pagePath("outbound", lang)}
+            href={pagePath("home", lang)}
             className="group mt-8 inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary/40 transition-colors"
           >
             {a.link}

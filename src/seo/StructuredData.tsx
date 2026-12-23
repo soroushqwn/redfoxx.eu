@@ -28,7 +28,7 @@ const organization = (lang: Lang) => {
       "@type": "OfferCatalog",
       name: "REDFOXX",
       itemListElement: [
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: h.outboundTitle, description: h.outboundDesc, url: pageUrl("outbound", lang) } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: h.outboundTitle, description: h.outboundDesc, url: pageUrl("home", lang) } },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: h.inboundTitle, description: h.inboundDesc, url: pageUrl("inbound", lang) } },
       ],
     },

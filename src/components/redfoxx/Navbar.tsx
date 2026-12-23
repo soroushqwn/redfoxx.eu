@@ -51,7 +51,7 @@ export const Navbar = () => {
   const isHome = parsePath(pathname).page === "home";
   const homeHref = (href: string) => (isHome ? href : `${home}${href}`);
   const serviceLinks = [
-    { page: "outbound" as const, label: t.nav.outbound, desc: t.nav.outboundDesc },
+    { page: "home" as const, label: t.nav.outbound, desc: t.nav.outboundDesc },
     { page: "inbound" as const, label: t.nav.inbound, desc: t.nav.inboundDesc },
   ];
   const [scrolled, setScrolled] = useState(false);

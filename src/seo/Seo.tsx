@@ -16,7 +16,8 @@ import {
 /** The ONLY place page metadata is emitted. */
 export const Seo = ({ page, lang, children }: { page: PageKey; lang: Lang; children?: ReactNode }) => {
   const meta = META[page][lang] ?? META[page].nl!;
-  const url = pageUrl(page, lang);
+  // The outbound page became the home page: its old URLs redirect and point search engines to home.
+  const url = pageUrl(page === "outbound" ? "home" : page, lang);
   const multi = MULTILINGUAL_PAGES.includes(page);
   return (
     <>

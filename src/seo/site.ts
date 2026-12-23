@@ -113,7 +113,8 @@ export const ALL_ROUTES: { page: PageKey; lang: Lang; path: string }[] = [
 ];
 
 export const buildSitemap = (lastmod: string) => {
-  const urls = ALL_ROUTES.map(({ page, lang }) => {
+  // /outbound redirects to the home page, so it is left out of the sitemap.
+  const urls = ALL_ROUTES.filter((r) => r.page !== "outbound").map(({ page, lang }) => {
     const alts = MULTILINGUAL_PAGES.includes(page)
       ? [
           ...LANGS.map(

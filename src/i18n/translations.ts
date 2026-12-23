@@ -189,7 +189,7 @@ const en = {
   },
   nav: {
     links: [
-      { label: "How we work", href: "#how-we-work" },
+      { label: "How we work", href: "#how" },
       { label: "Why REDFOXX", href: "#why" },
       { label: "Contact", href: "#contact" },
     ],
@@ -605,7 +605,7 @@ const nl: Translations = {
   },
   nav: {
     links: [
-      { label: "Hoe we werken", href: "#how-we-work" },
+      { label: "Hoe we werken", href: "#how" },
       { label: "Waarom REDFOXX", href: "#why" },
       { label: "Contact", href: "#contact" },
     ],
@@ -1020,7 +1020,7 @@ const fr: Translations = {
   },
   nav: {
     links: [
-      { label: "Notre méthode", href: "#how-we-work" },
+      { label: "Notre méthode", href: "#how" },
       { label: "Pourquoi REDFOXX", href: "#why" },
       { label: "Contact", href: "#contact" },
     ],
