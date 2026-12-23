@@ -237,7 +237,7 @@ const en = {
     },
   },
   marquee: {
-    label: "We combine dozens of data sources, so your list is right before we call.",
+    label: "We combine dozens of data sources and tools, so your list is right before we call.",
   },
   clients: {
     label: "Companies we work or have worked for",
@@ -652,7 +652,7 @@ const nl: Translations = {
     },
   },
   marquee: {
-    label: "Wij combineren tientallen databronnen, zodat jullie lijst klopt voor we bellen.",
+    label: "Wij combineren tientallen databronnen en tools, zodat jullie lijst klopt voor we bellen.",
   },
   clients: {
     label: "Bedrijven waarvoor we werkten of werken",
@@ -1066,7 +1066,7 @@ const fr: Translations = {
     },
   },
   marquee: {
-    label: "Nous combinons des dizaines de sources de données, pour que votre liste soit juste avant le premier appel.",
+    label: "Nous combinons des dizaines de sources de données et d'outils, pour que votre liste soit juste avant le premier appel.",
   },
   clients: {
     label: "Entreprises pour lesquelles nous travaillons ou avons travaillé",
