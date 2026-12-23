@@ -161,6 +161,7 @@
     top: var(--tm);
     --amp: 0.35;
     transform: translate(-50%, -50%);
+    mix-blend-mode: multiply; /* hides the white box some logo files carry */
   }
   @media (min-width: 768px) {
     .logo-cloud {

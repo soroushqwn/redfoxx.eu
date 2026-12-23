@@ -79,7 +79,7 @@ export const LogoMarquee = () => {
                     alt=""
                     loading="lazy"
                     decoding="async"
-                    className="h-6 md:h-11 w-auto max-w-[76px] md:max-w-[130px] object-contain mix-blend-multiply"
+                    className="h-6 md:h-11 w-auto max-w-[76px] md:max-w-[130px] object-contain"
                   />
                 </div>
               </div>
