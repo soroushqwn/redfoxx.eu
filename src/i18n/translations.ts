@@ -3,9 +3,9 @@ export type { Lang };
 
 const en = {
   home: {
-    "badge": "Outbound & inbound sales · Technical B2B",
+    "badge": "Outbound sales · Technical B2B",
     "title": "More qualified meetings for technical B2B companies.",
-    "sub": "We find new prospects and handle every incoming lead fast. The result: more qualified conversations in your sales team's calendar.",
+    "sub": "We take over your outbound from A to Z, from the company list to the meeting in your calendar. All you do is have the conversations.",
     "ctaPrimary": "Book an intro call",
     "tiles": [
       {
@@ -48,6 +48,8 @@ const en = {
       }
     ],
     "example": {"eyebrow": "Example", "title": "What does your salesperson know before the meeting?", "desc": "You get a short summary of every conversation. Your salesperson knows who is at the table, what is going on and how to open the meeting.", "label": "Fictional example: call with a wholesaler", "rows": [{"k": "Spoke with", "v": "The operations manager"}, {"k": "Today", "v": "Orders come in as PDFs. Two employees retype the order lines into the ERP system."}, {"k": "Trigger", "v": "At peak times, processing falls behind."}, {"k": "Question for the demo", "v": "What happens to an order when an item number is missing?"}, {"k": "Next step", "v": "Demo booked with the operations manager and the ERP owner."}]},
+    "az": {"eyebrow": "Outbound from A to Z", "title": "We do the groundwork. You take the meetings.", "desc": "List building, calling, emailing and follow-up: we take over the whole process.", "link": "See our outbound approach"},
+    "inboundSmall": {"title": "Want your incoming requests followed up too?", "desc": "When a price request, demo request or download comes in, we call the person back in your name, find out what they need and book the demo with the right salesperson. If we cannot reach someone, we keep following up until there is a clear answer.", "link": "More about inbound"},
     "whyEyebrow": "Why REDFOXX",
     "whyTitle": "Why companies choose REDFOXX.",
     "whyItems": [
@@ -417,9 +419,9 @@ export type Translations = typeof en;
 
 const nl: Translations = {
   home: {
-    "badge": "Outbound & inbound sales · Technische B2B",
+    "badge": "Outbound sales · Technische B2B",
     "title": "Meer gekwalificeerde afspraken voor technische B2B-bedrijven.",
-    "sub": "Wij zoeken nieuwe prospects én werken elke binnenkomende lead snel weg. Zo komen er meer gekwalificeerde gesprekken in de agenda van jullie salesteam.",
+    "sub": "Wij nemen jullie outbound van A tot Z over, van de lijst met bedrijven tot de afspraak in jullie agenda. Jullie doen enkel nog de gesprekken.",
     "ctaPrimary": "Plan een kennismakingsgesprek",
     "tiles": [
       {
@@ -462,6 +464,8 @@ const nl: Translations = {
       }
     ],
     "example": {"eyebrow": "Voorbeeld", "title": "Wat weet jullie verkoper vóór de afspraak?", "desc": "Van elk gesprek krijgen jullie een korte samenvatting. Zo weet jullie verkoper wie er aan tafel zit, wat er speelt en waarmee hij het gesprek kan openen.", "label": "Fictief voorbeeld: gesprek met een groothandel", "rows": [{"k": "Gesproken met", "v": "De operations manager"}, {"k": "Vandaag", "v": "Bestellingen komen binnen als pdf. Twee medewerkers typen de orderregels over in het ERP-systeem."}, {"k": "Aanleiding", "v": "Bij pieken loopt de verwerking achter."}, {"k": "Vraag voor de demo", "v": "Wat gebeurt er met een bestelling als een artikelnummer ontbreekt?"}, {"k": "Volgende stap", "v": "Demo ingepland met de operations manager en de ERP-verantwoordelijke."}]},
+    "az": {"eyebrow": "Outbound van A tot Z", "title": "Wij doen het voorwerk. Jullie doen de afspraken.", "desc": "Listbuilding, bellen, mailen en opvolgen: wij nemen het hele traject over.", "link": "Bekijk onze outbound-aanpak"},
+    "inboundSmall": {"title": "Ook jullie binnenkomende aanvragen opvolgen?", "desc": "Komt er een prijsaanvraag, demo-aanvraag of download binnen? Wij bellen de aanvrager terug in jullie naam, gaan na wat hij nodig heeft en plannen de demo bij de juiste verkoper. Wie we niet bereiken, blijven we opvolgen tot er een duidelijk antwoord is.", "link": "Meer over inbound"},
     "whyEyebrow": "Waarom REDFOXX",
     "whyTitle": "Waarom bedrijven voor REDFOXX kiezen.",
     "whyItems": [
@@ -830,9 +834,9 @@ const nl: Translations = {
 
 const fr: Translations = {
   home: {
-    "badge": "Ventes outbound & inbound · B2B technique",
+    "badge": "Ventes outbound · B2B technique",
     "title": "Plus de rendez-vous qualifiés pour les entreprises B2B techniques.",
-    "sub": "Nous trouvons de nouveaux prospects et traitons rapidement chaque lead entrant. Résultat : plus de rendez-vous qualifiés dans l'agenda de votre équipe commerciale.",
+    "sub": "Nous prenons en charge votre outbound de A à Z, de la liste d'entreprises au rendez-vous dans votre agenda. Il ne vous reste qu'à mener les entretiens.",
     "ctaPrimary": "Planifier un appel de découverte",
     "tiles": [
       {
@@ -875,6 +879,8 @@ const fr: Translations = {
       }
     ],
     "example": {"eyebrow": "Exemple", "title": "Que sait votre commercial avant le rendez-vous ?", "desc": "Vous recevez un court résumé de chaque conversation. Votre commercial sait qui sera présent, quel est l'enjeu et comment ouvrir l'entretien.", "label": "Exemple fictif : appel avec un grossiste", "rows": [{"k": "Interlocuteur", "v": "Le responsable des opérations"}, {"k": "Aujourd'hui", "v": "Les commandes arrivent en PDF. Deux employés retapent les lignes de commande dans l'ERP."}, {"k": "Déclencheur", "v": "Lors des pics, le traitement prend du retard."}, {"k": "Question pour la démo", "v": "Que se passe-t-il quand une référence d'article manque ?"}, {"k": "Prochaine étape", "v": "Démo planifiée avec le responsable des opérations et le responsable ERP."}]},
+    "az": {"eyebrow": "L'outbound de A à Z", "title": "Nous préparons le terrain. Vous menez les rendez-vous.", "desc": "Constitution de listes, appels, e-mails et suivi : nous prenons en charge tout le parcours.", "link": "Découvrir notre approche outbound"},
+    "inboundSmall": {"title": "Vos demandes entrantes aussi ?", "desc": "Lorsqu'une demande de prix, une demande de démo ou un téléchargement arrive, nous rappelons la personne en votre nom, cernons son besoin et planifions la démo avec le bon commercial. Si nous ne parvenons pas à la joindre, nous poursuivons le suivi jusqu'à obtenir une réponse claire.", "link": "En savoir plus sur l'inbound"},
     "whyEyebrow": "Pourquoi REDFOXX",
     "whyTitle": "Pourquoi les entreprises choisissent REDFOXX.",
     "whyItems": [

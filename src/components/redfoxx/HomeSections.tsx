@@ -59,6 +59,71 @@ export const ServicesOverview = () => {
   );
 };
 
+/** Outbound from A to Z: the three steps REDFOXX takes over, as numbered rows. */
+export const OutboundAZ = () => {
+  const { t, lang } = useLang();
+  const a = t.home.az;
+  return (
+    <section id="services" className="relative py-24 md:py-32">
+      <div className="container grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-20">
+        <div>
+          <Eyebrow>{a.eyebrow}</Eyebrow>
+          <h2 className="text-4xl md:text-5xl font-display font-semibold text-balance">{a.title}</h2>
+          <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{a.desc}</p>
+          <a
+            href={pagePath("outbound", lang)}
+            className="group mt-8 inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary/40 transition-colors"
+          >
+            {a.link}
+            <ArrowUpRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
+        </div>
+        <ol className="divide-y divide-border border-y border-border">
+          {t.how.steps.map((step, i) => (
+            <li key={step.title} className="flex gap-6 py-7">
+              <span className="font-display text-3xl font-semibold text-primary tabular-nums" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div>
+                <h3 className="text-xl font-display font-semibold">{step.title}</h3>
+                <p className="mt-2 text-muted-foreground leading-relaxed">{step.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+};
+
+/** Inbound as a small second service, lower on the page. */
+export const InboundSmall = () => {
+  const { t, lang } = useLang();
+  const b = t.home.inboundSmall;
+  return (
+    <section id="inbound" className="relative pb-24 md:pb-32">
+      <div className="container">
+        <div className="rounded-3xl border border-border bg-card/60 p-8 md:p-10 grid md:grid-cols-[auto_1fr] gap-6 md:gap-8 items-start">
+          <div className="h-11 w-11 rounded-xl bg-secondary border border-border flex items-center justify-center">
+            <Inbox className="h-5 w-5 text-primary-glow" aria-hidden="true" />
+          </div>
+          <div>
+            <h2 className="text-2xl md:text-3xl font-display font-semibold">{b.title}</h2>
+            <p className="mt-3 text-muted-foreground leading-relaxed max-w-3xl">{b.desc}</p>
+            <a
+              href={pagePath("inbound", lang)}
+              className="group mt-5 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium underline decoration-border underline-offset-4 hover:decoration-primary"
+            >
+              {b.link}
+              <ArrowUpRight className="h-4 w-4 text-primary" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
 /** A fictional call summary: shows what the client's salesperson gets before a meeting. */
 export const SummaryExample = () => {
   const { t } = useLang();
