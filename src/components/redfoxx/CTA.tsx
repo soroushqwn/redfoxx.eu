@@ -46,11 +46,12 @@ export const CTA = () => {
           </div>
 
           <div
-            className="mt-10 mx-auto rounded-2xl overflow-hidden border border-border bg-card/40 backdrop-blur"
-            style={{ minWidth: "320px", height: "700px" }}
+            className="mt-10 mx-auto max-w-2xl rounded-2xl overflow-hidden border border-border bg-white"
+            style={{ minWidth: "320px", height: "580px" }}
           >
             <iframe
-              src={`${CALENDLY_URL}?embed_type=Inline&hide_gdpr_banner=1`}
+              // Only the date picker, in the house colours: no host panel, no event title.
+              src={`${CALENDLY_URL}?embed_type=Inline&hide_gdpr_banner=1&hide_event_type_details=1&hide_landing_page_details=1&primary_color=cb0303&text_color=0e2841`}
               title={c.iframeTitle}
               width="100%"
               height="100%"
