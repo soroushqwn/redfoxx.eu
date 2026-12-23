@@ -20,7 +20,7 @@ Wij zijn verwerkingsverantwoordelijke voor de verwerkingen in deze verklaring, b
 - Websitebezoekers: wij plaatsen analytische cookies (Google Analytics) enkel met je toestemming via de cookiebanner.
 - De chat op onze website is een AI-assistent, geen mens. Je gegevens gaan enkel naar ons team als je dat in de chat uitdrukkelijk bevestigt.
 - Zakelijke contactpersonen die wij benaderen, vinden hun gegevens via openbare en professionele bronnen. Je kan je op elk moment verzetten en dan contacteren wij je niet meer.
-- Gesprekken met prospects en klanten worden mogelijk opgenomen en getranscribeerd. Wij melden dat bij het begin van het gesprek.
+- Van gesprekken met prospects en klanten maken wij een samenvatting. Daarvoor kan een gesprek opgenomen worden.
 - Wij verkopen geen persoonsgegevens.
 
 ## 3. Welke gegevens, waarom en op welke rechtsgrond
@@ -80,13 +80,13 @@ Dit is onze kernactiviteit. Wij benaderen bedrijven, voor onszelf of in opdracht
 
 **Bezwaar:** je kan je op elk moment, kosteloos en zonder reden verzetten tegen prospectie (art. 21.2 AVG). Antwoord op ons bericht, zeg het tijdens het gesprek of mail naar info@redfoxx.be. Wij bewaren dan enkel je naam en contactgegevens op een uitsluitingslijst, zodat wij je niet opnieuw contacteren.
 
-### 3.5 Opnames en transcripties van gesprekken
+### 3.5 Samenvattingen van gesprekken
 
 | Gegevens | Doel | Rechtsgrond |
 |---|---|---|
-| Geluidsopname en automatische transcriptie van telefoon- en videogesprekken met prospects en klanten | Kwaliteit van onze gesprekken bewaken en verbeteren; verslag en opvolging voor de klant voor wie wij bellen; afspraken correct vastleggen | Gerechtvaardigd belang (art. 6.1.f AVG) |
+| Samenvatting van telefoon- en videogesprekken met prospects en klanten, gemaakt op basis van een opname en transcriptie | Kwaliteit van onze gesprekken bewaken en verbeteren; verslag en opvolging voor de klant voor wie wij bellen; afspraken correct vastleggen | Gerechtvaardigd belang (art. 6.1.f AVG) |
 
-Wij melden aan het begin van het gesprek dat het opgenomen wordt. Wil je dat niet, dan zetten wij de opname stop. Op basis van de opname en de transcriptie maken wij een samenvatting, eventueel met AI. Voor opnames, transcripties en samenvattingen gebruiken wij lemlist (telefoongesprekken), Fathom en Apollo.io.
+Wil je niet dat een gesprek opgenomen wordt, zeg het ons, dan zetten wij de opname stop. De samenvatting maken wij zelf of met AI. Wij gebruiken hiervoor lemlist, Fathom en Apollo.io.
 
 ### 3.6 Klanten, leveranciers en partners
 
@@ -116,10 +116,10 @@ Wij verkopen geen persoonsgegevens. Wij delen ze enkel met dienstverleners die z
 | Anthropic | AI-chat op de website |
 | Google | Google Analytics (enkel met toestemming) |
 | CookieYes | Cookietoestemming |
-| lemlist | Versturen en opvolgen van e-mail- en belcampagnes, opname en transcriptie van telefoongesprekken |
-| Apollo.io | Zakelijke contactgegevens, e-mail, opnames |
+| lemlist | Versturen en opvolgen van e-mail- en belcampagnes, verslagen van telefoongesprekken |
+| Apollo.io | Zakelijke contactgegevens, e-mail |
 | Clay | Verrijking van zakelijke contactgegevens |
-| Fathom | Opname en transcriptie van gesprekken |
+| Fathom | Samenvattingen van gesprekken |
 | Notion | Gedeelde campagnerapporten en notities |
 | Dexxter | Facturatie en boekhouding |
 
@@ -131,7 +131,7 @@ Onze medewerkers en vaste partners die campagnes uitvoeren, hebben toegang tot d
 
 ### 4.3 Wanneer wij werken in opdracht van een klant
 
-Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, dan is die klant verwerkingsverantwoordelijke en zijn wij verwerker. Wij verwerken de gegevens dan enkel volgens de instructies van de klant en de overeenkomst met die klant. Geboekte afspraken, notities en samenvattingen van gesprekken delen wij met die klant. Opnames delen wij niet. Wil je je rechten uitoefenen voor zo'n campagne, dan kan je bij ons of bij de klant terecht. Wij geven je verzoek door.
+Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, dan is die klant verwerkingsverantwoordelijke en zijn wij verwerker. Wij verwerken de gegevens dan enkel volgens de instructies van de klant en de overeenkomst met die klant. Geboekte afspraken, notities en samenvattingen van gesprekken delen wij met die klant. Wil je je rechten uitoefenen voor zo'n campagne, dan kan je bij ons of bij de klant terecht. Wij geven je verzoek door.
 
 ## 5. Hoe lang bewaren wij gegevens?
 
@@ -143,7 +143,7 @@ Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, 
 | Gehasht IP-adres voor de chatbeveiliging | Maximaal 24 uur in gebruik; de bestandjes worden automatisch opgeruimd, doorgaans binnen enkele dagen |
 | Leads uit de chat, Microsoft Bookings en contactaanvragen | 2 jaar na het laatste contact |
 | Prospects (zakelijke contactpersonen) | 2 jaar na het laatste contact. Bij bezwaar: meteen verwijderd, enkel naam en contactgegevens blijven op de uitsluitingslijst |
-| Opnames en transcripties | 6 maanden na het einde van de campagne, tenzij de klant een kortere termijn vraagt |
+| Samenvattingen van gesprekken en de opnames waarop ze gebaseerd zijn | 6 maanden na het einde van de campagne, tenzij de klant een kortere termijn vraagt |
 | Gegevens verwerkt in opdracht van een klant | Volgens de overeenkomst met de klant; standaard teruggegeven of verwijderd bij het einde van de opdracht |
 | Klanten en leveranciers | Duur van de samenwerking; facturen en boekhoudstukken 7 jaar (wettelijke bewaartermijn) |
 | Sollicitanten | Tot 6 maanden na het einde van de procedure; met je toestemming tot 2 jaar voor toekomstige vacatures |

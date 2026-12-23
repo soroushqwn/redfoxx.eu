@@ -20,7 +20,7 @@ We are the data controller for the processing described in this statement, excep
 - Website visitors: we only place analytics cookies (Google Analytics) with your consent via the cookie banner.
 - The chat on our website is an AI assistant, not a person. Your details only go to our team if you explicitly confirm this in the chat.
 - Business contacts we approach are found through public and professional sources. You can object at any time and we will not contact you again.
-- Calls with prospects and clients may be recorded and transcribed. We tell you at the start of the call.
+- We make a summary of calls with prospects and clients. A call may be recorded for that purpose.
 - We do not sell personal data.
 
 ## 3. Which data, why, and on what legal basis
@@ -80,13 +80,13 @@ This is our core activity. We approach companies, for ourselves or on behalf of 
 
 **Objection:** you can object to prospecting at any time, free of charge and without giving a reason (art. 21.2 GDPR). Reply to our message, tell us during the call, or email info@redfoxx.be. We then only keep your name and contact details on a suppression list so that we do not contact you again.
 
-### 3.5 Recordings and transcripts of calls
+### 3.5 Call summaries
 
 | Data | Purpose | Legal basis |
 |---|---|---|
-| Audio recording and automatic transcript of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
+| Summary of phone and video calls with prospects and clients, made from a recording and transcript | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
 
-We tell you at the start of the call that it is being recorded. If you do not want that, we stop the recording. Based on the recording and transcript we make a summary, possibly with AI. For recordings, transcripts and summaries we use lemlist (phone calls), Fathom and Apollo.io.
+If you do not want a call to be recorded, tell us and we stop the recording. We write the summary ourselves or with AI. We use lemlist, Fathom and Apollo.io for this.
 
 ### 3.6 Clients, suppliers and partners
 
@@ -116,10 +116,10 @@ We do not sell personal data. We only share it with service providers who proces
 | Anthropic | AI chat on the website |
 | Google | Google Analytics (only with consent) |
 | CookieYes | Cookie consent |
-| lemlist | Sending and following up email and call campaigns, recording and transcription of phone calls |
-| Apollo.io | Business contact data, email, recordings |
+| lemlist | Sending and following up email and call campaigns, reports of phone calls |
+| Apollo.io | Business contact data, email |
 | Clay | Enrichment of business contact data |
-| Fathom | Recording and transcription of calls |
+| Fathom | Call summaries |
 | Notion | Shared campaign reports and notes |
 | Dexxter | Invoicing and accounting |
 
@@ -131,7 +131,7 @@ Our staff and regular partners who run campaigns have access to the data they ne
 
 ### 4.3 When we work on behalf of a client
 
-When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and call summaries with that client. We do not share recordings. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
+When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and call summaries with that client. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
 
 ## 5. How long do we keep data?
 
@@ -143,7 +143,7 @@ When we run a campaign or follow up inbound leads for a client, that client is t
 | Hashed IP address for chat security | In use for a maximum of 24 hours; the files are cleaned up automatically, usually within a few days |
 | Leads from the chat, Microsoft Bookings and contact requests | 2 years after the last contact |
 | Prospects (business contacts) | 2 years after the last contact. On objection: deleted immediately, only name and contact details remain on the suppression list |
-| Recordings and transcripts | 6 months after the end of the campaign, unless the client asks for a shorter period |
+| Call summaries and the recordings they are based on | 6 months after the end of the campaign, unless the client asks for a shorter period |
 | Data processed on behalf of a client | According to the agreement with the client; by default returned or deleted at the end of the assignment |
 | Clients and suppliers | Duration of the cooperation; invoices and accounting records 7 years (statutory retention period) |
 | Job applicants | Up to 6 months after the end of the procedure; with your consent up to 2 years for future vacancies |

@@ -20,7 +20,7 @@ Nous sommes responsable du traitement pour les traitements décrits dans cette d
 - Visiteurs du site : nous ne plaçons des cookies d'analyse (Google Analytics) qu'avec votre consentement via la bannière de cookies.
 - Le chat sur notre site est un assistant IA, pas une personne. Vos données ne sont transmises à notre équipe que si vous le confirmez explicitement dans le chat.
 - Les contacts professionnels que nous approchons sont trouvés via des sources publiques et professionnelles. Vous pouvez vous opposer à tout moment et nous ne vous contacterons plus.
-- Les conversations avec des prospects et des clients peuvent être enregistrées et transcrites. Nous vous en informons au début de la conversation.
+- Nous rédigeons un résumé des conversations avec des prospects et des clients. Une conversation peut être enregistrée à cette fin.
 - Nous ne vendons pas de données à caractère personnel.
 
 ## 3. Quelles données, pourquoi et sur quelle base juridique
@@ -80,13 +80,13 @@ C'est notre activité principale. Nous approchons des entreprises, pour nous-mê
 
 **Opposition :** vous pouvez vous opposer à tout moment à la prospection, gratuitement et sans motif (art. 21.2 RGPD). Répondez à notre message, dites-le pendant l'appel ou écrivez à info@redfoxx.be. Nous ne conservons alors que votre nom et vos coordonnées sur une liste d'exclusion afin de ne plus vous contacter.
 
-### 3.5 Enregistrements et transcriptions de conversations
+### 3.5 Résumés de conversations
 
 | Données | Finalité | Base juridique |
 |---|---|---|
-| Enregistrement audio et transcription automatique des appels téléphoniques et vidéo avec des prospects et des clients | Surveiller et améliorer la qualité de nos conversations ; compte rendu et suivi pour le client pour lequel nous appelons ; consigner correctement les accords | Intérêt légitime (art. 6.1.f RGPD) |
+| Résumé des appels téléphoniques et vidéo avec des prospects et des clients, établi à partir d'un enregistrement et d'une transcription | Surveiller et améliorer la qualité de nos conversations ; compte rendu et suivi pour le client pour lequel nous appelons ; consigner correctement les accords | Intérêt légitime (art. 6.1.f RGPD) |
 
-Nous indiquons au début de la conversation qu'elle est enregistrée. Si vous ne le souhaitez pas, nous arrêtons l'enregistrement. Sur la base de l'enregistrement et de la transcription, nous rédigeons un résumé, éventuellement à l'aide de l'IA. Pour les enregistrements, transcriptions et résumés, nous utilisons lemlist (appels téléphoniques), Fathom et Apollo.io.
+Si vous ne souhaitez pas qu'une conversation soit enregistrée, dites-le-nous et nous arrêtons l'enregistrement. Nous rédigeons le résumé nous-mêmes ou à l'aide de l'IA. Nous utilisons pour cela lemlist, Fathom et Apollo.io.
 
 ### 3.6 Clients, fournisseurs et partenaires
 
@@ -116,10 +116,10 @@ Nous ne vendons pas de données à caractère personnel. Nous ne les partageons 
 | Anthropic | Chat IA sur le site |
 | Google | Google Analytics (uniquement avec consentement) |
 | CookieYes | Consentement aux cookies |
-| lemlist | Envoi et suivi de campagnes e-mail et d'appels, enregistrement et transcription des appels téléphoniques |
-| Apollo.io | Coordonnées professionnelles, e-mail, enregistrements |
+| lemlist | Envoi et suivi de campagnes e-mail et d'appels, comptes rendus d'appels téléphoniques |
+| Apollo.io | Coordonnées professionnelles, e-mail |
 | Clay | Enrichissement de coordonnées professionnelles |
-| Fathom | Enregistrement et transcription de conversations |
+| Fathom | Résumés de conversations |
 | Notion | Rapports de campagne et notes partagés |
 | Dexxter | Facturation et comptabilité |
 
@@ -131,7 +131,7 @@ Nos collaborateurs et partenaires réguliers qui exécutent des campagnes ont ac
 
 ### 4.3 Lorsque nous travaillons pour le compte d'un client
 
-Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les résumés des conversations avec ce client. Nous ne partageons pas les enregistrements. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
+Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les résumés des conversations avec ce client. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
 
 ## 5. Combien de temps conservons-nous les données ?
 
@@ -143,7 +143,7 @@ Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un 
 | Adresse IP hachée pour la sécurité du chat | Utilisée 24 heures au maximum ; les fichiers sont nettoyés automatiquement, généralement en quelques jours |
 | Leads issus du chat, de Microsoft Bookings et des demandes de contact | 2 ans après le dernier contact |
 | Prospects (contacts professionnels) | 2 ans après le dernier contact. En cas d'opposition : supprimés immédiatement, seuls le nom et les coordonnées restent sur la liste d'exclusion |
-| Enregistrements et transcriptions | 6 mois après la fin de la campagne, sauf si le client demande une durée plus courte |
+| Résumés de conversations et les enregistrements sur lesquels ils reposent | 6 mois après la fin de la campagne, sauf si le client demande une durée plus courte |
 | Données traitées pour le compte d'un client | Selon l'accord avec le client ; par défaut restituées ou supprimées à la fin de la mission |
 | Clients et fournisseurs | Durée de la collaboration ; factures et pièces comptables 7 ans (durée légale de conservation) |
 | Candidats | Jusqu'à 6 mois après la fin de la procédure ; avec votre consentement jusqu'à 2 ans pour de futures offres d'emploi |
