@@ -56,7 +56,7 @@ const items = FILES.map((file, i) => ({
     "--tx": `${(6 + rand() * 7).toFixed(1)}s`,
     "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
     "--delay": `${(-rand() * 8).toFixed(1)}s`,
-    "--scale": (0.85 + rand() * 0.35).toFixed(2),
+    "--scale": (0.9 + rand() * 0.2).toFixed(2),
   } as CSSProperties,
 }));
 
@@ -124,12 +124,12 @@ export const LogoMarquee = () => {
                 <img
                   src={`/sources/${it.file}`}
                   alt=""
-                  width={40}
-                  height={40}
+                  width={28}
+                  height={28}
                   loading="lazy"
                   decoding="async"
                   draggable={false}
-                  className="h-8 w-8 md:h-10 md:w-10 rounded-[10px] object-contain"
+                  className="h-6 w-6 md:h-7 md:w-7 rounded-[7px] object-contain"
                 />
               </div>
             </div>
