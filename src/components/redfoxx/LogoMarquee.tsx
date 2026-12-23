@@ -55,8 +55,8 @@ const items = FILES.map((file, i) => ({
     "--lm": pct(narrow[i % PHONE_COUNT].x),
     "--tm": pct(narrow[i % PHONE_COUNT].y),
     // small drifts that stay inside the icon's own cell, so icons never cross each other
-    "--dx": `${Math.round(5 + rand() * 6) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--dy": `${Math.round(4 + rand() * 6) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dx": `${Math.round(8 + rand() * 7) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dy": `${Math.round(6 + rand() * 6) * (rand() > 0.5 ? 1 : -1)}px`,
     "--rot": `${Math.round((rand() - 0.5) * 8)}deg`,
     "--tx": `${(6 + rand() * 7).toFixed(1)}s`,
     "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
