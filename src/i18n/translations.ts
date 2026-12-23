@@ -474,8 +474,8 @@ const nl: Translations = {
         "desc": "We begrijpen technische producten en praten met beslissers in hun taal."
       },
       {
-        "title": "Aangestuurd door de founders",
-        "desc": "Prospectie en opvolging worden aangestuurd door de founders, niet uitbesteed aan een callcenter."
+        "title": "Aangestuurd door de founder",
+        "desc": "Prospectie en opvolging worden aangestuurd door de founder, niet uitbesteed aan een callcenter."
       },
       {
         "title": "Operationeel binnen 1 à 2 weken",
@@ -786,7 +786,7 @@ const nl: Translations = {
       { criterion: "Technische B2B-expertise", cells: ["check", "cross", "cross", "Afhankelijk"] },
       { criterion: "Lijsten opbouwen vanaf nul (ICP + geverifieerde data)", cells: ["check", "cross", "Generieke lijsten", "Afhankelijk"] },
       { criterion: "Multichannel geïntegreerd (bellen + mail + LinkedIn)", cells: ["check", "Enkel bellen", "Enkel mail", "Afhankelijk"] },
-      { criterion: "Prospectie aangestuurd door de founders", cells: ["check", "cross", "cross", "Afhankelijk"] },
+      { criterion: "Prospectie aangestuurd door de founder", cells: ["check", "cross", "cross", "Afhankelijk"] },
       { criterion: "Samenvatting van elk gesprek, open rapportage", cells: ["check", "Afhankelijk", "Afhankelijk", "Afhankelijk"] },
       { criterion: "Operationeel binnen 1 à 2 weken", cells: ["check", "check", "Variabel", "3 à 6 maanden inwerktijd"] },
     ],
