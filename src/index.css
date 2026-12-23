@@ -167,9 +167,15 @@
   }
   @media (min-width: 768px) {
     .logo-cloud {
+      left: var(--lt);
+      top: var(--tt);
+      --amp: 1;
+    }
+  }
+  @media (min-width: 1280px) {
+    .logo-cloud {
       left: var(--ld);
       top: var(--td);
-      --amp: 1;
     }
   }
   .logo-cloud-x {

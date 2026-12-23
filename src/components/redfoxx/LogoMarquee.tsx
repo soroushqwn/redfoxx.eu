@@ -19,6 +19,8 @@ const FILES = [
 ];
 /** How many icons a phone shows; the rest only appear from tablet size up. */
 const PHONE_COUNT = 48;
+/** How many icons a tablet or small laptop shows (the full set needs 1280px). */
+const MID_COUNT = 72;
 
 // Small seeded generator: the same layout on the server and in the browser.
 const seeded = (seed: number) => () => {
@@ -39,14 +41,17 @@ const grid = (count: number, cols: number, rand: () => number) => {
 };
 const pct = (n: number) => `${(n * 100).toFixed(2)}%`;
 const wide = grid(FILES.length, 27, seeded(7));
+const mid = grid(MID_COUNT, 18, seeded(5));
 const narrow = grid(PHONE_COUNT, 8, seeded(11));
 const rand = seeded(23);
 const items = FILES.map((file, i) => ({
   file,
-  phone: i < PHONE_COUNT,
+  show: i < PHONE_COUNT ? "" : i < MID_COUNT ? "hidden md:block" : "hidden xl:block",
   style: {
     "--ld": pct(wide[i].x),
     "--td": pct(wide[i].y),
+    "--lt": pct(mid[i % MID_COUNT].x),
+    "--tt": pct(mid[i % MID_COUNT].y),
     "--lm": pct(narrow[i % PHONE_COUNT].x),
     "--tm": pct(narrow[i % PHONE_COUNT].y),
     // small drifts that stay inside the icon's own cell, so icons never cross each other
@@ -78,9 +83,13 @@ export const LogoMarquee = () => {
       const el = band.current;
       if (!el) return;
       const r = el.getBoundingClientRect();
-      const desktop = window.matchMedia("(min-width: 768px)").matches;
+      const layout = window.matchMedia("(min-width: 1280px)").matches
+        ? wide
+        : window.matchMedia("(min-width: 768px)").matches
+          ? mid
+          : narrow;
       el.querySelectorAll<HTMLElement>(".logo-cloud").forEach((node, i) => {
-        const p = desktop ? wide[i] : narrow[i % PHONE_COUNT];
+        const p = layout[i % layout.length];
         const dx = r.left + p.x * r.width - clientX;
         const dy = r.top + p.y * r.height - clientY;
         const d = Math.hypot(dx, dy);
@@ -118,7 +127,7 @@ export const LogoMarquee = () => {
         aria-hidden="true"
       >
         {items.map((it) => (
-          <div key={it.file} className={`logo-cloud absolute ${it.phone ? "" : "hidden md:block"}`} style={it.style}>
+          <div key={it.file} className={`logo-cloud absolute ${it.show}`} style={it.style}>
             <div className="logo-cloud-x">
               <div className="logo-cloud-y">
                 <img
