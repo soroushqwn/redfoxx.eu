@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/redfoxx/Navbar";
 import { Hero } from "@/components/redfoxx/Hero";
 import { ClientMarquee } from "@/components/redfoxx/ClientMarquee";
-import { OutboundAZ, SummaryExample, HowWeWork, WhyShort, InboundSmall } from "@/components/redfoxx/HomeSections";
+import { OutboundAZ, HowWeWork, WhyShort, InboundSmall } from "@/components/redfoxx/HomeSections";
 import { CTA, Footer } from "@/components/redfoxx/CTA";
 import { Seo } from "@/seo/Seo";
 import { useLang } from "@/i18n/LanguageContext";
@@ -16,7 +16,6 @@ const Index = () => {
       <Hero variant="home" />
       <ClientMarquee />
       <OutboundAZ />
-      <SummaryExample />
       <HowWeWork />
       <WhyShort />
       <InboundSmall />
