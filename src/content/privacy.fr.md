@@ -86,7 +86,7 @@ C'est notre activité principale. Nous approchons des entreprises, pour nous-mê
 |---|---|---|
 | Enregistrement audio et transcription automatique des appels téléphoniques et vidéo avec des prospects et des clients | Surveiller et améliorer la qualité de nos conversations ; compte rendu et suivi pour le client pour lequel nous appelons ; consigner correctement les accords | Intérêt légitime (art. 6.1.f RGPD) |
 
-Nous indiquons au début de la conversation qu'elle est enregistrée. Si vous ne le souhaitez pas, nous arrêtons l'enregistrement. Pour les enregistrements et transcriptions, nous utilisons Fathom et Apollo.io.
+Nous indiquons au début de la conversation qu'elle est enregistrée. Si vous ne le souhaitez pas, nous arrêtons l'enregistrement. Sur la base de l'enregistrement et de la transcription, nous rédigeons un résumé, éventuellement à l'aide de l'IA. Pour les enregistrements, transcriptions et résumés, nous utilisons lemlist (appels téléphoniques), Fathom et Apollo.io.
 
 ### 3.6 Clients, fournisseurs et partenaires
 
@@ -116,7 +116,7 @@ Nous ne vendons pas de données à caractère personnel. Nous ne les partageons 
 | Anthropic | Chat IA sur le site |
 | Google | Google Analytics (uniquement avec consentement) |
 | CookieYes | Consentement aux cookies |
-| lemlist | Envoi et suivi de campagnes e-mail et d'appels |
+| lemlist | Envoi et suivi de campagnes e-mail et d'appels, enregistrement et transcription des appels téléphoniques |
 | Apollo.io | Coordonnées professionnelles, e-mail, enregistrements |
 | Clay | Enrichissement de coordonnées professionnelles |
 | Fathom | Enregistrement et transcription de conversations |
@@ -131,7 +131,7 @@ Nos collaborateurs et partenaires réguliers qui exécutent des campagnes ont ac
 
 ### 4.3 Lorsque nous travaillons pour le compte d'un client
 
-Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les enregistrements avec ce client. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
+Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un client, ce client est le responsable du traitement et nous sommes le sous-traitant. Nous traitons alors les données uniquement selon les instructions du client et l'accord conclu avec ce client. Nous partageons les rendez-vous obtenus, les notes et les résumés des conversations avec ce client. Nous ne partageons pas les enregistrements. Si vous souhaitez exercer vos droits pour une telle campagne, vous pouvez vous adresser à nous ou au client. Nous transmettons votre demande.
 
 ## 5. Combien de temps conservons-nous les données ?
 

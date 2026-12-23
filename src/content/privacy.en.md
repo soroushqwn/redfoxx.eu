@@ -86,7 +86,7 @@ This is our core activity. We approach companies, for ourselves or on behalf of 
 |---|---|---|
 | Audio recording and automatic transcript of phone and video calls with prospects and clients | Monitoring and improving the quality of our calls; reporting and follow-up for the client we are calling for; recording agreements correctly | Legitimate interest (art. 6.1.f GDPR) |
 
-We tell you at the start of the call that it is being recorded. If you do not want that, we stop the recording. For recordings and transcripts we use Fathom and Apollo.io.
+We tell you at the start of the call that it is being recorded. If you do not want that, we stop the recording. Based on the recording and transcript we make a summary, possibly with AI. For recordings, transcripts and summaries we use lemlist (phone calls), Fathom and Apollo.io.
 
 ### 3.6 Clients, suppliers and partners
 
@@ -116,7 +116,7 @@ We do not sell personal data. We only share it with service providers who proces
 | Anthropic | AI chat on the website |
 | Google | Google Analytics (only with consent) |
 | CookieYes | Cookie consent |
-| lemlist | Sending and following up email and call campaigns |
+| lemlist | Sending and following up email and call campaigns, recording and transcription of phone calls |
 | Apollo.io | Business contact data, email, recordings |
 | Clay | Enrichment of business contact data |
 | Fathom | Recording and transcription of calls |
@@ -131,7 +131,7 @@ Our staff and regular partners who run campaigns have access to the data they ne
 
 ### 4.3 When we work on behalf of a client
 
-When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and recordings with that client. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
+When we run a campaign or follow up inbound leads for a client, that client is the data controller and we are the processor. We then process the data only according to the client's instructions and the agreement with that client. We share booked appointments, notes and call summaries with that client. We do not share recordings. If you want to exercise your rights for such a campaign, you can contact us or the client. We will pass your request on.
 
 ## 5. How long do we keep data?
 

@@ -86,7 +86,7 @@ Dit is onze kernactiviteit. Wij benaderen bedrijven, voor onszelf of in opdracht
 |---|---|---|
 | Geluidsopname en automatische transcriptie van telefoon- en videogesprekken met prospects en klanten | Kwaliteit van onze gesprekken bewaken en verbeteren; verslag en opvolging voor de klant voor wie wij bellen; afspraken correct vastleggen | Gerechtvaardigd belang (art. 6.1.f AVG) |
 
-Wij melden aan het begin van het gesprek dat het opgenomen wordt. Wil je dat niet, dan zetten wij de opname stop. Voor opnames en transcripties gebruiken wij Fathom en Apollo.io.
+Wij melden aan het begin van het gesprek dat het opgenomen wordt. Wil je dat niet, dan zetten wij de opname stop. Op basis van de opname en de transcriptie maken wij een samenvatting, eventueel met AI. Voor opnames, transcripties en samenvattingen gebruiken wij lemlist (telefoongesprekken), Fathom en Apollo.io.
 
 ### 3.6 Klanten, leveranciers en partners
 
@@ -116,7 +116,7 @@ Wij verkopen geen persoonsgegevens. Wij delen ze enkel met dienstverleners die z
 | Anthropic | AI-chat op de website |
 | Google | Google Analytics (enkel met toestemming) |
 | CookieYes | Cookietoestemming |
-| lemlist | Versturen en opvolgen van e-mail- en belcampagnes |
+| lemlist | Versturen en opvolgen van e-mail- en belcampagnes, opname en transcriptie van telefoongesprekken |
 | Apollo.io | Zakelijke contactgegevens, e-mail, opnames |
 | Clay | Verrijking van zakelijke contactgegevens |
 | Fathom | Opname en transcriptie van gesprekken |
@@ -131,7 +131,7 @@ Onze medewerkers en vaste partners die campagnes uitvoeren, hebben toegang tot d
 
 ### 4.3 Wanneer wij werken in opdracht van een klant
 
-Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, dan is die klant verwerkingsverantwoordelijke en zijn wij verwerker. Wij verwerken de gegevens dan enkel volgens de instructies van de klant en de overeenkomst met die klant. Geboekte afspraken, notities en opnames delen wij met die klant. Wil je je rechten uitoefenen voor zo'n campagne, dan kan je bij ons of bij de klant terecht. Wij geven je verzoek door.
+Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, dan is die klant verwerkingsverantwoordelijke en zijn wij verwerker. Wij verwerken de gegevens dan enkel volgens de instructies van de klant en de overeenkomst met die klant. Geboekte afspraken, notities en samenvattingen van gesprekken delen wij met die klant. Opnames delen wij niet. Wil je je rechten uitoefenen voor zo'n campagne, dan kan je bij ons of bij de klant terecht. Wij geven je verzoek door.
 
 ## 5. Hoe lang bewaren wij gegevens?
 
