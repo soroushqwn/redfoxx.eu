@@ -116,7 +116,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               alt="REDFOXX emblem"
               width={840}
               height={840}
-              loading="lazy"
+              loading="eager"
               decoding="async"
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}

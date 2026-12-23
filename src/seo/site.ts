@@ -43,19 +43,19 @@ type Meta = { title: string; description: string };
 export const META: Record<PageKey, Partial<Record<Lang, Meta>>> = {
   home: {
     nl: {
-      title: "REDFOXX | Outbound GTM en sales voor technische B2B",
+      title: "Outbound GTM en sales uitbesteden in België | REDFOXX",
       description:
-        "REDFOXX neemt je outbound go-to-market (GTM) van A tot Z over: listbuilding, bellen, mailen en afspraken in je agenda. Voor technische B2B in België.",
+        "Outbound GTM voor technische B2B: REDFOXX bouwt je lijst, belt en mailt je prospects en boekt gekwalificeerde afspraken. Van A tot Z uitbesteed.",
     },
     en: {
-      title: "REDFOXX | Outbound GTM and sales for technical B2B",
+      title: "Outsource outbound GTM and sales in Belgium | REDFOXX",
       description:
-        "REDFOXX takes over your outbound go-to-market (GTM) from A to Z: list building, calling, emailing and booked meetings. For technical B2B in Belgium.",
+        "Outbound GTM for technical B2B: REDFOXX builds your list, calls and emails your prospects and books qualified meetings. Outsourced from A to Z.",
     },
     fr: {
-      title: "REDFOXX | GTM outbound et ventes pour le B2B technique",
+      title: "Externaliser GTM outbound et ventes en Belgique | REDFOXX",
       description:
-        "REDFOXX prend en charge votre go-to-market (GTM) outbound de A à Z : listes, appels, e-mails et rendez-vous. Pour le B2B technique en Belgique.",
+        "GTM outbound pour le B2B technique : REDFOXX construit votre liste, appelle et écrit à vos prospects et fixe des rendez-vous qualifiés. De A à Z.",
     },
   },
   outbound: {
@@ -94,9 +94,9 @@ export const META: Record<PageKey, Partial<Record<Lang, Meta>>> = {
   },
   jobs: {
     nl: {
-      title: "Business Development Representative (BDR) — Jobs bij REDFOXX",
+      title: "Business Development Representative (BDR) | Jobs bij REDFOXX",
       description:
-        "REDFOXX zoekt een Business Development Representative (BDR) voor B2B outbound sales in Aarschot. Cold calling, e-mail en LinkedIn voor technische B2B-klanten.",
+        "REDFOXX zoekt een Business Development Representative (BDR) voor B2B outbound sales in Aarschot. Cold calling, e-mail en LinkedIn voor technische B2B.",
     },
   },
   privacy: {

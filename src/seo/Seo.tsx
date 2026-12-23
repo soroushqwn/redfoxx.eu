@@ -35,7 +35,8 @@ export const Seo = ({ page, lang, children }: { page: PageKey; lang: Lang; child
       <meta property="og:url" content={url} />
       <meta property="og:image" content={OG_IMAGE} />
       <meta property="og:locale" content={OG_LOCALE[lang]} />
-      <meta name="twitter:card" content="summary_large_image" />
+      {/* "summary" until there is a real 1200x630 share image: the current one is a square icon */}
+      <meta name="twitter:card" content="summary" />
       <meta name="twitter:title" content={meta.title} />
       <meta name="twitter:description" content={meta.description} />
       <meta name="twitter:image" content={OG_IMAGE} />
