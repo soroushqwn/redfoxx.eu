@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useRef, type CSSProperties, type PointerEvent } from "react";
 import { useLang } from "@/i18n/LanguageContext";
 
 // Icons of the data sources and tools behind the list building. They live in /public/sources
@@ -28,64 +28,113 @@ const seeded = (seed: number) => () => {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
 
-// A jittered grid: icons start evenly spread and then drift, so the cloud looks busy but stays legible.
+// A jittered grid: icons start evenly spread and then drift, so the band looks busy but stays legible.
+// Positions are fractions (0..1) of the band's width and height.
 const grid = (count: number, cols: number, rand: () => number) => {
   const rows = Math.ceil(count / cols);
   return Array.from({ length: count }, (_, i) => ({
-    left: `${4 + ((i % cols + 0.5 + (rand() - 0.5) * 0.6) / cols) * 92}%`,
-    top: `${5 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.5) / rows) * 90}%`,
+    x: 0.02 + ((i % cols + 0.5 + (rand() - 0.5) * 0.6) / cols) * 0.96,
+    y: 0.08 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.5) / rows) * 0.84,
   }));
 };
-const wide = grid(FILES.length, 15, seeded(7));
-const narrow = grid(PHONE_COUNT, 6, seeded(11));
+const pct = (n: number) => `${(n * 100).toFixed(2)}%`;
+const wide = grid(FILES.length, 27, seeded(7));
+const narrow = grid(PHONE_COUNT, 8, seeded(11));
 const rand = seeded(23);
 const items = FILES.map((file, i) => ({
   file,
   phone: i < PHONE_COUNT,
   style: {
-    "--ld": wide[i].left,
-    "--td": wide[i].top,
-    "--lm": narrow[i % PHONE_COUNT].left,
-    "--tm": narrow[i % PHONE_COUNT].top,
-    "--dx": `${Math.round(14 + rand() * 26) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--dy": `${Math.round(10 + rand() * 20) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--rot": `${Math.round((rand() - 0.5) * 14)}deg`,
-    "--tx": `${(5 + rand() * 6).toFixed(1)}s`,
+    "--ld": pct(wide[i].x),
+    "--td": pct(wide[i].y),
+    "--lm": pct(narrow[i % PHONE_COUNT].x),
+    "--tm": pct(narrow[i % PHONE_COUNT].y),
+    // mostly sideways: the band is wide and low
+    "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dy": `${Math.round(5 + rand() * 9) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--rot": `${Math.round((rand() - 0.5) * 12)}deg`,
+    "--tx": `${(6 + rand() * 7).toFixed(1)}s`,
     "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
     "--delay": `${(-rand() * 8).toFixed(1)}s`,
-    "--scale": (0.85 + rand() * 0.4).toFixed(2),
+    "--scale": (0.85 + rand() * 0.35).toFixed(2),
   } as CSSProperties,
 }));
 
+const REACH = 130; // px around the pointer in which icons move away
+const PUSH = 46; // px an icon right under the pointer is pushed
+
 export const LogoMarquee = () => {
   const { t } = useLang();
+  const band = useRef<HTMLDivElement>(null);
+  const frame = useRef(0);
+
+  // Icons step aside for the mouse. Mouse only (no touch), and not when the visitor asked for less motion.
+  const onMove = (e: PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== "mouse" || !band.current) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const { clientX, clientY } = e;
+    cancelAnimationFrame(frame.current);
+    frame.current = requestAnimationFrame(() => {
+      const el = band.current;
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const desktop = window.matchMedia("(min-width: 768px)").matches;
+      el.querySelectorAll<HTMLElement>(".logo-cloud").forEach((node, i) => {
+        const p = desktop ? wide[i] : narrow[i % PHONE_COUNT];
+        const dx = r.left + p.x * r.width - clientX;
+        const dy = r.top + p.y * r.height - clientY;
+        const d = Math.hypot(dx, dy);
+        if (d < REACH && d > 0) {
+          const k = ((1 - d / REACH) * PUSH) / d;
+          node.style.setProperty("--px", `${(dx * k).toFixed(1)}px`);
+          node.style.setProperty("--py", `${(dy * k).toFixed(1)}px`);
+        } else if (node.style.getPropertyValue("--px")) {
+          node.style.removeProperty("--px");
+          node.style.removeProperty("--py");
+        }
+      });
+    });
+  };
+  const onLeave = () => {
+    cancelAnimationFrame(frame.current);
+    band.current?.querySelectorAll<HTMLElement>(".logo-cloud").forEach((node) => {
+      node.style.removeProperty("--px");
+      node.style.removeProperty("--py");
+    });
+  };
+
   return (
-    <section className="relative py-20 border-y border-border bg-card/30 overflow-hidden">
-      <div className="container mb-8">
+    <section className="relative py-16 md:py-20 border-y border-border bg-card/30 overflow-hidden">
+      <div className="container mb-6">
         <h2 className="mx-auto max-w-3xl text-center text-2xl md:text-4xl font-display font-semibold text-balance">
           {t.marquee.label}
         </h2>
       </div>
-      <div className="container">
-        <div className="relative mx-auto max-w-6xl h-[470px] md:h-[540px]" aria-hidden="true">
-          {items.map((it) => (
-            <div key={it.file} className={`logo-cloud absolute ${it.phone ? "" : "hidden md:block"}`} style={it.style}>
-              <div className="logo-cloud-x">
-                <div className="logo-cloud-y">
-                  <img
-                    src={`/sources/${it.file}`}
-                    alt=""
-                    width={44}
-                    height={44}
-                    loading="lazy"
-                    decoding="async"
-                    className="h-9 w-9 md:h-11 md:w-11 rounded-[10px] object-contain"
-                  />
-                </div>
+      <div
+        ref={band}
+        onPointerMove={onMove}
+        onPointerLeave={onLeave}
+        className="relative w-full h-[300px] md:h-[270px]"
+        aria-hidden="true"
+      >
+        {items.map((it) => (
+          <div key={it.file} className={`logo-cloud absolute ${it.phone ? "" : "hidden md:block"}`} style={it.style}>
+            <div className="logo-cloud-x">
+              <div className="logo-cloud-y">
+                <img
+                  src={`/sources/${it.file}`}
+                  alt=""
+                  width={40}
+                  height={40}
+                  loading="lazy"
+                  decoding="async"
+                  draggable={false}
+                  className="h-8 w-8 md:h-10 md:w-10 rounded-[10px] object-contain"
+                />
               </div>
             </div>
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
     </section>
   );
