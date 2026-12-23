@@ -334,7 +334,6 @@ const en = {
     ],
   },
   system: {
-    toggle: "See the seven steps",
     eyebrow: "The System",
     title1: "How we build your outbound",
     titleAccent: "machine",
@@ -750,7 +749,6 @@ const nl: Translations = {
     ],
   },
   system: {
-    toggle: "Bekijk de zeven stappen",
     eyebrow: "Het systeem",
     title1: "Hoe we jullie outbound",
     titleAccent: "machine",
@@ -1165,7 +1163,6 @@ const fr: Translations = {
     ],
   },
   system: {
-    toggle: "Voir les sept étapes",
     eyebrow: "Le système",
     title1: "Comment nous construisons votre",
     titleAccent: "machine",
