@@ -33,8 +33,8 @@ const seeded = (seed: number) => () => {
 const grid = (count: number, cols: number, rand: () => number) => {
   const rows = Math.ceil(count / cols);
   return Array.from({ length: count }, (_, i) => ({
-    x: 0.02 + ((i % cols + 0.5 + (rand() - 0.5) * 0.6) / cols) * 0.96,
-    y: 0.08 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.5) / rows) * 0.84,
+    x: 0.02 + ((i % cols + 0.5 + (rand() - 0.5) * 0.3) / cols) * 0.96,
+    y: 0.08 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.3) / rows) * 0.84,
   }));
 };
 const pct = (n: number) => `${(n * 100).toFixed(2)}%`;
@@ -49,10 +49,10 @@ const items = FILES.map((file, i) => ({
     "--td": pct(wide[i].y),
     "--lm": pct(narrow[i % PHONE_COUNT].x),
     "--tm": pct(narrow[i % PHONE_COUNT].y),
-    // mostly sideways: the band is wide and low
-    "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--dy": `${Math.round(5 + rand() * 9) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--rot": `${Math.round((rand() - 0.5) * 12)}deg`,
+    // small drifts that stay inside the icon's own cell, so icons never cross each other
+    "--dx": `${Math.round(5 + rand() * 6) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dy": `${Math.round(4 + rand() * 6) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--rot": `${Math.round((rand() - 0.5) * 8)}deg`,
     "--tx": `${(6 + rand() * 7).toFixed(1)}s`,
     "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
     "--delay": `${(-rand() * 8).toFixed(1)}s`,
@@ -61,7 +61,7 @@ const items = FILES.map((file, i) => ({
 }));
 
 const REACH = 130; // px around the pointer in which icons move away
-const PUSH = 46; // px an icon right under the pointer is pushed
+const PUSH = 26; // px an icon right under the pointer is pushed
 
 export const LogoMarquee = () => {
   const { t } = useLang();

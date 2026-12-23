@@ -159,7 +159,7 @@
   .logo-cloud {
     left: var(--lm);
     top: var(--tm);
-    --amp: 0.5;
+    --amp: 0.7;
     /* --px / --py: set by the mouse, icons step aside and glide back */
     transform: translate(calc(-50% + var(--px, 0px)), calc(-50% + var(--py, 0px)));
     transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
