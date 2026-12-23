@@ -8,7 +8,7 @@ const NotFound = () => {
     <>
       <Head>
         <html lang={HTML_LANG[lang]} />
-        <title>Page Not Found — REDFOXX</title>
+        <title>Page Not Found | REDFOXX</title>
         <meta name="description" content="The page you're looking for doesn't exist. Head back to the REDFOXX homepage." />
         <meta name="robots" content="noindex, follow" />
       </Head>

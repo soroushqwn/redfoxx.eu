@@ -13,6 +13,8 @@ const organization = (lang: Lang) => {
     "@type": "ProfessionalService",
     "@id": ORG_ID,
     name: "REDFOXX",
+    legalName: "REDFOXX BV",
+    vatID: "BE1043940130",
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/android-chrome-512x512.png`,
     image: `${SITE_URL}/android-chrome-512x512.png`,
@@ -56,9 +58,10 @@ const graphFor = (page: PageKey, lang: Lang): object[] => {
   const t = translations[lang];
   const nodes: object[] = [organization(lang), website(lang)];
 
-  if (page === "outbound" || page === "inbound") {
-    const name = page === "outbound" ? t.home.outboundTitle : t.home.inboundTitle;
-    const description = page === "outbound" ? t.home.outboundDesc : t.home.inboundDesc;
+  // The home page is the outbound page, so it carries the outbound Service (no breadcrumb on home).
+  if (page === "home" || page === "outbound" || page === "inbound") {
+    const name = page === "inbound" ? t.home.inboundTitle : t.home.outboundTitle;
+    const description = page === "inbound" ? t.home.inboundDesc : t.home.outboundDesc;
     nodes.push({
       "@type": "Service",
       "@id": `${pageUrl(page, lang)}#service`,
@@ -69,7 +72,7 @@ const graphFor = (page: PageKey, lang: Lang): object[] => {
       areaServed: ["BE", "NL"],
       inLanguage: LANG_TAG[lang],
     });
-    nodes.push(breadcrumb(page, lang, name));
+    if (page !== "home") nodes.push(breadcrumb(page, lang, name));
   }
 
   if (page === "inbound") {
