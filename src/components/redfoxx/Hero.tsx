@@ -27,7 +27,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
     return () => clearInterval(id);
   }, [isHome, inboundSteps.length]);
   return (
-    <section ref={sectionRef} className="relative overflow-hidden pt-36 pb-24 md:pt-44 md:pb-32">
+    <section ref={sectionRef} className="relative overflow-hidden pt-28 pb-20 md:pt-44 md:pb-32">
       <HeroGrid sectionRef={sectionRef} />
       <div className="absolute inset-x-0 top-0 h-[800px] bg-gradient-ember pointer-events-none" />
       <div className="absolute left-1/2 top-20 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/20 blur-[120px] pointer-events-none" />
@@ -66,6 +66,28 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               {isHome ? hm.sub : h.desc}
             </p>
 
+            <motion.div
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.25 }}
+              className="mt-8 flex flex-wrap items-center gap-4"
+            >
+              <a
+                href="#contact"
+                className="group relative inline-flex items-center gap-2 rounded-full bg-gradient-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-ember transition-transform hover:scale-[1.02]"
+              >
+                <span className="absolute inset-0 rounded-full animate-shine" />
+                {isHome ? hm.ctaPrimary : h.ctaPrimary}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </a>
+              {!isHome && <a
+                href="#how"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 backdrop-blur px-6 py-3.5 text-sm font-medium hover:bg-card transition-colors"
+              >
+                {h.ctaSecondary}
+              </a>}
+            </motion.div>
+
             {isHome && (
               <div className="mt-8 grid sm:grid-cols-2 gap-3 max-w-2xl">
                 {hm.tiles.map((tile, i) => (
@@ -83,28 +105,6 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
                 ))}
               </div>
             )}
-
-            <motion.div
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.25 }}
-              className="mt-10 flex flex-wrap items-center gap-4"
-            >
-              <a
-                href="#contact"
-                className="group relative inline-flex items-center gap-2 rounded-full bg-gradient-primary px-6 py-3.5 text-sm font-medium text-primary-foreground shadow-ember transition-transform hover:scale-[1.02]"
-              >
-                <span className="absolute inset-0 rounded-full animate-shine" />
-                {isHome ? hm.ctaPrimary : h.ctaPrimary}
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
-              {!isHome && <a
-                href="#how"
-                className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 backdrop-blur px-6 py-3.5 text-sm font-medium hover:bg-card transition-colors"
-              >
-                {h.ctaSecondary}
-              </a>}
-            </motion.div>
 
             {!isHome && <motion.div
               initial={{ opacity: 0 }}
