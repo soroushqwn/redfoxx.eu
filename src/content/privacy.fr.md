@@ -1,6 +1,6 @@
 # Déclaration de confidentialité REDFOXX
 
-Dernière mise à jour : 13 octobre 2026
+Dernière mise à jour : 23 décembre 2026
 
 REDFOXX aide les entreprises B2B techniques à trouver de nouveaux clients grâce à la prospection outbound (téléphone, e-mail, LinkedIn) et au suivi des leads entrants. Dans ce cadre, nous traitons des données à caractère personnel. Cette déclaration explique quelles données nous traitons, pourquoi, pendant combien de temps et quels sont vos droits.
 
@@ -49,18 +49,18 @@ Fonctionnement :
 
 - Pour générer une réponse, vos messages sont envoyés au modèle de langage d'Anthropic, qui les traite en tant que notre sous-traitant. Selon ses conditions, Anthropic conserve temporairement les entrées et sorties via l'API (30 jours au maximum, ou plus longtemps si nécessaire pour prévenir les abus ou si la loi l'exige) et ne les utilise pas pour entraîner ses modèles. Le traitement peut avoir lieu en dehors de l'Espace économique européen, avec des garanties appropriées (voir point 4.1).
 - Nous ne conservons pas les conversations du chat sur notre propre serveur. Ce n'est que si vous demandez à être contacté que nous recevons la conversation par e-mail à info@redfoxx.be (via Microsoft 365).
-- Si vous réservez un appel via le bouton du chat, nous transmettons à Calendly le nom et l'adresse e-mail que vous avez indiqués dans le chat afin de pré-remplir le formulaire.
+- Si vous réservez un appel via le bouton du chat, nous ouvrons notre page de réservation Microsoft Bookings. Vous y indiquez vous-même votre nom et votre adresse e-mail.
 - Ne partagez pas de données sensibles dans le chat (santé, données financières, mots de passe).
 - Vous préférez une personne ? Écrivez à info@redfoxx.be ou appelez le +32 456 36 98 48.
 - Le chat contient un lien pour continuer sur WhatsApp. Si vous cliquez dessus, la politique de confidentialité de WhatsApp (Meta) s'applique à cette conversation.
 
-### 3.3 Réserver un rendez-vous via Calendly
+### 3.3 Réserver un rendez-vous via Microsoft Bookings
 
 | Données | Finalité | Base juridique |
 |---|---|---|
 | Nom, adresse e-mail, moment choisi, éventuelles remarques | Planifier et préparer un appel de découverte | Mesures précontractuelles à votre demande (art. 6.1.b RGPD) |
 
-Calendly est intégré comme agenda sur notre site. Calendly peut placer ses propres cookies (voir point 9).
+Le bouton sur notre site ouvre notre page de réservation Microsoft Bookings (qui fait partie de Microsoft 365). Cette page ne se trouve pas sur notre propre site ; Microsoft peut y placer ses propres cookies.
 
 ### 3.4 Contacts professionnels que nous approchons (prospection)
 
@@ -112,11 +112,10 @@ Nous ne vendons pas de données à caractère personnel. Nous ne les partageons 
 | Prestataire | Fonction |
 |---|---|
 | Hostinger | Hébergement du site |
-| Microsoft | E-mail et fichiers (Microsoft 365, OneDrive), y compris pour transmettre les leads du chat |
+| Microsoft | E-mail et fichiers (Microsoft 365, OneDrive), y compris pour transmettre les leads du chat, et planification de rendez-vous (Microsoft Bookings) |
 | Anthropic | Chat IA sur le site |
 | Google | Google Analytics (uniquement avec consentement) |
 | CookieYes | Consentement aux cookies |
-| Calendly | Planification de rendez-vous |
 | lemlist | Envoi et suivi de campagnes e-mail et d'appels |
 | Apollo.io | Coordonnées professionnelles, e-mail, enregistrements |
 | Clay | Enrichissement de coordonnées professionnelles |
@@ -142,7 +141,7 @@ Lorsque nous menons une campagne ou assurons le suivi de leads entrants pour un 
 | Google Analytics | Selon le paramètre dans Google Analytics (14 mois au maximum) |
 | Messages du chat chez Anthropic | 30 jours au maximum (selon les conditions d'Anthropic) |
 | Adresse IP hachée pour la sécurité du chat | Utilisée 24 heures au maximum ; les fichiers sont nettoyés automatiquement, généralement en quelques jours |
-| Leads issus du chat, de Calendly et des demandes de contact | 2 ans après le dernier contact |
+| Leads issus du chat, de Microsoft Bookings et des demandes de contact | 2 ans après le dernier contact |
 | Prospects (contacts professionnels) | 2 ans après le dernier contact. En cas d'opposition : supprimés immédiatement, seuls le nom et les coordonnées restent sur la liste d'exclusion |
 | Enregistrements et transcriptions | 6 mois après la fin de la campagne, sauf si le client demande une durée plus courte |
 | Données traitées pour le compte d'un client | Selon l'accord avec le client ; par défaut restituées ou supprimées à la fin de la mission |
@@ -180,7 +179,6 @@ Nous ne prenons pas de décisions concernant des personnes qui reposent uniqueme
 | cookieyes-consent | CookieYes | Mémoriser votre choix de cookies | 1 an par défaut | Non (nécessaire) |
 | _ga | Google Analytics | Distinguer les visiteurs pour les statistiques | 2 ans par défaut | Oui |
 | _ga_CMZ9MWK0XW | Google Analytics | Suivre la session pour les statistiques | 2 ans par défaut | Oui |
-| Cookies de Calendly | Calendly | Fonctionnement de l'agenda intégré | Selon Calendly | Voir la bannière de cookies |
 
 Le chat lui-même ne stocke rien dans votre navigateur (ni cookies ni stockage local). Vous pouvez modifier votre choix à tout moment via les paramètres de cookies de notre bannière. La liste complète et actuelle figure dans la bannière de cookies de CookieYes, qui analyse automatiquement les cookies du site.
 

@@ -1,6 +1,6 @@
 # Privacyverklaring REDFOXX
 
-Laatst bijgewerkt: 13 oktober 2026
+Laatst bijgewerkt: 23 december 2026
 
 REDFOXX helpt technische B2B-bedrijven aan nieuwe klanten via outbound prospectie (bellen, e-mail, LinkedIn) en de opvolging van inkomende leads. Daarbij verwerken wij persoonsgegevens. In deze verklaring lees je welke gegevens, waarom, hoe lang en welke rechten je hebt.
 
@@ -49,18 +49,18 @@ Hoe het werkt:
 
 - Om een antwoord te maken, worden je berichten doorgestuurd naar het taalmodel van Anthropic, dat ze als onze verwerker verwerkt. Volgens zijn voorwaarden bewaart Anthropic invoer en antwoorden via de API tijdelijk (maximaal 30 dagen, of langer als dat nodig is om misbruik tegen te gaan of wettelijk verplicht is) en gebruikt het ze niet om zijn modellen te trainen. De verwerking kan buiten de Europese Economische Ruimte plaatsvinden, met passende waarborgen (zie punt 4.1).
 - Op onze eigen server bewaren wij de chatgesprekken niet. Enkel als je contact vraagt, ontvangen wij het gesprek per e-mail op info@redfoxx.be (via Microsoft 365).
-- Boek je een afspraak via de knop in de chat, dan geven wij de naam en het e-mailadres die je in de chat opgaf door aan Calendly om het formulier alvast in te vullen.
+- Boek je een afspraak via de knop in de chat, dan openen wij onze boekingspagina bij Microsoft Bookings. Daar vul je zelf je naam en e-mailadres in.
 - Deel in de chat geen gevoelige gegevens (gezondheid, financiële gegevens, wachtwoorden).
 - Liever een mens? Mail naar info@redfoxx.be of bel +32 456 36 98 48.
 - De chat bevat een link om verder te praten via WhatsApp. Klik je die aan, dan geldt het privacybeleid van WhatsApp (Meta) voor dat gesprek.
 
-### 3.3 Een afspraak boeken via Calendly
+### 3.3 Een afspraak boeken via Microsoft Bookings
 
 | Gegevens | Doel | Rechtsgrond |
 |---|---|---|
 | Naam, e-mailadres, gekozen moment, eventuele opmerkingen | Een kennismakingsgesprek plannen en voorbereiden | Precontractuele maatregelen op jouw verzoek (art. 6.1.b AVG) |
 
-Calendly is als geïntegreerde agenda op onze website opgenomen. Calendly kan daarbij eigen cookies plaatsen (zie punt 9).
+De knop op onze website opent onze boekingspagina bij Microsoft Bookings (onderdeel van Microsoft 365). Die pagina staat niet op onze website zelf; Microsoft kan daar eigen cookies plaatsen.
 
 ### 3.4 Zakelijke contactpersonen die wij benaderen (prospectie)
 
@@ -112,11 +112,10 @@ Wij verkopen geen persoonsgegevens. Wij delen ze enkel met dienstverleners die z
 | Dienstverlener | Wat |
 |---|---|
 | Hostinger | Hosting van de website |
-| Microsoft | E-mail en bestanden (Microsoft 365, OneDrive), ook voor het doorsturen van leads uit de chat |
+| Microsoft | E-mail en bestanden (Microsoft 365, OneDrive), ook voor het doorsturen van leads uit de chat, en afsprakenplanning (Microsoft Bookings) |
 | Anthropic | AI-chat op de website |
 | Google | Google Analytics (enkel met toestemming) |
 | CookieYes | Cookietoestemming |
-| Calendly | Afsprakenplanning |
 | lemlist | Versturen en opvolgen van e-mail- en belcampagnes |
 | Apollo.io | Zakelijke contactgegevens, e-mail, opnames |
 | Clay | Verrijking van zakelijke contactgegevens |
@@ -142,7 +141,7 @@ Voeren wij een campagne of de opvolging van inkomende leads uit voor een klant, 
 | Google Analytics | Volgens de instelling in Google Analytics (maximaal 14 maanden) |
 | Chatberichten bij Anthropic | Maximaal 30 dagen (volgens de voorwaarden van Anthropic) |
 | Gehasht IP-adres voor de chatbeveiliging | Maximaal 24 uur in gebruik; de bestandjes worden automatisch opgeruimd, doorgaans binnen enkele dagen |
-| Leads uit de chat, Calendly en contactaanvragen | 2 jaar na het laatste contact |
+| Leads uit de chat, Microsoft Bookings en contactaanvragen | 2 jaar na het laatste contact |
 | Prospects (zakelijke contactpersonen) | 2 jaar na het laatste contact. Bij bezwaar: meteen verwijderd, enkel naam en contactgegevens blijven op de uitsluitingslijst |
 | Opnames en transcripties | 6 maanden na het einde van de campagne, tenzij de klant een kortere termijn vraagt |
 | Gegevens verwerkt in opdracht van een klant | Volgens de overeenkomst met de klant; standaard teruggegeven of verwijderd bij het einde van de opdracht |
@@ -180,7 +179,6 @@ Wij nemen geen beslissingen over personen die uitsluitend op geautomatiseerde ve
 | cookieyes-consent | CookieYes | Je cookiekeuze onthouden | Standaard 1 jaar | Nee (noodzakelijk) |
 | _ga | Google Analytics | Bezoekers onderscheiden voor statistieken | Standaard 2 jaar | Ja |
 | _ga_CMZ9MWK0XW | Google Analytics | Sessie bijhouden voor statistieken | Standaard 2 jaar | Ja |
-| Cookies van Calendly | Calendly | Werking van de geïntegreerde agenda | Volgens Calendly | Zie de cookiebanner |
 
 De chat zelf slaat niets op in je browser (geen cookies of lokale opslag). Je kan je keuze op elk moment wijzigen via de cookie-instellingen van onze cookiebanner. De volledige, actuele lijst staat in de cookiebanner van CookieYes, die de cookies op de site automatisch scant.
 
