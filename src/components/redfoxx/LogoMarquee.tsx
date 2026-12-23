@@ -31,27 +31,33 @@ const seeded = (seed: number) => () => {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
 
-const COLS = Math.ceil(Math.sqrt(logos.length * 2.2));
-const ROWS = Math.ceil(logos.length / COLS);
-const rand = seeded(7);
-const items = logos.map((src, i) => {
-  const col = i % COLS;
-  const row = Math.floor(i / COLS);
-  return {
-    src,
-    style: {
-      left: `${((col + 0.5 + (rand() - 0.5) * 0.5) / COLS) * 100}%`,
-      top: `${((row + 0.5 + (rand() - 0.5) * 0.4) / ROWS) * 100}%`,
-      "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
-      "--dy": `${Math.round(20 + rand() * 40) * (rand() > 0.5 ? 1 : -1)}px`,
-      "--rot": `${Math.round((rand() - 0.5) * 16)}deg`,
-      "--tx": `${(5 + rand() * 6).toFixed(1)}s`,
-      "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
-      "--delay": `${(-rand() * 8).toFixed(1)}s`,
-      "--scale": (0.8 + rand() * 0.5).toFixed(2),
-    } as CSSProperties,
-  };
-});
+// Two layouts from the same seed: a wide grid for desktop, a narrow one for phones.
+const grid = (cols: number, rand: () => number) => {
+  const rows = Math.ceil(logos.length / cols);
+  return logos.map((_, i) => ({
+    left: `${8 + ((i % cols + 0.5 + (rand() - 0.5) * 0.5) / cols) * 84}%`,
+    top: `${6 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.4) / rows) * 88}%`,
+  }));
+};
+const wide = grid(Math.ceil(Math.sqrt(logos.length * 2.2)), seeded(7));
+const narrow = grid(3, seeded(11));
+const rand = seeded(23);
+const items = logos.map((src, i) => ({
+  src,
+  style: {
+    "--ld": wide[i].left,
+    "--td": wide[i].top,
+    "--lm": narrow[i].left,
+    "--tm": narrow[i].top,
+    "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dy": `${Math.round(20 + rand() * 40) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--rot": `${Math.round((rand() - 0.5) * 16)}deg`,
+    "--tx": `${(5 + rand() * 6).toFixed(1)}s`,
+    "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
+    "--delay": `${(-rand() * 8).toFixed(1)}s`,
+    "--scale": (0.8 + rand() * 0.5).toFixed(2),
+  } as CSSProperties,
+}));
 
 export const LogoMarquee = () => {
   const { t } = useLang();
@@ -63,17 +69,19 @@ export const LogoMarquee = () => {
         </h2>
       </div>
       <div className="container">
-        <div className="relative mx-auto max-w-5xl h-[300px] md:h-[360px]" aria-hidden="true">
+        <div className="relative mx-auto max-w-5xl h-[440px] md:h-[360px]" aria-hidden="true">
           {items.map((it, i) => (
-            <div key={i} className="logo-cloud-x absolute" style={it.style}>
-              <div className="logo-cloud-y">
-                <img
-                  src={it.src}
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                  className="h-8 md:h-11 w-auto max-w-[90px] md:max-w-[130px] object-contain"
-                />
+            <div key={i} className="logo-cloud absolute" style={it.style}>
+              <div className="logo-cloud-x">
+                <div className="logo-cloud-y">
+                  <img
+                    src={it.src}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    className="h-6 md:h-11 w-auto max-w-[76px] md:max-w-[130px] object-contain mix-blend-multiply"
+                  />
+                </div>
               </div>
             </div>
           ))}

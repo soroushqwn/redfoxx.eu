@@ -154,23 +154,34 @@
   }
 
 
-  /* Logo cloud: every logo drifts on its own path (x and y run at different speeds) */
+  /* Logo cloud: every logo drifts on its own path (x and y run at different speeds).
+     Phones get their own grid and smaller movements. */
+  .logo-cloud {
+    left: var(--lm);
+    top: var(--tm);
+    --amp: 0.35;
+    transform: translate(-50%, -50%);
+  }
+  @media (min-width: 768px) {
+    .logo-cloud {
+      left: var(--ld);
+      top: var(--td);
+      --amp: 1;
+    }
+  }
   .logo-cloud-x {
-    margin: -22px 0 0 -55px;
     animation: logo-cloud-x var(--tx) ease-in-out var(--delay) infinite alternate;
-    will-change: transform;
   }
   .logo-cloud-y {
     animation: logo-cloud-y var(--ty) ease-in-out var(--delay) infinite alternate;
-    will-change: transform;
   }
   @keyframes logo-cloud-x {
-    from { transform: translateX(calc(var(--dx) * -1)); }
-    to { transform: translateX(var(--dx)); }
+    from { transform: translateX(calc(var(--dx) * var(--amp) * -1)); }
+    to { transform: translateX(calc(var(--dx) * var(--amp))); }
   }
   @keyframes logo-cloud-y {
-    from { transform: translateY(calc(var(--dy) * -1)) rotate(calc(var(--rot) * -1)) scale(var(--scale)); }
-    to { transform: translateY(var(--dy)) rotate(var(--rot)) scale(var(--scale)); }
+    from { transform: translateY(calc(var(--dy) * var(--amp) * -1)) rotate(calc(var(--rot) * -1)) scale(var(--scale)); }
+    to { transform: translateY(calc(var(--dy) * var(--amp))) rotate(var(--rot)) scale(var(--scale)); }
   }
   @media (prefers-reduced-motion: reduce) {
     .logo-cloud-x { animation: none; }
