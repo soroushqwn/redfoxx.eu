@@ -43,19 +43,19 @@ type Meta = { title: string; description: string };
 export const META: Record<PageKey, Partial<Record<Lang, Meta>>> = {
   home: {
     nl: {
-      title: "REDFOXX | Outbound & inbound sales voor technische B2B",
+      title: "REDFOXX | Outbound sales voor technische B2B",
       description:
-        "REDFOXX neemt je outbound en inbound sales uit handen: nieuwe prospects zoeken en binnenkomende leads snel opvolgen. Voor technische B2B-bedrijven in België.",
+        "REDFOXX neemt je outbound van A tot Z over: listbuilding, bellen, mailen en afspraken in je agenda. Voor technische B2B-bedrijven in België.",
     },
     en: {
-      title: "REDFOXX | Outbound & inbound sales for technical B2B",
+      title: "REDFOXX | Outbound sales for technical B2B",
       description:
-        "REDFOXX takes outbound and inbound sales off your hands: finding new prospects and following up incoming leads fast. For technical B2B companies in Belgium.",
+        "REDFOXX takes over your outbound from A to Z: list building, calling, emailing and meetings in your calendar. For technical B2B companies in Belgium.",
     },
     fr: {
-      title: "REDFOXX | Ventes outbound & inbound pour le B2B technique",
+      title: "REDFOXX | Ventes outbound pour le B2B technique",
       description:
-        "REDFOXX prend en charge vos ventes outbound et inbound : prospection de nouveaux clients et suivi rapide des leads entrants. Pour le B2B technique en Belgique.",
+        "REDFOXX prend en charge votre outbound de A à Z : listes, appels, e-mails et rendez-vous dans votre agenda. Pour le B2B technique en Belgique.",
     },
   },
   outbound: {

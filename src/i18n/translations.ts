@@ -392,7 +392,7 @@ const en = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX · Outbound & inbound sales for technical B2B.",
+    rights: "REDFOXX · Outbound sales for technical B2B.",
     privacy: "Privacy statement",
   },
   chat: {
@@ -807,7 +807,7 @@ const nl: Translations = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX · Outbound & inbound sales voor technische B2B.",
+    rights: "REDFOXX · Outbound sales voor technische B2B.",
     privacy: "Privacyverklaring",
   },
   chat: {
@@ -1221,7 +1221,7 @@ const fr: Translations = {
     connectHelena: "Helena Michaux",
   },
   footer: {
-    rights: "REDFOXX · Ventes outbound & inbound pour le B2B technique.",
+    rights: "REDFOXX · Ventes outbound pour le B2B technique.",
     privacy: "Déclaration de confidentialité",
   },
   chat: {
