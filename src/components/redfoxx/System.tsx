@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { ChevronDown } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 
 export const System = () => {
@@ -8,7 +9,7 @@ export const System = () => {
     <section id="system" className="relative py-24 md:py-32 bg-card/30 border-y border-border overflow-hidden">
       <div className="absolute inset-0 bg-grid opacity-[0.08]" />
       <div className="container relative">
-        <div className="max-w-2xl mb-16">
+        <div className="max-w-2xl mb-10">
           <p className="text-xs font-mono uppercase tracking-[0.25em] text-primary mb-4">
             {s.eyebrow}
           </p>
@@ -20,7 +21,12 @@ export const System = () => {
           </p>
         </div>
 
-        <div className="relative">
+        <details className="group">
+          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-medium hover:border-primary/40 transition-colors [&::-webkit-details-marker]:hidden">
+            {s.toggle}
+            <ChevronDown className="h-4 w-4 text-primary transition-transform group-open:rotate-180" aria-hidden="true" />
+          </summary>
+        <div className="relative mt-12">
           <div className="absolute left-4 md:left-[140px] top-3 bottom-3 w-px bg-gradient-to-b from-primary/60 via-border to-transparent" />
 
           <div className="space-y-10">
@@ -50,6 +56,7 @@ export const System = () => {
             ))}
           </div>
         </div>
+        </details>
 
         <p className="mt-16 text-center text-sm text-muted-foreground">
           {t.services.footer1} <span className="text-foreground">{t.services.footer2}</span>
