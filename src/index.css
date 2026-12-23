@@ -159,7 +159,7 @@
   .logo-cloud {
     left: var(--lm);
     top: var(--tm);
-    --amp: 0.35;
+    --amp: 0.6;
     transform: translate(-50%, -50%);
     mix-blend-mode: multiply; /* hides the white box some logo files carry */
   }

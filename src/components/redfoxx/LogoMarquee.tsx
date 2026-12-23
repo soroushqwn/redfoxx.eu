@@ -1,27 +1,24 @@
 import type { CSSProperties } from "react";
-import aircall from "@/assets/logos/aircall.png";
-import apify from "@/assets/logos/apify.png";
-import apollo from "@/assets/logos/apollo.png";
-import calendly from "@/assets/logos/calendly.png";
-import claude from "@/assets/logos/claude.png";
-import clay from "@/assets/logos/clay.png";
-import fathom from "@/assets/logos/fathom.png";
-import findymail from "@/assets/logos/findymail.png";
-import googleMeet from "@/assets/logos/google-meet.png";
-import hubspot from "@/assets/logos/hubspot.png";
-import lemlist from "@/assets/logos/lemlist.png";
-import notion from "@/assets/logos/notion.png";
-import prospeo from "@/assets/logos/prospeo.png";
-import salesNav from "@/assets/logos/sales-nav.png";
-import teams from "@/assets/logos/teams.png";
 import { useLang } from "@/i18n/LanguageContext";
 
-// Only tools and data sources REDFOXX really uses (directly or through an enrichment
-// waterfall). Add a logo here only after the owner confirmed it. No names are shown.
-const logos = [
-  apollo, clay, lemlist, prospeo, findymail, salesNav, hubspot,
-  notion, fathom, calendly, googleMeet, teams, aircall, claude, apify,
+// Icons of the data sources and tools behind the list building. They live in /public/sources
+// under neutral names on purpose (no names are shown on the site); which file is which
+// provider is documented outside the repository. Add an icon only after the owner confirmed it.
+const FILES = [
+  "001.webp", "002.webp", "003.webp", "004.webp", "005.webp", "006.webp", "007.webp", "008.webp", "009.webp", "010.webp",
+  "011.webp", "012.webp", "013.webp", "014.webp", "015.webp", "016.webp", "017.webp", "018.webp", "019.webp", "020.webp",
+  "021.webp", "022.webp", "023.webp", "024.webp", "025.webp", "026.webp", "027.webp", "028.webp", "029.webp", "030.webp",
+  "031.webp", "032.webp", "033.webp", "034.webp", "035.svg", "036.webp", "037.webp", "038.webp", "039.webp", "040.webp",
+  "041.webp", "042.webp", "043.webp", "044.webp", "045.webp", "046.webp", "047.webp", "048.svg", "049.webp", "050.webp",
+  "051.webp", "052.webp", "053.webp", "054.webp", "055.webp", "056.webp", "057.webp", "058.webp", "059.webp", "060.webp",
+  "061.webp", "062.webp", "063.webp", "064.svg", "065.webp", "066.webp", "067.webp", "068.webp", "069.webp", "070.webp",
+  "071.webp", "072.webp", "073.webp", "074.webp", "075.webp", "076.svg", "077.webp", "078.webp", "079.webp", "080.webp",
+  "081.webp", "082.webp", "083.webp", "084.webp", "085.svg", "086.webp", "087.webp", "088.webp", "089.webp", "090.webp",
+  "091.webp", "092.webp", "093.webp", "094.webp", "095.webp", "096.webp", "097.webp", "098.webp", "099.webp", "100.webp",
+  "101.webp", "102.webp", "103.webp", "104.webp", "105.webp",
 ];
+/** How many icons a phone shows; the rest only appear from tablet size up. */
+const PHONE_COUNT = 48;
 
 // Small seeded generator: the same layout on the server and in the browser.
 const seeded = (seed: number) => () => {
@@ -31,31 +28,32 @@ const seeded = (seed: number) => () => {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
 
-// Two layouts from the same seed: a wide grid for desktop, a narrow one for phones.
-const grid = (cols: number, rand: () => number) => {
-  const rows = Math.ceil(logos.length / cols);
-  return logos.map((_, i) => ({
-    left: `${8 + ((i % cols + 0.5 + (rand() - 0.5) * 0.5) / cols) * 84}%`,
-    top: `${6 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.4) / rows) * 88}%`,
+// A jittered grid: icons start evenly spread and then drift, so the cloud looks busy but stays legible.
+const grid = (count: number, cols: number, rand: () => number) => {
+  const rows = Math.ceil(count / cols);
+  return Array.from({ length: count }, (_, i) => ({
+    left: `${4 + ((i % cols + 0.5 + (rand() - 0.5) * 0.6) / cols) * 92}%`,
+    top: `${5 + ((Math.floor(i / cols) + 0.5 + (rand() - 0.5) * 0.5) / rows) * 90}%`,
   }));
 };
-const wide = grid(Math.ceil(Math.sqrt(logos.length * 2.2)), seeded(7));
-const narrow = grid(3, seeded(11));
+const wide = grid(FILES.length, 15, seeded(7));
+const narrow = grid(PHONE_COUNT, 6, seeded(11));
 const rand = seeded(23);
-const items = logos.map((src, i) => ({
-  src,
+const items = FILES.map((file, i) => ({
+  file,
+  phone: i < PHONE_COUNT,
   style: {
     "--ld": wide[i].left,
     "--td": wide[i].top,
-    "--lm": narrow[i].left,
-    "--tm": narrow[i].top,
-    "--dx": `${Math.round(30 + rand() * 50) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--dy": `${Math.round(20 + rand() * 40) * (rand() > 0.5 ? 1 : -1)}px`,
-    "--rot": `${Math.round((rand() - 0.5) * 16)}deg`,
+    "--lm": narrow[i % PHONE_COUNT].left,
+    "--tm": narrow[i % PHONE_COUNT].top,
+    "--dx": `${Math.round(14 + rand() * 26) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--dy": `${Math.round(10 + rand() * 20) * (rand() > 0.5 ? 1 : -1)}px`,
+    "--rot": `${Math.round((rand() - 0.5) * 14)}deg`,
     "--tx": `${(5 + rand() * 6).toFixed(1)}s`,
     "--ty": `${(4 + rand() * 5).toFixed(1)}s`,
     "--delay": `${(-rand() * 8).toFixed(1)}s`,
-    "--scale": (0.8 + rand() * 0.5).toFixed(2),
+    "--scale": (0.85 + rand() * 0.4).toFixed(2),
   } as CSSProperties,
 }));
 
@@ -63,23 +61,25 @@ export const LogoMarquee = () => {
   const { t } = useLang();
   return (
     <section className="relative py-20 border-y border-border bg-card/30 overflow-hidden">
-      <div className="container mb-6">
+      <div className="container mb-8">
         <h2 className="mx-auto max-w-3xl text-center text-2xl md:text-4xl font-display font-semibold text-balance">
           {t.marquee.label}
         </h2>
       </div>
       <div className="container">
-        <div className="relative mx-auto max-w-5xl h-[440px] md:h-[360px]" aria-hidden="true">
-          {items.map((it, i) => (
-            <div key={i} className="logo-cloud absolute" style={it.style}>
+        <div className="relative mx-auto max-w-6xl h-[470px] md:h-[540px]" aria-hidden="true">
+          {items.map((it) => (
+            <div key={it.file} className={`logo-cloud absolute ${it.phone ? "" : "hidden md:block"}`} style={it.style}>
               <div className="logo-cloud-x">
                 <div className="logo-cloud-y">
                   <img
-                    src={it.src}
+                    src={`/sources/${it.file}`}
                     alt=""
+                    width={44}
+                    height={44}
                     loading="lazy"
                     decoding="async"
-                    className="h-6 md:h-11 w-auto max-w-[76px] md:max-w-[130px] object-contain"
+                    className="h-9 w-9 md:h-11 md:w-11 rounded-[10px] object-contain"
                   />
                 </div>
               </div>
