@@ -115,7 +115,7 @@ export const Hero = ({ variant = "outbound" }: { variant?: "home" | "outbound" }
               height={176}
               loading="lazy"
               decoding="async"
-              className="lg:hidden mx-auto mt-10 h-44 w-44 object-contain animate-float drop-shadow-[0_18px_40px_rgba(203,3,3,0.35)]"
+              className="lg:hidden mx-auto mt-10 h-44 w-44 object-contain animate-float-lively drop-shadow-[0_18px_40px_rgba(203,3,3,0.35)]"
             />
           </div>
 

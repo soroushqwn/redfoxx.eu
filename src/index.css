@@ -215,6 +215,16 @@
   }
   .animate-float { animation: float-y 6s ease-in-out infinite; }
 
+  /* Livelier float for the fox on phones: up and down with a slight tilt and swell */
+  @keyframes float-lively {
+    0%, 100% { transform: translateY(8px) rotate(-5deg) scale(1); }
+    50% { transform: translateY(-20px) rotate(5deg) scale(1.06); }
+  }
+  .animate-float-lively { animation: float-lively 4.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .animate-float-lively { animation: none; }
+  }
+
   @keyframes pulse-ring {
     0% { transform: scale(0.9); opacity: 0.8; }
     100% { transform: scale(1.6); opacity: 0; }
